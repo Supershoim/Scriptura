@@ -468,8 +468,12 @@ for (const [book, pages] of bookPages) {
       let entry = null;
       const refLines = lines.filter(l => !l.insert && !l.es && !l.gotham && l.textSize < 6.6);
       const left = Math.min(...refLines.map(l => l.x0)), runOn = l => l.x0 > left + 30;
+      // The heading "CHAPTER 13" closes the entry above it; its word was appended to that entry ("i Is. 47:3 CHAPTER",
+      // 748 entries in GEN–ISA and the NT), its number already ended it.
       for (const l of [...byCol(refLines.filter(l => !runOn(l))), ...byCol(refLines.filter(runOn))]) {
-        for (const ch of l.chars) {
+        for (let i = 0; i < l.chars.length; i++) {
+          const ch = l.chars[i];
+          if (ch.c === 'C' && /^CHAPTER\s*\d/.test(l.chars.slice(i, i + 10).map(c => c.c).join(''))) { entry = null; i += 6; continue; }
           if (ch.size < 5 && ch.italic && /[a-z0-9]/.test(ch.c)) {
             entry = { m: ch.c, text: '' };
             ((entries[pn] ||= {})[ch.c] ||= []).push(entry);

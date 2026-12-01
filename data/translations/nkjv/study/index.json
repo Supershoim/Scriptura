@@ -409686,8 +409686,8 @@
   "AMO 1:5": {
    "cited": [
     "2KI.19.12",
-    "MAT.18.21",
-    "ISA.c17.culture.damascus"
+    "ISA.c17.culture.damascus",
+    "MAT.18.21"
    ]
   },
   "2KI 19:14": {
@@ -459952,11 +459952,6 @@
   },
   "ISA 5:2": {
    "cited": [
-    "MAT.21.33-40",
-    "MRK.12.1",
-    "LUK.20.9",
-    "JHN.c11.chart.jesus-seven-i-am-statements",
-    "JHN.15.1.word.vine",
     "ISA.c5.culture.grapes-and-vineyards",
     "ISA.1.4",
     "ISA.3.14",
@@ -459964,7 +459959,12 @@
     "ISA.17.11",
     "ISA.27.2",
     "ISA.60.21",
-    "ISA.65.8"
+    "ISA.65.8",
+    "MAT.21.33-40",
+    "MRK.12.1",
+    "LUK.20.9",
+    "JHN.c11.chart.jesus-seven-i-am-statements",
+    "JHN.15.1.word.vine"
    ],
    "covers": [
     "ISA.5.1-7",
@@ -460238,8 +460238,8 @@
   },
   "AMO 1:4": {
    "cited": [
-    "MAT.18.21",
-    "ISA.c17.culture.damascus"
+    "ISA.c17.culture.damascus",
+    "MAT.18.21"
    ]
   },
   "ISA 19:24": {
