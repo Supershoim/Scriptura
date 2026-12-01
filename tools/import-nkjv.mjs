@@ -267,6 +267,13 @@ function inserts(P) {
 // where the insert is printed, in reading order (left column, then right; a full-width insert by its top edge).
 // Page 49 of the PDF ends Genesis 5 and starts 6; "Ages of the Patriarchs", at the top, goes with chapter 5.
 // start: the chapter read at the top of the page; starts: the chapters that begin on it, [{ c, col, y }].
+// The user's own placements, which win over the rule: "<BOOK> <pdf page>" -> chapter. Each was an insert on a page
+// that ends one chapter and starts the next, whose subject and citations belong with the next one.
+const PLACED = {
+  'ISA 1096': 5,    // Grapes and Vineyards: full width at the top, cites 5:2 (the song of the vineyard)
+  'ISA 1110': 13,   // The Festivals of Babylon: right column, wider than it; the left column starts ch. 13
+  'ISA 1116': 17,   // Damascus: full width at the top, cites 17:1 (the burden against Damascus)
+};
 function insertChapter(start, starts, insert, P) {
   const [x0, y0, x1] = insert.r, wide = x1 - x0 > P.width * 0.6, col = x0 > P.width / 2 - 10 ? 1 : 0;
   const before = starts.filter(s => wide ? s.y < y0 : s.col < col || s.col === col && s.y < y0);
@@ -554,7 +561,7 @@ for (const [book, pages] of bookPages) {
       const cells = sorted.filter(l => !l.gotham && l.size < 6.6).length;
       const table = (x.kind === 'culture' || x.kind === 'article') && cells >= 12 && cells > 3 * body.length;
       const kind = x.kind === 'word' || table ? 'chart' : x.kind;
-      const atc = insertChapter(startChapter, starts, x, P);
+      const atc = PLACED[`${book} ${pn + 1}`] ?? insertChapter(startChapter, starts, x, P);
       const id = uid(`${book}.c${atc}.${kind}.${slug(title || caption || 'insert')}`);
       const clip = (r, more = {}) => { const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`; return { k: 'figure', src: `images/${file}`, ...renderClip(page, r, 2.5, file), ...more }; };
       let item;

@@ -165389,11 +165389,11 @@
     "PRO 6:20-23"
    ]
   },
-  "ISA.c4.culture.grapes-and-vineyards": {
+  "ISA.c5.culture.grapes-and-vineyards": {
    "b": "ISA",
    "k": "culture",
    "title": "Grapes and Vineyards",
-   "chapter": 4,
+   "chapter": 5,
    "pdf": 1096,
    "page": 1061,
    "refs": [
@@ -165469,11 +165469,11 @@
     "JAS 5:4"
    ]
   },
-  "ISA.c12.culture.the-festivals-of-babylon": {
+  "ISA.c13.culture.the-festivals-of-babylon": {
    "b": "ISA",
    "k": "culture",
    "title": "The Festivals of Babylon",
-   "chapter": 12,
+   "chapter": 13,
    "pdf": 1110,
    "page": 1075,
    "refs": [],
@@ -165511,11 +165511,11 @@
    ],
    "text": "Bible Times & Culture Notes Moab Moab was a son of Lot by incest (Gen. 19:30–38). Moab was annexed by the Amorite kingdom shortly before the Israelite conquest of Canaan (Num. 21:17–29). After the Israelites defeated the Amorites, Balak, king of the Moabites, joined with the Midianites in hiring the prophet-magician Balaam to curse Israel (Num. 22:1–20). Balaam’s mission failed, but when the Israe"
   },
-  "ISA.c16.culture.damascus": {
+  "ISA.c17.culture.damascus": {
    "b": "ISA",
    "k": "culture",
    "title": "Damascus",
-   "chapter": 16,
+   "chapter": 17,
    "pdf": 1116,
    "page": 1081,
    "refs": [
@@ -292926,7 +292926,7 @@
     "GEN.24.7",
     "GEN.26.24",
     "GEN.35.9",
-    "ISA.c16.culture.damascus"
+    "ISA.c17.culture.damascus"
    ],
    "covers": [
     "GEN.12.1-15.21",
@@ -308415,7 +308415,7 @@
   "ISA 7:8": {
    "cited": [
     "GEN.35.5",
-    "ISA.c16.culture.damascus",
+    "ISA.c17.culture.damascus",
     "ISA.7.2-8.10",
     "ISA.28.1"
    ],
@@ -338684,7 +338684,7 @@
     "LEV.19.23-25"
    ],
    "cited": [
-    "ISA.c4.culture.grapes-and-vineyards"
+    "ISA.c5.culture.grapes-and-vineyards"
    ]
   },
   "LEV 19:24": {
@@ -405197,7 +405197,7 @@
     "2KI.c17.chart.exile-of-the-northern-kingdom",
     "2KI.17.5-6",
     "EZR.1.7",
-    "ISA.c4.culture.grapes-and-vineyards"
+    "ISA.c5.culture.grapes-and-vineyards"
    ]
   },
   "2KI 18:4": {
@@ -409686,8 +409686,8 @@
   "AMO 1:5": {
    "cited": [
     "2KI.19.12",
-    "ISA.c16.culture.damascus",
-    "MAT.18.21"
+    "MAT.18.21",
+    "ISA.c17.culture.damascus"
    ]
   },
   "2KI 19:14": {
@@ -438271,7 +438271,7 @@
   "PSA 80:12": {
    "cited": [
     "PSA.18.28.word.glorious",
-    "ISA.c4.culture.grapes-and-vineyards",
+    "ISA.c5.culture.grapes-and-vineyards",
     "ISA.5.1-7"
    ],
    "own": [
@@ -438281,7 +438281,7 @@
   "PSA 80:13": {
    "cited": [
     "PSA.18.28.word.glorious",
-    "ISA.c4.culture.grapes-and-vineyards",
+    "ISA.c5.culture.grapes-and-vineyards",
     "ISA.5.1-7"
    ]
   },
@@ -459952,19 +459952,19 @@
   },
   "ISA 5:2": {
    "cited": [
-    "ISA.c4.culture.grapes-and-vineyards",
+    "MAT.21.33-40",
+    "MRK.12.1",
+    "LUK.20.9",
+    "JHN.c11.chart.jesus-seven-i-am-statements",
+    "JHN.15.1.word.vine",
+    "ISA.c5.culture.grapes-and-vineyards",
     "ISA.1.4",
     "ISA.3.14",
     "ISA.16.8",
     "ISA.17.11",
     "ISA.27.2",
     "ISA.60.21",
-    "ISA.65.8",
-    "MAT.21.33-40",
-    "MRK.12.1",
-    "LUK.20.9",
-    "JHN.c11.chart.jesus-seven-i-am-statements",
-    "JHN.15.1.word.vine"
+    "ISA.65.8"
    ],
    "covers": [
     "ISA.5.1-7",
@@ -460224,7 +460224,7 @@
   },
   "ISA 17:1": {
    "cited": [
-    "ISA.c16.culture.damascus",
+    "ISA.c17.culture.damascus",
     "ISA.23.1.word.burden",
     "ISA.13.1-27.13"
    ],
@@ -460238,8 +460238,8 @@
   },
   "AMO 1:4": {
    "cited": [
-    "ISA.c16.culture.damascus",
-    "MAT.18.21"
+    "MAT.18.21",
+    "ISA.c17.culture.damascus"
    ]
   },
   "ISA 19:24": {
