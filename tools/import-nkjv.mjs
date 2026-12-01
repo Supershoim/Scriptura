@@ -109,8 +109,14 @@ function makeLine(chars) {
   const visible = chars.filter(c => c.c.trim());
   const sizes = visible.map(c => c.size).sort((a, b) => a - b);
   const share = f => visible.filter(f).length / (visible.length || 1);
+  // textSize leaves out small capitals (lowercase letters and their full stops set smaller than the line's
+  // capitals and figures): a note's last line "681 b.c." (Is. 37:38, pdf page 1144) has a median of 5.4 pt and was
+  // read as the reference column. Small italic reference letters are left out too, which keeps that column at ~6 pt.
+  const full = Math.max(0, ...visible.filter(c => !/[a-z.]/.test(c.c)).map(c => c.size));
+  const body = visible.filter(c => !(/[a-z.]/.test(c.c) && c.size < 0.85 * full)).map(c => c.size).sort((a, b) => a - b);
   return { chars, text: chars.map(c => c.c).join(''), x0: Math.min(...chars.map(c => c.x)), x1: Math.max(...chars.map(c => c.x1)),
     y: Math.max(...chars.map(c => c.y)), top: Math.min(...visible.map(c => c.top)), size: sizes[sizes.length >> 1] || 0, max: sizes.at(-1) || 0,
+    textSize: body[body.length >> 1] || sizes[sizes.length >> 1] || 0,
     es: share(c => c.es) > 0.5, gotham: share(c => /Gotham/.test(c.font)) > 0.5, bold: share(c => c.bold) > 0.5, white: share(c => c.white) > 0.5 };
 }
 
@@ -453,7 +459,7 @@ for (const [book, pages] of bookPages) {
       // The reference column: a bold verse number, then entries opened by a very small italic letter or number.
       // Where the column runs on into a wide block beside its narrow strip, the strip is read first, then the block.
       let entry = null;
-      const refLines = lines.filter(l => !l.insert && !l.es && !l.gotham && l.size < 6.6);
+      const refLines = lines.filter(l => !l.insert && !l.es && !l.gotham && l.textSize < 6.6);
       const left = Math.min(...refLines.map(l => l.x0)), runOn = l => l.x0 > left + 30;
       for (const l of [...byCol(refLines.filter(l => !runOn(l))), ...byCol(refLines.filter(runOn))]) {
         for (const ch of l.chars) {
@@ -471,7 +477,7 @@ for (const [book, pages] of bookPages) {
       // Justified lines vary in size (6.96-7.35 pt), and so do the captions printed beside a picture, outside its box:
       // a line beside or under a picture or box that does not start where a note label starts (a column edge) is
       // its caption (Luke 4, pdf page 1664: caption at x 328 under the picture, notes at 227).
-      const noteSized = lines.filter(l => !l.insert && !l.es && !l.gotham && l.size >= 6.7 && l.size < 7.4);
+      const noteSized = lines.filter(l => !l.insert && !l.es && !l.gotham && l.textSize >= 6.7 && l.textSize < 7.4);
       const edges = noteSized.filter(l => { const c = l.chars.find(c => c.c.trim()); return c?.blue && c.bold && /\d/.test(c.c); }).map(l => l.x0);
       const caption = l => !edges.some(e => Math.abs(l.x0 - e) <= 3)
         && ins.some(x => l.top < x.r[3] + 60 && l.y > x.r[1] - 5 && l.x1 > x.r[0] - 30 && l.x0 < x.r[2] + 30);

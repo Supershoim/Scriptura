@@ -58,7 +58,8 @@
     "PSA",
     "PRO",
     "ECC",
-    "SNG"
+    "SNG",
+    "ISA"
   ],
   "alignment": {
     "map": {},
