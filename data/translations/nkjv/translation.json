@@ -59,7 +59,8 @@
     "PRO",
     "ECC",
     "SNG",
-    "ISA"
+    "ISA",
+    "JER"
   ],
   "alignment": {
     "map": {},

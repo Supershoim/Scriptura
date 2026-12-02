@@ -270,12 +270,16 @@ function inserts(P) {
 // The user's own placements, which win over the rule: "<BOOK> <pdf page>" -> chapter. Each was an insert on a page
 // that ends one chapter and starts the next, whose subject and citations belong with the next one.
 const PLACED = {
+  'NUM 300': 31,    // Gold: the Midianite spoil (31:50); the box's centre is in the column that starts ch. 32
+  '2CH 728': 12,    // Shishak: his invasion is 2 Chr. 12 (cites 1 Kin. 14:25); the column rule would give 13
   'ISA 1096': 5,    // Grapes and Vineyards: full width at the top, cites 5:2 (the song of the vineyard)
   'ISA 1110': 13,   // The Festivals of Babylon: right column, wider than it; the left column starts ch. 13
   'ISA 1116': 17,   // Damascus: full width at the top, cites 17:1 (the burden against Damascus)
 };
 function insertChapter(start, starts, insert, P) {
-  const [x0, y0, x1] = insert.r, wide = x1 - x0 > P.width * 0.6, col = x0 > P.width / 2 - 10 ? 1 : 0;
+  // The column is the one holding the box's centre: a right-column box often starts over the reference column, left of
+  // the middle of the page ("The Potter's Wheel", Jer. 18, pdf page 1228: x 208–428 on a 459-pt page).
+  const [x0, y0, x1] = insert.r, wide = x1 - x0 > P.width * 0.6, col = (x0 + x1) / 2 > P.width / 2 ? 1 : 0;
   const before = starts.filter(s => wide ? s.y < y0 : s.col < col || s.col === col && s.y < y0);
   return before.length ? Math.max(...before.map(s => s.c)) : start;
 }
@@ -372,9 +376,17 @@ for (const [book, pages] of bookPages) {
       if (l.insert) l.insert.lines.push(l);
     }
     // Captions and credits printed under or beside a picture.
+    let besideLast = null;
     for (const l of lines.filter(l => !l.insert && (l.gotham && l.size < 7.5 || l.es && l.size < 7 && !l.chars.some(c => c.size > 8)))) {
       const x = ins.filter(i => i.kind !== 'word').sort((a, b) => Math.abs(l.top - a.r[3]) - Math.abs(l.top - b.r[3]))[0];
-      if (x && l.top - x.r[3] < 40 && l.top > x.r[1] - 10 && l.x0 < x.r[2] + 4 && l.x1 > x.r[0] - 4) { l.insert = x; (l.gotham ? x.caption : x.credit).push(l); }
+      if (x && l.top - x.r[3] < 40 && l.top > x.r[1] - 10 && l.x0 < x.r[2] + 4 && l.x1 > x.r[0] - 4) { l.insert = x; (l.gotham ? x.caption : x.credit).push(l); continue; }
+      // In an introduction a caption may stand beside its picture, level with it (Jer., pdf page 1194: the brick of
+      // Nebuchadnezzar, caption and credit to its left). Chapter pages are left alone: beside a picture there is the
+      // reference column. A short last line or the credit ends far from the picture: it follows the line above it when it
+      // starts at the same x, right under it (Josh., pdf page 367: "to meet Joshua at Gilgal (Josh. 9:4).").
+      const follows = besideLast && Math.abs(l.x0 - besideLast.x0) < 2 && l.top - besideLast.y > -1 && l.top - besideLast.y < 12;
+      const side = isIntro && (follows ? besideLast.insert : ins.find(i => l.top > i.r[1] - 4 && l.y < i.r[3] + 4 && (i.r[0] - l.x1 > -2 && i.r[0] - l.x1 < 30 || l.x0 - i.r[2] > -2 && l.x0 - i.r[2] < 30)));
+      if (side) { l.insert = side; (l.gotham ? side.caption : side.credit).push(l); besideLast = l; }
     }
     const byCol = (list, rows = false) => {
       if (!list.length) return [];

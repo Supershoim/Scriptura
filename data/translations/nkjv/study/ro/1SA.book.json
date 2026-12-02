@@ -55,7 +55,7 @@
   "src": "e988f1487e32",
   "text": "Poarta din cărămidă nearsă de la Dan, din epoca bronzului mijlociu"
  },
- "c5|0|title": {
+ "c6|0|title": {
   "src": "6dd0c8195254",
   "text": "Chivotul"
  },
@@ -87,35 +87,35 @@
   "src": "a7432be24835",
   "text": "Casă din cărămidă nearsă, cu tencuială, la Derbe"
  },
- "c15|0|title": {
+ "c16|0|title": {
   "src": "40180dd1164e",
   "text": "Ungerea"
  },
- "c15|0|html": {
+ "c16|0|html": {
   "src": "935632525aa1",
   "text": "<p>Ungerea cu untdelemn însemna așezarea unui om într-o slujbă deosebită sau punerea deoparte a unui obiect pentru slujbe sfinte. Astfel Domnul i-a zis lui Samuel: „Umple-ți cornul cu untdelemn și du-te”, când l-a trimis să-l ungă pe următorul împărat al lui Israel, tânărul David. Deși preoții, prorocii și împărații din Israel erau toți unși pentru slujbele lor, expresia din VT „unsul” sau „unsul Domnului” se referă aproape numai la împăratul lui Israel (24:6; Ps. 2:2). Unii psalmiști vorbesc despre un cârmuitor uns din neamul lui David, care va domni pe vecie cu neprihănire și pace desăvârșită (Ps. 2; 45; 132). Aceste pasaje prefigurează prorocește venirea Împăratului dumnezeiesc: Isus, Mesia (Evr. 1:5, 8, 9).</p>"
- },
- "c15|0|label": {
-  "src": "9d95b222e74c",
-  "text": "Note despre vremurile și cultura biblică"
- },
- "c15|0|figures.0|caption": {
-  "src": "ca45c7ca5d1b",
-  "text": "Pictură din secolul al III-lea d.Hr. din sinagoga de la Dura-Europos: Samuel îl unge pe David"
- },
- "c16|0|title": {
-  "src": "18760cd26073",
-  "text": "Harpele"
- },
- "c16|0|html": {
-  "src": "98fbbfe3d9f1",
-  "text": "<p>Instrumentul muzical pomenit cel mai des în Biblie este harpa sau lira. Cercetătorii cred că cele două instrumente erau asemănătoare ca folosire și alcătuire, dar harpa era probabil o variantă mai mare. David cânta cu harpa ca să-l liniștească pe împăratul Saul când îl chinuia „duhul rău”. Deși David ciupea pesemne coardele cu degetele, de obicei la harpă se cânta lovind coardele cu un plectru, cam cum se cântă la chitară. Harpa avea între 3 și 12 coarde. Fiind socotită un instrument aristocratic, harpa era adesea făcută din argint sau din fildeș. Alte cuvinte folosite pentru aceste două instrumente în diferite traduceri ale Bibliei sunt psaltire, lăută și violă. Lira, mai mică, era folosită atât în scopuri sfinte, cât și în scopuri obișnuite. Lăuta era o variantă și mai mică a harpei sau a lirei, cu numai 3 coarde.</p>"
  },
  "c16|0|label": {
   "src": "9d95b222e74c",
   "text": "Note despre vremurile și cultura biblică"
  },
  "c16|0|figures.0|caption": {
+  "src": "ca45c7ca5d1b",
+  "text": "Pictură din secolul al III-lea d.Hr. din sinagoga de la Dura-Europos: Samuel îl unge pe David"
+ },
+ "c16|1|title": {
+  "src": "18760cd26073",
+  "text": "Harpele"
+ },
+ "c16|1|html": {
+  "src": "98fbbfe3d9f1",
+  "text": "<p>Instrumentul muzical pomenit cel mai des în Biblie este harpa sau lira. Cercetătorii cred că cele două instrumente erau asemănătoare ca folosire și alcătuire, dar harpa era probabil o variantă mai mare. David cânta cu harpa ca să-l liniștească pe împăratul Saul când îl chinuia „duhul rău”. Deși David ciupea pesemne coardele cu degetele, de obicei la harpă se cânta lovind coardele cu un plectru, cam cum se cântă la chitară. Harpa avea între 3 și 12 coarde. Fiind socotită un instrument aristocratic, harpa era adesea făcută din argint sau din fildeș. Alte cuvinte folosite pentru aceste două instrumente în diferite traduceri ale Bibliei sunt psaltire, lăută și violă. Lira, mai mică, era folosită atât în scopuri sfinte, cât și în scopuri obișnuite. Lăuta era o variantă și mai mică a harpei sau a lirei, cu numai 3 coarde.</p>"
+ },
+ "c16|1|label": {
+  "src": "9d95b222e74c",
+  "text": "Note despre vremurile și cultura biblică"
+ },
+ "c16|1|figures.0|caption": {
   "src": "a6d579ae9e1b",
   "text": "Harpist pe un ulcior, secolul al XI-lea î.Hr., Meghido"
  },

@@ -63,7 +63,7 @@
     ]
    }
   ],
-  "5": [
+  "6": [
    {
     "k": "figure",
     "src": "images/1SA-0471-1.jpg",
@@ -71,7 +71,7 @@
     "h": 688,
     "title": "The Ark",
     "kind": "chart",
-    "id": "1SA.c5.chart.the-ark"
+    "id": "1SA.c6.chart.the-ark"
    }
   ],
   "7": [
@@ -113,11 +113,11 @@
     ]
    }
   ],
-  "15": [
+  "16": [
    {
     "k": "box",
     "kind": "culture",
-    "id": "1SA.c15.culture.anointing",
+    "id": "1SA.c16.culture.anointing",
     "title": "Anointing",
     "label": "Bible Times & Culture Notes",
     "html": "<p>Anointing with oil signified the act of installing a person into a special office or setting apart an object for sacred rites. Thus, the Lord told Samuel, “Fill your horn with oil, and go” when sending him to anoint Israel’s next king, the young boy David. While priests, prophets, and kings in Israel were all anointed to their offices, the OT phrase “the anointed one” or “the Lord’s anointed” is almost exclusively a reference to Israel’s king (24:6; Ps. 2:2). Some psalmists speak of an anointed Davidic ruler who will reign forever with righteousness and perfect peace (Ps. 2; 45; 132). These passages prophetically foreshadow the coming divine King—Jesus, the Messiah (Heb. 1:5, 8, 9).</p>",
@@ -130,9 +130,7 @@
       "caption": "Third-century a.d. painting of Samuel anointing David, from the Dura-Europos synagogue"
      }
     ]
-   }
-  ],
-  "16": [
+   },
    {
     "k": "box",
     "kind": "culture",
