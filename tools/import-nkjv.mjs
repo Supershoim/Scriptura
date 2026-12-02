@@ -275,6 +275,9 @@ const PLACED = {
   'ISA 1096': 5,    // Grapes and Vineyards: full width at the top, cites 5:2 (the song of the vineyard)
   'ISA 1110': 13,   // The Festivals of Babylon: right column, wider than it; the left column starts ch. 13
   'ISA 1116': 17,   // Damascus: full width at the top, cites 17:1 (the burden against Damascus)
+  'JER 1215': 9,    // "Sin Is Sin": full width at the bottom, under ch. 10:1–2; cites 9:25–26
+  'JER 1231': 19,   // The Valley of Slaughter: full width, under ch. 20:1–6; cites 19:6–14 (Topheth)
+  'JER 1252': 31,   // The New Covenant: full width at the bottom, under ch. 32:1–3; cites 31:34
 };
 function insertChapter(start, starts, insert, P) {
   // The column is the one holding the box's centre: a right-column box often starts over the reference column, left of

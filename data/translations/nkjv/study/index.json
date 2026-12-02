@@ -191592,11 +191592,11 @@
     "PSA 119:20-30"
    ]
   },
-  "JER.c10.article.sin-is-sin": {
+  "JER.c9.article.sin-is-sin": {
    "b": "JER",
    "k": "article",
    "title": "“Sin Is Sin”",
-   "chapter": 10,
+   "chapter": 9,
    "pdf": 1215,
    "page": 1180,
    "refs": [
@@ -191659,11 +191659,11 @@
    ],
    "text": "Bible Times & Culture Notes The Potter’s Wheel The potter’s wheel was used by potters to make their pottery even and symmetrical. Before its invention, pottery was built up of coils of clay smoothed and shaped by hand. The “slow wheel” was a small flat disk on a spindle, with a larger stone disk on the other end. It was spun by hand as the potter alternated between keeping the wheel in motion and "
   },
-  "JER.c20.article.the-valley-of-slaughter": {
+  "JER.c19.article.the-valley-of-slaughter": {
    "b": "JER",
    "k": "article",
    "title": "The Valley of Slaughter",
-   "chapter": 20,
+   "chapter": 19,
    "pdf": 1231,
    "page": 1196,
    "refs": [
@@ -191793,11 +191793,11 @@
     "JER 12:2"
    ]
   },
-  "JER.c32.article.the-new-covenant": {
+  "JER.c31.article.the-new-covenant": {
    "b": "JER",
    "k": "article",
    "title": "The New Covenant",
-   "chapter": 32,
+   "chapter": 31,
    "pdf": 1252,
    "page": 1217,
    "refs": [
@@ -308717,7 +308717,7 @@
     "PRO.21.3",
     "PRO.22.4",
     "ISA.1.10-15",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MAT.5.2",
     "MAT.23.23",
     "LUK.11.42"
@@ -309795,7 +309795,7 @@
     "1KI.4.20-21",
     "PSA.47.8-9",
     "PSA.106.28-30",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ACT.7.8",
     "ROM.4.3",
     "GAL.2.15-17",
@@ -312876,7 +312876,7 @@
     "2CH.6.36",
     "PRO.20.9",
     "ISA.1.18",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "MAT.5.17-18",
     "MAT.19.21",
     "ROM.c10.article.righteousness",
@@ -320819,7 +320819,7 @@
     "ISA.24.5",
     "ISA.40.26",
     "ISA.57.10",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.c10.article.righteousness",
     "ROM.16.25.word.revelation",
     "ROM.2.1",
@@ -330281,7 +330281,7 @@
     "GEN.49.13",
     "2SA.17.17-18",
     "1CH.11.4",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "MRK.9.43.word.hell"
    ]
   },
@@ -342526,7 +342526,7 @@
   "MAT 26:28": {
    "cited": [
     "EXO.24.9-11",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "JER.31.34",
     "MRK.c13.chart.insert",
     "JHN.18.28",
@@ -353565,7 +353565,7 @@
     "LEV.6.22",
     "NUM.c31.article.sacrifices-of-joy",
     "ISA.1.10-15",
-    "JER.c32.article.the-new-covenant"
+    "JER.c31.article.the-new-covenant"
    ]
   },
   "MIC 6:7": {
@@ -353574,7 +353574,7 @@
     "NUM.c31.article.sacrifices-of-joy",
     "ISA.1.10-15",
     "ISA.58.5",
-    "JER.c32.article.the-new-covenant"
+    "JER.c31.article.the-new-covenant"
    ]
   },
   "LEV 6:25": {
@@ -356262,7 +356262,7 @@
   "MAT 5:22": {
    "cited": [
     "LEV.19.17",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "MAT.7.29",
     "MRK.9.43.word.hell",
     "LUK.16.23"
@@ -368410,7 +368410,7 @@
   "ROM 7:13": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "GAL.2.17-19"
    ],
    "own": [
@@ -368420,7 +368420,7 @@
   "ROM 7:14": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ],
    "own": [
@@ -368430,7 +368430,7 @@
   "ROM 7:15": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ],
    "own": [
@@ -368440,7 +368440,7 @@
   "ROM 7:16": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ],
    "covers": [
@@ -368450,7 +368450,7 @@
   "ROM 7:17": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ],
    "covers": [
@@ -368460,7 +368460,7 @@
   "ROM 7:18": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "GAL.5.19.word.flesh",
     "1JN.1.10"
    ],
@@ -368471,7 +368471,7 @@
   "ROM 7:19": {
    "cited": [
     "DEU.4.25.word.evil",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ]
   },
@@ -372754,7 +372754,7 @@
     "1KI.14.21",
     "1CH.13.6",
     "2CH.33.17",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ],
    "own": [
     "DEU.12.2"
@@ -374294,7 +374294,7 @@
     "2KI.16.10-15",
     "2CH.33.2",
     "2CH.33.6",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ],
    "own": [
     "2CH.28.3"
@@ -381794,7 +381794,7 @@
     "JOS.3.10",
     "1CH.11.4",
     "1CH.14.9",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ],
    "covers": [
     "JOS.15.1-12"
@@ -383790,7 +383790,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "ROM.15.8-13",
     "1CO.1.20-21",
@@ -383810,7 +383810,7 @@
     "PRO.20.9",
     "ISA.2.3",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "ROM.15.8-13",
     "1CO.1.20-21",
@@ -383831,7 +383831,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "ROM.15.8-13",
     "1CO.1.20-21",
@@ -383853,7 +383853,7 @@
     "PSA.5.9-10",
     "PRO.20.9",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -383873,7 +383873,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -383894,7 +383894,7 @@
     "PRO.20.9",
     "ISA.59.3",
     "ISA.59.7-8",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -383915,7 +383915,7 @@
     "PRO.20.9",
     "ISA.59.3",
     "ISA.59.7-8",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -383934,7 +383934,7 @@
     "PRO.20.9",
     "ISA.59.3",
     "ISA.59.7-8",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -383952,7 +383952,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.59.3",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -396497,7 +396497,7 @@
     "ISA.30.22",
     "ISA.30.33",
     "ISA.57.5",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "MRK.9.43.word.hell"
    ],
    "own": [
@@ -396745,7 +396745,7 @@
    "cited": [
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.21",
@@ -396759,7 +396759,7 @@
    "cited": [
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "ROM.4.25.word.justification",
     "1CO.1.20-21",
     "GAL.2.16",
@@ -396776,7 +396776,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.1.18",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "MAT.5.17-18",
     "MAT.5.20",
     "ROM.c1.article.salvation",
@@ -396798,7 +396798,7 @@
     "1SA.15.9.word.utterly-destroyed",
     "PRO.20.9",
     "ISA.1.18",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "MAT.5.17-18",
     "MAT.5.20",
     "ROM.2.7",
@@ -405303,7 +405303,7 @@
     "2SA.9.11",
     "ISA.42.6",
     "ISA.54.13",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "JER.8.9.word.cast-away",
     "JER.24.4-7",
     "JER.32.40",
@@ -414309,7 +414309,7 @@
     "2KI.23.10",
     "2CH.28.3",
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ]
   },
@@ -419237,7 +419237,7 @@
     "2CH.28.3",
     "ISA.30.33",
     "ISA.57.5",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.15.3-4",
     "JER.19.1-2",
     "JER.19.4-5"
@@ -419253,7 +419253,7 @@
     "2CH.28.3",
     "PSA.79.2-4",
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.19.1-2",
     "JER.19.11",
     "JER.31.38-40"
@@ -421164,7 +421164,7 @@
   "ROM 3:29": {
    "cited": [
     "1KI.17.24",
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "MAT.5.17-18",
     "EPH.2.15"
    ]
@@ -423077,7 +423077,7 @@
     "2KI.9.22.word.witchcraft",
     "2KI.21.3",
     "2KI.21.16",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ],
    "own": [
     "2CH.33.6"
@@ -489397,7 +489397,7 @@
   "JER 19:7": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ],
    "own": [
@@ -489407,7 +489407,7 @@
   "JER 19:8": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
     "JER.29.18.word.hissing",
     "JER.25.18",
@@ -489420,7 +489420,7 @@
   "JER 19:9": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ],
    "own": [
@@ -489430,14 +489430,14 @@
   "JER 19:10": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ]
   },
   "JER 19:11": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ],
    "own": [
@@ -489447,7 +489447,7 @@
   "JER 19:12": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
    ],
    "own": [
@@ -489458,7 +489458,7 @@
    "cited": [
     "ISA.30.33",
     "ISA.65.3",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
     "JER.5.4"
    ],
@@ -489469,7 +489469,7 @@
   "JER 19:14": {
    "cited": [
     "ISA.30.33",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
     "JER.37.6.word.prophet"
    ]
@@ -494301,7 +494301,7 @@
   "LUK 24:27": {
    "cited": [
     "ISA.52.13-53.12",
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -497702,7 +497702,7 @@
   "MRK 9:44": {
    "cited": [
     "ISA.66.24",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "MRK.9.43.word.hell",
     "REV.6.8.word.hades"
    ]
@@ -497710,7 +497710,7 @@
   "MRK 9:45": {
    "cited": [
     "ISA.66.24",
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "MRK.9.43.word.hell",
     "REV.6.8.word.hades"
    ]
@@ -497718,13 +497718,13 @@
   "MRK 9:46": {
    "cited": [
     "ISA.66.24",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ]
   },
   "MRK 9:47": {
    "cited": [
     "ISA.66.24",
-    "JER.c20.article.the-valley-of-slaughter"
+    "JER.c19.article.the-valley-of-slaughter"
    ]
   },
   "MRK 9:48": {
@@ -498018,7 +498018,7 @@
   },
   "JER 9:25": {
    "cited": [
-    "JER.c10.article.sin-is-sin"
+    "JER.c9.article.sin-is-sin"
    ],
    "own": [
     "JER.9.25-26"
@@ -498026,7 +498026,7 @@
   },
   "JER 9:26": {
    "cited": [
-    "JER.c10.article.sin-is-sin"
+    "JER.c9.article.sin-is-sin"
    ],
    "covers": [
     "JER.9.25-26"
@@ -498034,7 +498034,7 @@
   },
   "ROM 3:30": {
    "cited": [
-    "JER.c10.article.sin-is-sin",
+    "JER.c9.article.sin-is-sin",
     "MAT.5.17-18",
     "EPH.2.15"
    ]
@@ -498104,7 +498104,7 @@
   },
   "MRK 9:43": {
    "cited": [
-    "JER.c20.article.the-valley-of-slaughter",
+    "JER.c19.article.the-valley-of-slaughter",
     "REV.6.8.word.hades"
    ],
    "own": [
@@ -498820,7 +498820,7 @@
   },
   "ROM 4:1": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ACT.2.38",
     "ROM.4.6-8",
     "1CO.9.27",
@@ -498836,7 +498836,7 @@
   },
   "ROM 5:2": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.c13.culture.the-key-terms-of-salvation",
     "COL.1.4-8"
    ],
@@ -498846,20 +498846,20 @@
   },
   "ROM 7:20": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "1JN.1.10"
    ]
   },
   "ROM 7:21": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.6.14.word.law",
     "1JN.1.10"
    ]
   },
   "ROM 7:22": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.6.14.word.law",
     "1JN.1.10"
    ],
@@ -498869,7 +498869,7 @@
   },
   "ROM 7:23": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.6.14.word.law",
     "1PE.2.11",
     "1JN.1.10"
@@ -498880,7 +498880,7 @@
   },
   "ROM 7:24": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.6.14.word.law",
     "ROM.8.10",
     "1JN.1.10"
@@ -498891,7 +498891,7 @@
   },
   "ROM 7:25": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "ROM.6.14.word.law",
     "ROM.8.1"
    ],
@@ -498901,7 +498901,7 @@
   },
   "LUK 24:13": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498911,7 +498911,7 @@
   },
   "LUK 24:14": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498920,7 +498920,7 @@
   },
   "LUK 24:15": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498929,7 +498929,7 @@
   },
   "LUK 24:16": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498939,7 +498939,7 @@
   },
   "LUK 24:17": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498949,7 +498949,7 @@
   },
   "LUK 24:18": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498959,7 +498959,7 @@
   },
   "LUK 24:19": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498972,7 +498972,7 @@
   },
   "LUK 24:20": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498985,7 +498985,7 @@
   },
   "LUK 24:21": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -498997,7 +498997,7 @@
   },
   "LUK 24:22": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -499006,7 +499006,7 @@
   },
   "LUK 24:23": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -499019,7 +499019,7 @@
   },
   "LUK 24:24": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -499031,7 +499031,7 @@
   },
   "LUK 24:25": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
@@ -499049,7 +499049,7 @@
   },
   "LUK 24:26": {
    "cited": [
-    "JER.c32.article.the-new-covenant",
+    "JER.c31.article.the-new-covenant",
     "MRK.c13.chart.insert",
     "MRK.16.12",
     "LUK.2.49",
