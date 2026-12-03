@@ -371,10 +371,19 @@ for (const [book, pages] of bookPages) {
     // In the introduction only the pictures are inserts; its text (Myriad, 8.5 pt and more) is never part of one.
     // The labels of a map are in the map's own font (Garamond, 10 pt: "SAMSON", "M e d i t e r r a n e a n", Judg.,
     // pdf page 411) and stay with the picture.
-    const ins = inserts(P).filter(x => !isIntro || x.kind === 'figure');
+    // A tinted background can be read as one box holding the page's pictures (Lam., pdf page 1289: the bands behind
+    // the introduction hold the sarcophagus of Ahiram); there each picture is a figure of its own, except the title
+    // banner at the top edge of the page.
+    const ins = isIntro
+      ? inserts(P).flatMap(x => x.kind === 'figure' ? [x] : (x.pics || [])
+        // a picture lying inside another is part of it (label plates on the plan of Philippi, pdf page 1938)
+        .filter((r, i, all) => r[1] > 60 && !all.some((o, j) => j !== i && o[0] <= r[0] + 2 && o[1] <= r[1] + 2 && o[2] >= r[2] - 2 && o[3] >= r[3] - 2 && (o[2] - o[0]) * (o[3] - o[1]) > (r[2] - r[0]) * (r[3] - r[1])))
+        .map(r => ({ kind: 'figure', r: [...r], lines: [], caption: [], credit: [] })))
+      : inserts(P);
     for (const l of lines) {
       const cx = (l.x0 + l.x1) / 2, cy = (l.top + l.y) / 2;
-      const introText = isIntro && !l.gotham && l.size >= 8.5 && l.chars.some(c => c.c.trim() && /Myriad/.test(c.font));
+      // (a label printed on a picture in the text's own font stays with the picture: "Acropolis", Phil., pdf page 1938)
+      const introText = isIntro && !l.gotham && l.size >= 8.5 && l.chars.some(c => c.c.trim() && /Myriad/.test(c.font)) && !ins.some(x => inside(x.r, cx, cy));
       l.insert = introText ? null : ins.find(x => inside(x.r, cx, cy));
       if (l.insert) l.insert.lines.push(l);
     }
