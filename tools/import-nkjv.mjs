@@ -379,17 +379,20 @@ for (const [book, pages] of bookPages) {
       if (l.insert) l.insert.lines.push(l);
     }
     // Captions and credits printed under or beside a picture.
-    let besideLast = null;
+    // A line that starts at the same x as the caption line just above it, right under it, goes on that caption: a short
+    // last line or a credit can end far from the picture (Josh., pdf page 367: "to meet Joshua at Gilgal (Josh. 9:4).")
+    // or fall past the 40 pt reach under a long caption (Lam., pdf page 1290: "© William D. Mounce").
+    let last = null;
+    const attach = (l, x) => { l.insert = x; (l.gotham ? x.caption : x.credit).push(l); last = l; };
     for (const l of lines.filter(l => !l.insert && (l.gotham && l.size < 7.5 || l.es && l.size < 7 && !l.chars.some(c => c.size > 8)))) {
+      if (last && Math.abs(l.x0 - last.x0) < 2 && l.top - last.y > -1 && l.top - last.y < 12) { attach(l, last.insert); continue; }
       const x = ins.filter(i => i.kind !== 'word').sort((a, b) => Math.abs(l.top - a.r[3]) - Math.abs(l.top - b.r[3]))[0];
-      if (x && l.top - x.r[3] < 40 && l.top > x.r[1] - 10 && l.x0 < x.r[2] + 4 && l.x1 > x.r[0] - 4) { l.insert = x; (l.gotham ? x.caption : x.credit).push(l); continue; }
+      if (x && l.top - x.r[3] < 40 && l.top > x.r[1] - 10 && l.x0 < x.r[2] + 4 && l.x1 > x.r[0] - 4) { attach(l, x); continue; }
       // In an introduction a caption may stand beside its picture, level with it (Jer., pdf page 1194: the brick of
       // Nebuchadnezzar, caption and credit to its left). Chapter pages are left alone: beside a picture there is the
-      // reference column. A short last line or the credit ends far from the picture: it follows the line above it when it
-      // starts at the same x, right under it (Josh., pdf page 367: "to meet Joshua at Gilgal (Josh. 9:4).").
-      const follows = besideLast && Math.abs(l.x0 - besideLast.x0) < 2 && l.top - besideLast.y > -1 && l.top - besideLast.y < 12;
-      const side = isIntro && (follows ? besideLast.insert : ins.find(i => l.top > i.r[1] - 4 && l.y < i.r[3] + 4 && (i.r[0] - l.x1 > -2 && i.r[0] - l.x1 < 30 || l.x0 - i.r[2] > -2 && l.x0 - i.r[2] < 30)));
-      if (side) { l.insert = side; (l.gotham ? side.caption : side.credit).push(l); besideLast = l; }
+      // reference column.
+      const side = isIntro && ins.find(i => l.top > i.r[1] - 4 && l.y < i.r[3] + 4 && (i.r[0] - l.x1 > -2 && i.r[0] - l.x1 < 30 || l.x0 - i.r[2] > -2 && l.x0 - i.r[2] < 30));
+      if (side) attach(l, side);
     }
     const byCol = (list, rows = false) => {
       if (!list.length) return [];
@@ -440,7 +443,8 @@ for (const [book, pages] of bookPages) {
     } else {
       // Verses.
       // A turnover holding only small capitals ("LORD?": L 9 pt, ORD 6 pt) is a verse line too, though its median size is small.
-      const smallCaps = l => l.max >= 8.5 && l.chars.every(c => !c.c.trim() || c.size >= 8.5 || /[A-Z]/.test(c.c));
+      // A cross-reference letter before it is still such a line ("ʲLORD.", Lam. 3:66, pdf page 1298).
+      const smallCaps = l => l.max >= 8.5 && l.chars.every(c => !c.c.trim() || c.size >= 8.5 || /[A-Z]/.test(c.c) || c.size < 7.5 && c.italic && /[a-z0-9]/.test(c.c));
       // Psalms: each psalm opens with a bold "PSALM 3" line (no chapter number), its title in 8 pt (left out, as in
       // VDCC, whose verse 1 is the first line of the psalm) and a 23 pt initial for the first letter (pdf page 873).
       const psalm = l => l.es && l.bold && l.max < 20 && /^\s*PSALM \d+\s*$/.test(l.text);

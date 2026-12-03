@@ -208761,6 +208761,2077 @@
    "title": "JEREMIAH",
    "pdf": 1192
   },
+  "LAM.1.2.word.weeps": {
+   "b": "LAM",
+   "k": "word",
+   "title": "weeps",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1291,
+   "page": 1256,
+   "refs": [
+    "LAM 1:2-16",
+    "JOB 30:31",
+    "2SA 1:12",
+    "GEN 29:11",
+    "RUT 1:9",
+    "JER 9:1",
+    "EZR 3:12",
+    "GEN 50:1",
+    "LAM 1:1-16"
+   ]
+  },
+  "LAM.c3.article.light-bearers": {
+   "b": "LAM",
+   "k": "article",
+   "title": "Light-bearers",
+   "chapter": 3,
+   "pdf": 1295,
+   "page": 1260,
+   "refs": [
+    "LAM 3:1-18",
+    "MAT 5:14-16",
+    "JHN 1:4-5",
+    "1JN 1:5"
+   ],
+   "text": "Light-bearers Today’s world is full of pain and bitterness. So many groups feel deep disappointment. So many problems seem to defy solutions. A glance at the daily headlines reveals a tide of distrust, discord, and disharmony sweeping the planet. Can Christians be effective in such an environment? Not unless they recognize the pain and perplexities that abound wherever real people encounter the re"
+  },
+  "LAM.5.21.word.renew": {
+   "b": "LAM",
+   "k": "word",
+   "title": "renew",
+   "from": "5:21",
+   "to": "5:21",
+   "pdf": 1300,
+   "page": 1265,
+   "refs": [
+    "LAM 5:21",
+    "2CH 24:4",
+    "PSA 103:5",
+    "PSA 51:10",
+    "ISA 61:4",
+    "LEV 26:10",
+    "EZK 11:19",
+    "EZK 18:31",
+    "PSA 40:3",
+    "ISA 42:9",
+    "ISA 43:19",
+    "ISA 62:2",
+    "ISA 65:17"
+   ]
+  },
+  "LAM.1.1": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:1",
+   "to": "1:1",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "How",
+     "v": "1:1",
+     "at": 0
+    },
+    {
+     "w": "lonely",
+     "v": "1:1",
+     "at": 4
+    },
+    {
+     "w": "like a widow",
+     "v": "1:1",
+     "at": 54
+    },
+    {
+     "w": "princess... slave"
+    }
+   ],
+   "refs": [
+    "LAM 2:1",
+    "LAM 4:1",
+    "ISA 1:21",
+    "ISA 14:4",
+    "JER 9:19",
+    "JER 48:17",
+    "EZK 26:17"
+   ]
+  },
+  "LAM.1.2": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "Among all her lovers",
+     "v": "1:2",
+     "at": 62
+    }
+   ],
+   "refs": [
+    "JER 3:1-6"
+   ]
+  },
+  "LAM.1.3": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:3",
+   "to": "1:3",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "Judah",
+     "v": "1:3",
+     "at": 0
+    },
+    {
+     "w": "captivity",
+     "v": "1:3",
+     "at": 20
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.4": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:4",
+   "to": "1:4",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "Zion",
+     "v": "1:4",
+     "at": 13
+    },
+    {
+     "w": "mourn",
+     "v": "1:4",
+     "at": 18
+    },
+    {
+     "w": "her gates",
+     "v": "1:4",
+     "at": 68
+    },
+    {
+     "w": "priests... virgins"
+    },
+    {
+     "w": "bitterness",
+     "v": "1:4",
+     "at": 151
+    }
+   ],
+   "refs": [
+    "PSA 24:7-10"
+   ]
+  },
+  "LAM.1.5": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:5",
+   "to": "1:5",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "the Lord has afflicted her",
+     "v": "1:5",
+     "at": 65
+    },
+    {
+     "w": "transgressions",
+     "v": "1:5",
+     "at": 124
+    },
+    {
+     "w": "Her children have gone into captivity",
+     "v": "1:5",
+     "at": 140
+    }
+   ],
+   "refs": [
+    "LEV 26:41",
+    "DEU 32:23-27"
+   ]
+  },
+  "LAM.1.6": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:6",
+   "to": "1:6",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "Daughter of Zion",
+     "v": "1:6",
+     "at": 13
+    },
+    {
+     "w": "All her splendor has departed",
+     "v": "1:6",
+     "at": 30
+    }
+   ],
+   "refs": [
+    "PSA 87:2",
+    "PSA 96:8",
+    "EZK 9:3",
+    "EZK 10:19",
+    "EZK 11:22"
+   ]
+  },
+  "LAM.1.7": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:7",
+   "to": "1:7",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "Jerusalem",
+     "v": "1:7",
+     "at": 43
+    },
+    {
+     "w": "Her pleasant things",
+     "v": "1:7",
+     "at": 67
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.8": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:8",
+   "to": "1:8",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "they have seen her nakedness",
+     "v": "1:8",
+     "at": 101
+    }
+   ],
+   "refs": [
+    "EZK 16:35-39",
+    "EZK 23:29"
+   ]
+  },
+  "LAM.1.9": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:9",
+   "to": "1:9",
+   "pdf": 1291,
+   "page": 1256,
+   "lemmas": [
+    {
+     "w": "her skirts. She did not consider her destiny"
+    }
+   ],
+   "refs": [
+    "DEU 32:29"
+   ]
+  },
+  "LAM.1.10": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:10",
+   "to": "1:10",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "sanctuary",
+     "v": "1:10",
+     "at": 103
+    }
+   ],
+   "refs": [
+    "DEU 23:3-4",
+    "NEH 13:3",
+    "EZK 44:7-9"
+   ]
+  },
+  "LAM.1.11": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:11",
+   "to": "1:11",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "They seek bread",
+     "v": "1:11",
+     "at": 21
+    },
+    {
+     "w": "See, O Lord",
+     "v": "1:11",
+     "at": 97
+    }
+   ],
+   "refs": [
+    "DEU 28:17-42",
+    "PSA 142:4"
+   ]
+  },
+  "LAM.1.12": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:12",
+   "to": "1:12",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "fierce anger",
+     "v": "1:12",
+     "at": 175
+    }
+   ],
+   "refs": [
+    "JOL 2:1-11",
+    "ZEP 1:14-18"
+   ]
+  },
+  "LAM.1.13": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:13",
+   "to": "1:13",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "fire",
+     "v": "1:13",
+     "at": 24
+    },
+    {
+     "w": "net",
+     "v": "1:13",
+     "at": 85
+    },
+    {
+     "w": "turned me back",
+     "v": "1:13",
+     "at": 105
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.14": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:14",
+   "to": "1:14",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "yoke of my transgressions",
+     "v": "1:14",
+     "at": 5
+    },
+    {
+     "w": "woven together by His hands... He made my strength fail"
+    },
+    {
+     "w": "Those whom I am not able to withstand",
+     "v": "1:14",
+     "at": 172
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.15": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:15",
+   "to": "1:15",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "The virgin daughter of Judah",
+     "v": "1:15",
+     "at": 160
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.16": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:16",
+   "to": "1:16",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "comforter... Is far from me"
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.17": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:17",
+   "to": "1:17",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "Spreads out her hands",
+     "v": "1:17",
+     "at": 5
+    },
+    {
+     "w": "an unclean thing",
+     "v": "1:17",
+     "at": 160
+    }
+   ],
+   "refs": [
+    "LAM 2:19",
+    "DEU 7:6"
+   ]
+  },
+  "LAM.1.18": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:18",
+   "to": "1:18",
+   "pdf": 1292,
+   "page": 1257,
+   "lemmas": [
+    {
+     "w": "The Lord is righteous",
+     "v": "1:18",
+     "at": 1
+    },
+    {
+     "w": "virgins... young men"
+    }
+   ],
+   "refs": [
+    "EXO 9:27",
+    "EZR 9:15",
+    "NEH 9:33",
+    "JER 12:1",
+    "LAM 2:4-21"
+   ]
+  },
+  "LAM.1.19": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:19",
+   "to": "1:19",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "priests... elders"
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.20": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:20",
+   "to": "1:20",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "sword",
+     "v": "1:20",
+     "at": 137
+    }
+   ],
+   "refs": []
+  },
+  "LAM.1.21": {
+   "b": "LAM",
+   "k": "note",
+   "from": "1:21",
+   "to": "1:21",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "All my enemies",
+     "v": "1:21",
+     "at": 54
+    },
+    {
+     "w": "Bring on the day",
+     "v": "1:21",
+     "at": 132
+    }
+   ],
+   "refs": [
+    "LAM 2:1-22"
+   ]
+  },
+  "LAM.2.1": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:1",
+   "to": "2:1",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "His anger",
+     "v": "2:1",
+     "at": 62
+    },
+    {
+     "w": "The beauty of Israel",
+     "v": "2:1",
+     "at": 111
+    },
+    {
+     "w": "footstool",
+     "v": "2:1",
+     "at": 158
+    }
+   ],
+   "refs": [
+    "PSA 77:9",
+    "ISA 64:11",
+    "1SA 4:21-22",
+    "PSA 78:60-61",
+    "1CH 28:2",
+    "1SA 4:4",
+    "2SA 6:2",
+    "PSA 80:1",
+    "PSA 99:1-5",
+    "PSA 132:7"
+   ]
+  },
+  "LAM.2.3": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:3",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "horn",
+     "v": "2:3",
+     "at": 37
+    },
+    {
+     "w": "drawn back His right hand",
+     "v": "2:3",
+     "at": 60
+    }
+   ],
+   "refs": [
+    "1SA 2:1",
+    "PSA 75:5",
+    "PSA 92:10",
+    "PSA 148:14",
+    "JER 48:25",
+    "EXO 15:6",
+    "PSA 20:6"
+   ]
+  },
+  "LAM.2.4": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:4",
+   "to": "2:4",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "like an enemy",
+     "v": "2:4",
+     "at": 9
+    },
+    {
+     "w": "with His right hand. All who were pleasing to His eye"
+    }
+   ],
+   "refs": [
+    "LAM 1:18"
+   ]
+  },
+  "LAM.2.5": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:5",
+   "to": "2:5",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "swallowed up",
+     "v": "2:5",
+     "at": 35
+    }
+   ],
+   "refs": [
+    "PRO 1:12",
+    "PRO 27:20",
+    "PRO 30:16"
+   ]
+  },
+  "LAM.2.6-7": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:6",
+   "to": "2:7",
+   "pdf": 1293,
+   "page": 1258,
+   "lemmas": [
+    {
+     "w": "Tabernacle",
+     "v": "2:6",
+     "at": 28
+    },
+    {
+     "w": "garden",
+     "v": "2:6",
+     "at": 56
+    },
+    {
+     "w": "altar... sanctuary... walls... house"
+    }
+   ],
+   "refs": [
+    "AMO 9:11"
+   ]
+  },
+  "LAM.2.8": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:8",
+   "to": "2:8",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "wall",
+     "v": "2:8",
+     "at": 37
+    }
+   ],
+   "refs": [
+    "2KI 25:9-10",
+    "JER 52:13-14"
+   ]
+  },
+  "LAM.2.9": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:9",
+   "to": "2:9",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "The Law is no more",
+     "v": "2:9",
+     "at": 123
+    },
+    {
+     "w": "her prophets find no vision",
+     "v": "2:9",
+     "at": 147
+    }
+   ],
+   "refs": [
+    "DEU 6:1-3",
+    "JER 42:4-7"
+   ]
+  },
+  "LAM.2.10": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:10",
+   "to": "2:10",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "dust",
+     "v": "2:10",
+     "at": 82
+    },
+    {
+     "w": "virgins of Jerusalem",
+     "v": "2:10",
+     "at": 142
+    }
+   ],
+   "refs": [
+    "JOB 16:15",
+    "ISA 29:4",
+    "MIC 1:10"
+   ]
+  },
+  "LAM.2.11": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:11",
+   "to": "2:11",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "My eyes fail with tears",
+     "v": "2:11",
+     "at": 0
+    },
+    {
+     "w": "Bile",
+     "v": "2:11",
+     "at": 50
+    }
+   ],
+   "refs": [
+    "LAM 1:2"
+   ]
+  },
+  "LAM.2.12": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:12",
+   "to": "2:12",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "Grain and wine",
+     "v": "2:12",
+     "at": 37
+    }
+   ],
+   "refs": []
+  },
+  "LAM.2.13": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:13",
+   "to": "2:13",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "How shall I console you",
+     "v": "2:13",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.2.14": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:14",
+   "to": "2:14",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "false and deceptive visions",
+     "v": "2:14",
+     "at": 32
+    },
+    {
+     "w": "prophets",
+     "v": "2:14",
+     "at": 5
+    }
+   ],
+   "refs": []
+  },
+  "LAM.2.15": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:15",
+   "to": "2:15",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "Shake their heads",
+     "v": "2:15",
+     "at": 55
+    },
+    {
+     "w": "the joy of the whole earth",
+     "v": "2:15",
+     "at": 163
+    }
+   ],
+   "refs": [
+    "PSA 22:7",
+    "PSA 109:25",
+    "JER 18:16",
+    "1KI 9:8",
+    "JOB 27:23",
+    "JER 19:8",
+    "JER 49:17",
+    "JER 50:13",
+    "EZK 27:36",
+    "ZEP 2:15",
+    "PSA 48:2",
+    "PSA 50:2",
+    "GEN 12:3",
+    "LAM 1:17"
+   ]
+  },
+  "LAM.2.17": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:17",
+   "to": "2:17",
+   "pdf": 1294,
+   "page": 1259,
+   "lemmas": [
+    {
+     "w": "The Lord has done what He purposed",
+     "v": "2:17",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "DEU 28:15-16",
+    "JER 51:12"
+   ]
+  },
+  "LAM.2.18": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:18",
+   "to": "2:18",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "wall",
+     "v": "2:18",
+     "at": 38
+    }
+   ],
+   "refs": [
+    "LAM 2:7-8"
+   ]
+  },
+  "LAM.2.19": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:19",
+   "to": "2:19",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "Arise",
+     "v": "2:19",
+     "at": 1
+    },
+    {
+     "w": "Lift your hands",
+     "v": "2:19",
+     "at": 123
+    }
+   ],
+   "refs": [
+    "LAM 1:17",
+    "PSA 134:2"
+   ]
+  },
+  "LAM.2.20": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:20",
+   "to": "2:20",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "Should the women eat their offspring",
+     "v": "2:20",
+     "at": 56
+    },
+    {
+     "w": "priest and prophet",
+     "v": "2:20",
+     "at": 137
+    }
+   ],
+   "refs": [
+    "LAM 4:10"
+   ]
+  },
+  "LAM.2.21": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:21",
+   "to": "2:21",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "Young and old",
+     "v": "2:21",
+     "at": 1
+    },
+    {
+     "w": "virgins... young men"
+    }
+   ],
+   "refs": [
+    "LAM 1:18",
+    "LAM 2:4"
+   ]
+  },
+  "LAM.2.22": {
+   "b": "LAM",
+   "k": "note",
+   "from": "2:22",
+   "to": "2:22",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "The terrors that surround me",
+     "v": "2:22",
+     "at": 36
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.1": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:1",
+   "to": "3:1",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "I am the man",
+     "v": "3:1",
+     "at": 0
+    },
+    {
+     "w": "The rod of His wrath",
+     "v": "3:1",
+     "at": 40
+    }
+   ],
+   "refs": [
+    "LAM 2:11",
+    "2SA 7:14",
+    "JOB 9:34",
+    "JOB 21:9",
+    "PSA 89:32",
+    "PRO 22:8",
+    "ISA 10:5"
+   ]
+  },
+  "LAM.3.2": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:2",
+   "to": "3:2",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "darkness",
+     "v": "3:2",
+     "at": 34
+    }
+   ],
+   "refs": [
+    "JOB 12:25",
+    "ISA 9:2",
+    "AMO 5:18"
+   ]
+  },
+  "LAM.3.4": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:4",
+   "to": "3:4",
+   "pdf": 1295,
+   "page": 1260,
+   "lemmas": [
+    {
+     "w": "He has aged my flesh",
+     "v": "3:4",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.6": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:6",
+   "to": "3:6",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "like the dead of long ago",
+     "v": "3:6",
+     "at": 29
+    },
+    {
+     "w": "Dark places",
+     "v": "3:6",
+     "at": 17
+    }
+   ],
+   "refs": [
+    "PSA 88:6"
+   ]
+  },
+  "LAM.3.7": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:7",
+   "to": "3:7",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "He has hedged me in",
+     "v": "3:7",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.8": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:8",
+   "to": "3:8",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "He shuts out my prayer",
+     "v": "3:8",
+     "at": 27
+    }
+   ],
+   "refs": [
+    "JER 11:14",
+    "JER 14:11"
+   ]
+  },
+  "LAM.3.9": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:9",
+   "to": "3:9",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "He has blocked my ways with hewn stone",
+     "v": "3:9",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.10-11": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:10",
+   "to": "3:11",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "bear",
+     "v": "3:10",
+     "at": 20
+    },
+    {
+     "w": "lion",
+     "v": "3:10",
+     "at": 47
+    }
+   ],
+   "refs": [
+    "HOS 13:8",
+    "AMO 5:19"
+   ]
+  },
+  "LAM.3.12-13": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:12",
+   "to": "3:13",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "He has bent His bow",
+     "v": "3:12",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "JOB 16:12-13",
+    "LAM 2:4"
+   ]
+  },
+  "LAM.3.14": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:14",
+   "to": "3:14",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "I have become the ridicule of all my people",
+     "v": "3:14",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "JER 20:7"
+   ]
+  },
+  "LAM.3.15": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:15",
+   "to": "3:15",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "Wormwood",
+     "v": "3:15",
+     "at": 55
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.16": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:16",
+   "to": "3:16",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "He has also broken my teeth with gravel",
+     "v": "3:16",
+     "at": 0
+    },
+    {
+     "w": "covered",
+     "v": "3:16",
+     "at": 45
+    },
+    {
+     "w": "ashes",
+     "v": "3:16",
+     "at": 61
+    }
+   ],
+   "refs": [
+    "JER 6:26"
+   ]
+  },
+  "LAM.3.19-20": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:19",
+   "to": "3:20",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "Remember",
+     "v": "3:19",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.21": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:21",
+   "to": "3:21",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "This I recall to my mind",
+     "v": "3:21",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.22": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:22",
+   "to": "3:22",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "consumed",
+     "v": "3:22",
+     "at": 38
+    },
+    {
+     "w": "mercies",
+     "v": "3:22",
+     "at": 19
+    },
+    {
+     "w": "compassions",
+     "v": "3:22",
+     "at": 60
+    }
+   ],
+   "refs": [
+    "LAM 2:1-5",
+    "LAM 2:1-4"
+   ]
+  },
+  "LAM.3.23": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:23",
+   "to": "3:23",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "new every morning",
+     "v": "3:23",
+     "at": 9
+    },
+    {
+     "w": "Great is Your faithfulness",
+     "v": "3:23",
+     "at": 28
+    }
+   ],
+   "refs": [
+    "EXO 34:6-7",
+    "JHN 1:14"
+   ]
+  },
+  "LAM.3.24": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:24",
+   "to": "3:24",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "The Lord is my portion",
+     "v": "3:24",
+     "at": 1
+    },
+    {
+     "w": "I hope in Him",
+     "v": "3:24",
+     "at": 51
+    }
+   ],
+   "refs": [
+    "NUM 18:20",
+    "PSA 16:5",
+    "PSA 73:26",
+    "PSA 119:57",
+    "PSA 142:5"
+   ]
+  },
+  "LAM.3.25": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:25",
+   "to": "3:25",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "those who wait",
+     "v": "3:25",
+     "at": 20
+    }
+   ],
+   "refs": [
+    "PSA 40:1",
+    "ISA 40:31"
+   ]
+  },
+  "LAM.3.26": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:26",
+   "to": "3:26",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "good",
+     "v": "3:26",
+     "at": 6
+    },
+    {
+     "w": "hope and wait quietly",
+     "v": "3:26",
+     "at": 27
+    },
+    {
+     "w": "salvation of the Lord",
+     "v": "3:26",
+     "at": 57
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.27": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:27",
+   "to": "3:27",
+   "pdf": 1296,
+   "page": 1261,
+   "lemmas": [
+    {
+     "w": "Youth",
+     "v": "3:27",
+     "at": 45
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.29": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:29",
+   "to": "3:29",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "Put his mouth in the dust",
+     "v": "3:29",
+     "at": 8
+    },
+    {
+     "w": "Hope",
+     "v": "3:29",
+     "at": 51
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.31-32": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:31",
+   "to": "3:32",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "cast off",
+     "v": "3:31",
+     "at": 22
+    }
+   ],
+   "refs": [
+    "GEN 12:1-3",
+    "GEN 15:13-21",
+    "GEN 22:15-18"
+   ]
+  },
+  "LAM.3.34-36": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:34",
+   "to": "3:36",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "before the face of the Most High",
+     "v": "3:35",
+     "at": 36
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.40-42": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:40",
+   "to": "3:42",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "turn back",
+     "v": "3:40",
+     "at": 44
+    },
+    {
+     "w": "lift our hearts and hands",
+     "v": "3:41",
+     "at": 7
+    }
+   ],
+   "refs": [
+    "LAM 5:21",
+    "JER 3:1",
+    "LAM 2:19"
+   ]
+  },
+  "LAM.3.44": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:44",
+   "to": "3:44",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "cloud",
+     "v": "3:44",
+     "at": 33
+    }
+   ],
+   "refs": [
+    "LAM 2:1",
+    "JER 14:12",
+    "JER 7:16",
+    "JER 11:14",
+    "JER 14:11"
+   ]
+  },
+  "LAM.3.47": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:47",
+   "to": "3:47",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "Desolation and destruction",
+     "v": "3:47",
+     "at": 36
+    }
+   ],
+   "refs": []
+  },
+  "LAM.3.49-51": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:49",
+   "to": "3:51",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "Daughters of my city",
+     "v": "3:51",
+     "at": 54
+    }
+   ],
+   "refs": [
+    "LAM 1:2",
+    "LAM 2:11"
+   ]
+  },
+  "LAM.3.52-54": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:52",
+   "to": "3:54",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "silenced my life in the pit",
+     "v": "3:53",
+     "at": 5
+    },
+    {
+     "w": "The waters",
+     "v": "3:54",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "JER 38:4-6",
+    "PSA 28:1",
+    "PSA 30:3",
+    "PSA 40:2",
+    "PSA 69:2"
+   ]
+  },
+  "LAM.3.55-57": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:55",
+   "to": "3:57",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "name",
+     "v": "3:55",
+     "at": 17
+    }
+   ],
+   "refs": [
+    "EXO 3:14-15"
+   ]
+  },
+  "LAM.3.58-60": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:58",
+   "to": "3:60",
+   "pdf": 1297,
+   "page": 1262,
+   "lemmas": [
+    {
+     "w": "pleaded the case",
+     "v": "3:58",
+     "at": 17
+    },
+    {
+     "w": "You have redeemed my life",
+     "v": "3:58",
+     "at": 47
+    }
+   ],
+   "refs": [
+    "JER 2:1",
+    "JER 3:5"
+   ]
+  },
+  "LAM.3.61-63": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:61",
+   "to": "3:63",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "enemies",
+     "v": "3:62",
+     "at": 15
+    }
+   ],
+   "refs": [
+    "LAM 1:21"
+   ]
+  },
+  "LAM.3.64-66": {
+   "b": "LAM",
+   "k": "note",
+   "from": "3:64",
+   "to": "3:66",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "Repay them, O Lord",
+     "v": "3:64",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.1-2": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:1",
+   "to": "4:2",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "stones. precious sons"
+    },
+    {
+     "w": "clay pots",
+     "v": "4:2",
+     "at": 75
+    }
+   ],
+   "refs": [
+    "EXO 4:22",
+    "EXO 19:5-6"
+   ]
+  },
+  "LAM.4.3": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:3",
+   "to": "4:3",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "Jackals",
+     "v": "4:3",
+     "at": 9
+    },
+    {
+     "w": "Ostriches",
+     "v": "4:3",
+     "at": 106
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.4": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:4",
+   "to": "4:4",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "The tongue of the infant",
+     "v": "4:4",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "LAM 2:11-13"
+   ]
+  },
+  "LAM.4.5": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:5",
+   "to": "4:5",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "delicacies",
+     "v": "4:5",
+     "at": 14
+    },
+    {
+     "w": "heaps",
+     "v": "4:5",
+     "at": 103
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.7-8": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:7",
+   "to": "4:8",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "Nazirites",
+     "v": "4:7",
+     "at": 4
+    },
+    {
+     "w": "Like sapphire... soot"
+    }
+   ],
+   "refs": [
+    "NUM 6:1-21"
+   ]
+  },
+  "LAM.4.9": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:9",
+   "to": "4:9",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "better",
+     "v": "4:9",
+     "at": 29
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.10": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:10",
+   "to": "4:10",
+   "pdf": 1298,
+   "page": 1263,
+   "lemmas": [
+    {
+     "w": "compassionate women. cooked their own children"
+    }
+   ],
+   "refs": [
+    "LAM 2:20"
+   ]
+  },
+  "LAM.4.13-14": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:13",
+   "to": "4:14",
+   "pdf": 1299,
+   "page": 1264,
+   "refs": [
+    "JER 8:10",
+    "JER 14:18"
+   ]
+  },
+  "LAM.4.15-16": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:15",
+   "to": "4:16",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "the Lord scattered them",
+     "v": "4:16",
+     "at": 12
+    },
+    {
+     "w": "the face of the Lord",
+     "v": "4:16",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.17-19": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:17",
+   "to": "4:19",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "a nation that could not save us",
+     "v": "4:17",
+     "at": 87
+    }
+   ],
+   "refs": [
+    "EZK 29:16"
+   ]
+  },
+  "LAM.4.20": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:20",
+   "to": "4:20",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "the breath",
+     "v": "4:20",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.4.21-22": {
+   "b": "LAM",
+   "k": "note",
+   "from": "4:21",
+   "to": "4:22",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "daughter of Edom",
+     "v": "4:21",
+     "at": 23
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.2-3": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:2",
+   "to": "5:3",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "inheritance",
+     "v": "5:2",
+     "at": 4
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.4-6": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:4",
+   "to": "5:6",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "the Egyptians",
+     "v": "5:6",
+     "at": 26
+    },
+    {
+     "w": "the Assyrians",
+     "v": "5:6",
+     "at": 44
+    }
+   ],
+   "refs": [
+    "LAM 4:17-19"
+   ]
+  },
+  "LAM.5.8-9": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:8",
+   "to": "5:9",
+   "pdf": 1299,
+   "page": 1264,
+   "lemmas": [
+    {
+     "w": "lives",
+     "v": "5:9",
+     "at": 36
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.10": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:10",
+   "to": "5:10",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "Our skin is hot",
+     "v": "5:10",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.11-13": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:11",
+   "to": "5:13",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "women, princes, elders"
+    },
+    {
+     "w": "young men",
+     "v": "5:13",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.14": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:14",
+   "to": "5:14",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "gate... music"
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.15": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:15",
+   "to": "5:15",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "joy... dance"
+    }
+   ],
+   "refs": [
+    "ECC 3:4"
+   ]
+  },
+  "LAM.5.16": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:16",
+   "to": "5:16",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "The crown has fallen from our head",
+     "v": "5:16",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.17": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:17",
+   "to": "5:17",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "our heart is faint... our eyes grow dim"
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.18": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:18",
+   "to": "5:18",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "foxes",
+     "v": "5:18",
+     "at": 46
+    }
+   ],
+   "refs": []
+  },
+  "LAM.5.19": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:19",
+   "to": "5:19",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "You, O Lord, remain forever",
+     "v": "5:19",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "PSA 80:1-2",
+    "PSA 89:3-4",
+    "PSA 103:19"
+   ]
+  },
+  "LAM.5.21": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:21",
+   "to": "5:21",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "turn",
+     "v": "5:21",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "LAM 1:13",
+    "LAM 3:40",
+    "JER 3:1-22",
+    "JER 4:1"
+   ]
+  },
+  "LAM.5.21-22": {
+   "b": "LAM",
+   "k": "note",
+   "from": "5:21",
+   "to": "5:22",
+   "pdf": 1300,
+   "page": 1265,
+   "lemmas": [
+    {
+     "w": "Unless You have utterly rejected us",
+     "v": "5:22",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "JER 14:19"
+   ]
+  },
+  "LAM.intro": {
+   "b": "LAM",
+   "k": "intro",
+   "title": "LAMENTATIONS",
+   "pdf": 1289
+  },
   "MAT.c2.culture.the-wise-men": {
    "b": "MAT",
    "k": "culture",
@@ -309458,6 +311529,7 @@
     "ISA.49.6",
     "JER.4.2",
     "JER.16.19-20",
+    "LAM.3.31-32",
     "MAT.28.19-20",
     "LUK.1.54-55",
     "LUK.21.33",
@@ -309544,6 +311616,8 @@
     "ISA.61.9",
     "JER.4.2",
     "JER.16.19-20",
+    "LAM.2.15",
+    "LAM.3.31-32",
     "MAT.c2.chart.the-prophecies-of-jesus-birth",
     "MAT.c26.chart.the-meaning-of-messiah",
     "MAT.28.19-20",
@@ -309611,6 +311685,7 @@
     "ISA.49.6",
     "JER.4.2",
     "JER.16.19-20",
+    "LAM.3.31-32",
     "MAT.28.19-20",
     "LUK.1.54-55",
     "LUK.21.33",
@@ -310546,6 +312621,7 @@
     "1KI.8.20",
     "PSA.105.5",
     "ISA.41.9",
+    "LAM.3.31-32",
     "MAT.22.32",
     "GAL.3.19-20"
    ],
@@ -310589,6 +312665,7 @@
     "1KI.4.20-21",
     "1KI.8.20",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "GAL.3.19-20"
    ],
@@ -310636,6 +312713,7 @@
     "1KI.4.20-21",
     "1KI.8.20",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "GAL.3.19-20"
    ],
@@ -310689,6 +312767,7 @@
     "1KI.8.20",
     "EZR.9.1",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "GAL.3.19-20",
     "1TH.2.16"
@@ -310734,6 +312813,7 @@
     "1KI.8.20",
     "EZR.9.1",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "GAL.3.19-20"
    ],
@@ -310801,6 +312881,7 @@
     "PSA.72.8-10",
     "PSA.105.5",
     "ISA.27.12",
+    "LAM.3.31-32",
     "MAT.22.32",
     "LUK.21.33",
     "ROM.4.11-12",
@@ -310858,6 +312939,7 @@
     "NEH.9.7-8",
     "PSA.72.8-10",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "LUK.21.33"
    ],
@@ -310912,6 +312994,7 @@
     "NEH.9.7-8",
     "PSA.72.8-10",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "LUK.21.33"
    ],
@@ -310966,6 +313049,7 @@
     "NEH.9.7-8",
     "PSA.72.8-10",
     "PSA.105.5",
+    "LAM.3.31-32",
     "MAT.22.32",
     "LUK.21.33"
    ],
@@ -312007,6 +314091,7 @@
     "EXO.33.1",
     "NUM.22.22-30",
     "2SA.c5.chart.the-city-of-the-jebusites-david-s-jerusa",
+    "LAM.3.31-32",
     "JHN.1.18.word.the-only-begotten-son"
    ],
    "covers": [
@@ -312036,6 +314121,7 @@
     "ISA.1.9",
     "ISA.45.23",
     "ISA.49.18",
+    "LAM.3.31-32",
     "MAT.5.33-34",
     "LUK.1.54-55",
     "JHN.1.18.word.the-only-begotten-son"
@@ -312073,6 +314159,7 @@
     "PSA.105.8",
     "ISA.1.9",
     "ISA.48.19",
+    "LAM.3.31-32",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -312105,6 +314192,7 @@
     "2SA.c5.chart.the-city-of-the-jebusites-david-s-jerusa",
     "PSA.105.8",
     "ISA.1.9",
+    "LAM.3.31-32",
     "MAT.c26.chart.the-meaning-of-messiah",
     "LUK.1.54-55"
    ],
@@ -312392,6 +314480,7 @@
     "PSA.84.9",
     "PSA.132.11-12",
     "JER.1.10.word.build",
+    "LAM.5.19",
     "MAT.22.42"
    ],
    "covers": [
@@ -313990,6 +316079,7 @@
     "ISA.58.8",
     "ISA.59.9",
     "ISA.60.1",
+    "LAM.3.2",
     "MAT.4.15-16",
     "JHN.1.5"
    ],
@@ -314838,6 +316928,7 @@
     "ISA.43.15",
     "ISA.49.26",
     "ISA.52.6",
+    "LAM.3.55-57",
     "MAT.14.27",
     "MAT.22.32",
     "LUK.20.38",
@@ -314892,6 +316983,7 @@
     "ISA.42.8",
     "ISA.43.15",
     "ISA.49.26",
+    "LAM.3.55-57",
     "MAT.22.32",
     "LUK.20.38",
     "JHN.1.12"
@@ -316952,7 +319044,8 @@
     "ISA.26.8",
     "ISA.37.23",
     "ISA.40.31",
-    "ISA.51.5"
+    "ISA.51.5",
+    "LAM.3.25"
    ],
    "own": [
     "PSA.40.1"
@@ -319829,6 +321922,7 @@
     "JDG.6.5",
     "1SA.2.9.word.darkness",
     "PSA.97.2",
+    "LAM.1.12",
     "1TH.5.2-11"
    ]
   },
@@ -319837,7 +321931,8 @@
     "GEN.15.17",
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "JER.4.4"
+    "JER.4.4",
+    "LAM.1.12"
    ]
   },
   "ZEP 1:14": {
@@ -319845,6 +321940,7 @@
     "GEN.15.17",
     "PSA.21.8-10",
     "ISA.51.5",
+    "LAM.1.12",
     "MAT.3.2",
     "1TH.5.2-11",
     "1TH.5.2",
@@ -319855,6 +321951,7 @@
    "cited": [
     "GEN.15.17",
     "PSA.97.2",
+    "LAM.1.12",
     "MAT.3.2",
     "LUK.23.45",
     "1TH.5.2-11",
@@ -319864,6 +321961,7 @@
   "ZEP 1:16": {
    "cited": [
     "GEN.15.17",
+    "LAM.1.12",
     "MAT.3.2",
     "1TH.5.2"
    ]
@@ -324496,7 +326594,8 @@
     "GEN.29.11"
    ],
    "cited": [
-    "EXO.2.15"
+    "EXO.2.15",
+    "LAM.1.2.word.weeps"
    ]
   },
   "GEN 29:16": {
@@ -330492,6 +332591,7 @@
     "GEN.49.26",
     "JDG.13.5",
     "JER.7.29",
+    "LAM.4.7-8",
     "LUK.1.15"
    ],
    "covers": [
@@ -330505,6 +332605,7 @@
     "1SA.1.11",
     "PSA.71.17.word.wondrous-works",
     "JER.7.29",
+    "LAM.4.7-8",
     "LUK.1.15"
    ],
    "covers": [
@@ -330520,6 +332621,7 @@
     "JDG.13.5",
     "1SA.1.11",
     "JER.7.29",
+    "LAM.4.7-8",
     "LUK.1.15"
    ],
    "covers": [
@@ -330536,6 +332638,7 @@
     "JDG.13.5",
     "1SA.1.11",
     "JER.7.29",
+    "LAM.4.7-8",
     "LUK.1.15"
    ],
    "covers": [
@@ -330549,7 +332652,8 @@
     "GEN.49.26",
     "JDG.13.5",
     "1SA.1.11",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10",
@@ -330565,7 +332669,8 @@
     "NUM.5.3",
     "JDG.13.5",
     "1SA.1.11",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10",
@@ -330576,7 +332681,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10",
@@ -330590,7 +332696,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10",
@@ -330601,7 +332708,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330614,7 +332722,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330624,7 +332733,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330635,6 +332745,7 @@
     "GEN.49.26",
     "JDG.13.5",
     "JER.7.29",
+    "LAM.4.7-8",
     "ACT.8.32.word.lamb"
    ],
    "covers": [
@@ -330645,7 +332756,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330660,6 +332772,7 @@
     "JDG.9.16.word.sincerity",
     "JDG.13.5",
     "JER.7.29",
+    "LAM.4.7-8",
     "1PE.1.19"
    ],
    "covers": [
@@ -330670,7 +332783,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330680,7 +332794,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330690,7 +332805,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330700,7 +332816,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330710,7 +332827,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330720,7 +332838,8 @@
    "cited": [
     "GEN.49.26",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330731,7 +332850,8 @@
     "GEN.49.26",
     "DEU.12.6",
     "JDG.13.5",
-    "JER.7.29"
+    "JER.7.29",
+    "LAM.4.7-8"
    ],
    "covers": [
     "NUM.5.1-10.10"
@@ -330819,6 +332939,9 @@
   "GEN 50:1": {
    "own": [
     "GEN.50.1"
+   ],
+   "cited": [
+    "LAM.1.2.word.weeps"
    ]
   },
   "GEN 45:1": {
@@ -332707,6 +334830,7 @@
     "ISA.1.2",
     "ISA.37.22",
     "ISA.43.1",
+    "LAM.4.1-2",
     "HEB.1.6.word.firstborn"
    ],
    "own": [
@@ -332892,6 +335016,7 @@
     "JOB.1.7",
     "PSA.135.1-4",
     "ISA.49.6",
+    "LAM.4.1-2",
     "EPH.1.14",
     "HEB.8.7"
    ],
@@ -332910,6 +335035,7 @@
     "ISA.49.6",
     "ISA.61.6",
     "ISA.62.12",
+    "LAM.4.1-2",
     "REV.1.6"
    ]
   },
@@ -333859,7 +335985,8 @@
     "ISA.26.8",
     "ISA.33.2",
     "ISA.49.14",
-    "ISA.51.5"
+    "ISA.51.5",
+    "LAM.3.25"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -333914,6 +336041,7 @@
     "ISA.48.9",
     "ISA.49.26",
     "ISA.57.15",
+    "LAM.3.23",
     "MRK.6.34",
     "JHN.1.14"
    ],
@@ -334123,6 +336251,7 @@
     "ISA.33.22",
     "ISA.40.5",
     "ISA.40.7-8",
+    "LAM.3.23",
     "MRK.9.2",
     "MRK.14.63-64",
     "JHN.7.39.word.glorify",
@@ -334892,6 +337021,7 @@
     "ISA.42.10-11",
     "ISA.63.12",
     "JER.21.5",
+    "LAM.2.3",
     "REV.15.3-4"
    ],
    "covers": [
@@ -335651,7 +337781,8 @@
   "EXO 9:27": {
    "cited": [
     "EXO.5.2",
-    "EXO.7.13"
+    "EXO.7.13",
+    "LAM.1.18"
    ],
    "own": [
     "EXO.9.27"
@@ -337758,7 +339889,8 @@
     "PSA.28.1-2",
     "PSA.63.3-5",
     "PSA.77.1-2",
-    "PSA.135.1-4"
+    "PSA.135.1-4",
+    "LAM.2.19"
    ],
    "covers": [
     "PSA.134.1-2"
@@ -341660,7 +343792,8 @@
     "PSA.145.8",
     "ISA.1.9",
     "ISA.49.26",
-    "JER.32.18-19"
+    "JER.32.18-19",
+    "LAM.3.23"
    ],
    "own": [
     "EXO.34.7"
@@ -342758,6 +344891,7 @@
     "EXO.25.22",
     "ISA.60.13",
     "ISA.66.1",
+    "LAM.2.1",
     "1JN.2.2"
    ],
    "own": [
@@ -343123,7 +345257,8 @@
    "cited": [
     "EXO.26.1",
     "JOS.18.1",
-    "JDG.18.31"
+    "JDG.18.31",
+    "LAM.2.1"
    ],
    "covers": [
     "PSA.78.58-64"
@@ -347401,6 +349536,7 @@
     "ISA.10.17-18",
     "ISA.40.7-8",
     "ISA.59.9",
+    "LAM.c3.article.light-bearers",
     "MRK.14.63-64",
     "JHN.7.39.word.glorify",
     "JHN.1.11",
@@ -347426,6 +349562,7 @@
     "ISA.10.17-18",
     "ISA.40.7-8",
     "ISA.59.9",
+    "LAM.c3.article.light-bearers",
     "MRK.14.63-64",
     "JHN.7.39.word.glorify",
     "JHN.1.11",
@@ -350387,6 +352524,7 @@
     "LEV.16.16.word.transgressions",
     "ISA.63.16",
     "JER.35.6-10",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -352738,6 +354876,7 @@
     "ISA.48.6",
     "ISA.60.19-20",
     "ISA.66.22",
+    "LAM.5.21.word.renew",
     "MRK.13.31",
     "REV.21.1-2"
    ],
@@ -357568,7 +359707,8 @@
     "LEV.26.10"
    ],
    "cited": [
-    "PSA.147.7-9"
+    "PSA.147.7-9",
+    "LAM.5.21.word.renew"
    ]
   },
   "LEV 26:11": {
@@ -357702,7 +359842,13 @@
   "LAM 2:20": {
    "cited": [
     "LEV.26.29",
-    "DEU.28.52-57"
+    "DEU.28.52-57",
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.4.10"
+   ],
+   "own": [
+    "LAM.2.20"
    ]
   },
   "LAM 4:10": {
@@ -357710,7 +359856,11 @@
     "LEV.26.29",
     "DEU.28.52-57",
     "PSA.79.2-4",
-    "ISA.49.26"
+    "ISA.49.26",
+    "LAM.2.20"
+   ],
+   "own": [
+    "LAM.4.10"
    ]
   },
   "LEV 26:30": {
@@ -359018,7 +361168,8 @@
   "1SA 2:1": {
    "cited": [
     "NUM.7.10.word.dedication",
-    "1SA.7.5"
+    "1SA.7.5",
+    "LAM.2.3"
    ],
    "own": [
     "1SA.2.1"
@@ -363734,7 +365885,8 @@
     "2CH.34.31",
     "PSA.16.5-8",
     "PSA.119.1",
-    "ISA.33.22"
+    "ISA.33.22",
+    "LAM.2.9"
    ],
    "own": [
     "DEU.6.3"
@@ -364718,7 +366870,8 @@
    ],
    "cited": [
     "JOS.13.14",
-    "2CH.31.4"
+    "2CH.31.4",
+    "LAM.3.24"
    ]
   },
   "ROM 8:17": {
@@ -365669,7 +367822,8 @@
     "NUM.22.5",
     "JOS.13.22",
     "JDG.11.24",
-    "RUT.1.4"
+    "RUT.1.4",
+    "LAM.1.10"
    ],
    "covers": [
     "DEU.23.3-5"
@@ -368374,6 +370528,9 @@
     "JER.2.1-3",
     "JER.3.12",
     "JER.15.19",
+    "LAM.1.2",
+    "LAM.3.58-60",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ]
@@ -368628,7 +370785,8 @@
     "2CH.34.31",
     "PSA.16.5-8",
     "PSA.119.1",
-    "ISA.33.22"
+    "ISA.33.22",
+    "LAM.2.9"
    ],
    "own": [
     "DEU.6.1"
@@ -368908,6 +371066,7 @@
     "PSA.135.1-4",
     "ISA.43.4",
     "JER.7.7",
+    "LAM.1.17",
     "EPH.1.14"
    ]
   },
@@ -369224,6 +371383,7 @@
     "ISA.37.35",
     "ISA.55.3",
     "JER.33.17-18",
+    "LAM.3.1",
     "MAT.c26.chart.the-meaning-of-messiah",
     "MAT.20.30",
     "MAT.22.42",
@@ -370322,7 +372482,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.2.17"
    ]
   },
   "JER 17:5": {
@@ -370846,7 +373007,8 @@
     "2CH.34.31",
     "PSA.16.5-8",
     "PSA.119.1",
-    "ISA.33.22"
+    "ISA.33.22",
+    "LAM.2.9"
    ],
    "own": [
     "DEU.6.2"
@@ -372251,6 +374413,7 @@
     "2KI.22.16",
     "2CH.6.25",
     "ISA.59.10",
+    "LAM.1.11",
     "ROM.c1.article.salvation"
    ]
   },
@@ -372262,7 +374425,8 @@
     "1KI.8.35-40",
     "2KI.22.16",
     "2CH.6.25",
-    "ISA.65.23"
+    "ISA.65.23",
+    "LAM.1.11"
    ],
    "own": [
     "DEU.28.30-32"
@@ -372274,7 +374438,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ],
    "covers": [
     "DEU.28.30-32"
@@ -372286,7 +374451,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ],
    "covers": [
     "DEU.28.30-32"
@@ -372298,7 +374464,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 4:42": {
@@ -375188,6 +377355,7 @@
     "PSA.18.30.word.shield",
     "PSA.84.9",
     "PSA.132.11-12",
+    "LAM.5.19",
     "MAT.22.42"
    ],
    "own": [
@@ -375873,7 +378041,8 @@
    "cited": [
     "JDG.11.24",
     "RUT.1.4",
-    "2CH.6.3.word.assembly"
+    "2CH.6.3.word.assembly",
+    "LAM.1.10"
    ]
   },
   "DEU 23:6": {
@@ -376731,6 +378900,7 @@
     "2SA.24.13",
     "2KI.22.16",
     "ISA.5.6",
+    "LAM.2.17",
     "JHN.7.49"
    ]
   },
@@ -376742,7 +378912,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "PSA 112:10": {
@@ -376762,7 +378933,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:22": {
@@ -376774,7 +378946,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:23": {
@@ -376786,7 +378959,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:24": {
@@ -376798,7 +378972,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:26": {
@@ -376810,7 +378985,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.9.22",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "1SA 31:11": {
@@ -376862,7 +379038,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:28": {
@@ -376873,7 +379050,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "1SA 5:6": {
@@ -376942,7 +379120,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.22.16",
-    "JOB.2.7"
+    "JOB.2.7",
+    "LAM.1.11"
    ]
   },
   "JOB 2:7": {
@@ -376962,7 +379141,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:38": {
@@ -376973,7 +379153,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:39": {
@@ -376984,7 +379165,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:40": {
@@ -376995,7 +379177,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:41": {
@@ -377007,7 +379190,8 @@
     "1SA.12.25",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:42": {
@@ -377019,7 +379203,8 @@
     "1SA.12.25",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:43": {
@@ -378478,7 +380663,8 @@
    ],
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.5"
    ]
   },
   "DEU 32:25": {
@@ -378487,7 +380673,8 @@
    ],
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.5"
    ]
   },
   "JOL 2:29": {
@@ -378556,7 +380743,8 @@
    ],
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.9"
    ]
   },
   "DEU 32:30": {
@@ -379811,7 +381999,8 @@
    "cited": [
     "JOS.13.7.word.inheritance",
     "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
-    "ISA.57.6"
+    "ISA.57.6",
+    "LAM.3.24"
    ],
    "own": [
     "PSA.16.5-8"
@@ -383053,7 +385242,12 @@
   "LAM 2:10": {
    "cited": [
     "JOS.7.6",
-    "JOB.10.15-16"
+    "JOB.10.15-16",
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.10"
    ]
   },
   "2SA 3:35": {
@@ -388248,6 +390442,9 @@
   "LAM 3:26": {
    "cited": [
     "JDG.15.18.word.deliverance"
+   ],
+   "own": [
+    "LAM.3.26"
    ]
   },
   "JER 3:23": {
@@ -388683,7 +390880,8 @@
     "2SA.24.13",
     "1KI.8.35-40",
     "2KI.9.22",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "JDG 4:5": {
@@ -392199,49 +394397,57 @@
    "cited": [
     "JDG.6.5",
     "PSA.21.8-10",
+    "LAM.1.12",
     "1TH.5.2-11"
    ]
   },
   "JOL 2:4": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:5": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:6": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:7": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:8": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:9": {
    "cited": [
     "JDG.6.5",
-    "1SA.2.9.word.darkness"
+    "1SA.2.9.word.darkness",
+    "LAM.1.12"
    ]
   },
   "JOL 2:10": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
+    "LAM.1.12",
     "LUK.23.45"
    ]
   },
@@ -392251,6 +394457,7 @@
     "1SA.2.9.word.darkness",
     "ISA.13.3-4",
     "JER.30.5-6",
+    "LAM.1.12",
     "LUK.23.45"
    ]
   },
@@ -394619,7 +396826,8 @@
   },
   "EZK 44:9": {
    "cited": [
-    "RUT.2.10.word.foreigner"
+    "RUT.2.10.word.foreigner",
+    "LAM.1.10"
    ]
   },
   "ISA 56:3": {
@@ -394820,7 +397028,8 @@
    ],
    "cited": [
     "RUT.3.1",
-    "1SA.22.3"
+    "1SA.22.3",
+    "LAM.1.2.word.weeps"
    ]
   },
   "RUT 1:10": {
@@ -395547,7 +397756,8 @@
     "1SA.4.4",
     "1SA.7.2",
     "2SA.5.10",
-    "EZR.1.2"
+    "EZR.1.2",
+    "LAM.2.1"
    ],
    "own": [
     "2SA.6.2.word.ark",
@@ -397055,6 +399265,9 @@
   "LAM 5:15": {
    "cited": [
     "1SA.18.6.word.dancing"
+   ],
+   "own": [
+    "LAM.5.15"
    ]
   },
   "PSA 150:4": {
@@ -400065,7 +402278,8 @@
     "2KI.c18.article.the-danger-of-relics",
     "1CH.15.1",
     "EZR.1.2",
-    "PSA.78.58-64"
+    "PSA.78.58-64",
+    "LAM.2.1"
    ]
   },
   "2KI 19:15": {
@@ -400083,7 +402297,9 @@
     "2SA.6.2",
     "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
     "PSA.18.10-12",
-    "ECC.12.11"
+    "ECC.12.11",
+    "LAM.2.1",
+    "LAM.5.19"
    ],
    "own": [
     "PSA.80.1-2"
@@ -400095,7 +402311,8 @@
     "2SA.6.2",
     "PSA.74.12",
     "PSA.93.1-2",
-    "PSA.148.14"
+    "PSA.148.14",
+    "LAM.2.1"
    ],
    "own": [
     "PSA.99.1-2"
@@ -400189,7 +402406,8 @@
     "1SA.4.21"
    ],
    "cited": [
-    "2CH.1.3"
+    "2CH.1.3",
+    "LAM.2.1"
    ]
   },
   "ZEP 1:9": {
@@ -400451,7 +402669,14 @@
    "cited": [
     "1SA.7.6",
     "1SA.11.11",
-    "ISA.51.19-20"
+    "ISA.51.19-20",
+    "LAM.1.17",
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.3.40-42"
+   ],
+   "own": [
+    "LAM.2.19"
    ]
   },
   "1SA 7:7": {
@@ -401261,7 +403486,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:18": {
@@ -401269,7 +403495,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:19": {
@@ -401277,7 +403504,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "2KI.22.16",
-    "ISA.5.6"
+    "ISA.5.6",
+    "LAM.1.11"
    ]
   },
   "DEU 28:34": {
@@ -401285,7 +403513,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:36": {
@@ -401293,7 +403522,8 @@
     "1SA.12.15",
     "2SA.24.13",
     "1KI.8.35-40",
-    "2KI.22.16"
+    "2KI.22.16",
+    "LAM.1.11"
    ]
   },
   "DEU 28:44": {
@@ -404491,7 +406721,8 @@
    "cited": [
     "1SA.22.2",
     "PSA.109.30-31",
-    "PSA.110.5-7"
+    "PSA.110.5-7",
+    "LAM.1.11"
    ],
    "covers": [
     "PSA.142.3-5"
@@ -404927,7 +407158,8 @@
     "PSA.66.13-15",
     "PSA.69.2-3",
     "PSA.71.19-20",
-    "ISA.25.9"
+    "ISA.25.9",
+    "LAM.3.52-54"
    ],
    "own": [
     "PSA.40.2-3"
@@ -404941,7 +407173,8 @@
     "PSA.51.13-14",
     "PSA.62.8",
     "PSA.66.13-15",
-    "PSA.149.1"
+    "PSA.149.1",
+    "LAM.5.21.word.renew"
    ],
    "covers": [
     "PSA.40.2-3"
@@ -405353,7 +407586,8 @@
   "PSA 87:2": {
    "cited": [
     "2SA.5.5.word.jerusalem",
-    "ISA.60.11"
+    "ISA.60.11",
+    "LAM.1.6"
    ],
    "own": [
     "PSA.87.2-3"
@@ -405393,6 +407627,7 @@
    "cited": [
     "2SA.5.5.word.jerusalem",
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -406890,7 +409125,8 @@
    ],
    "cited": [
     "2SA.4.8-10",
-    "ISA.15.3"
+    "ISA.15.3",
+    "LAM.1.2.word.weeps"
    ]
   },
   "2SA 1:13": {
@@ -413852,7 +416088,8 @@
   },
   "JER 42:4": {
    "cited": [
-    "1KI.8.28.word.supplication"
+    "1KI.8.28.word.supplication",
+    "LAM.2.9"
    ],
    "own": [
     "JER.42.4-6"
@@ -413860,7 +416097,8 @@
   },
   "JER 42:5": {
    "cited": [
-    "1KI.8.28.word.supplication"
+    "1KI.8.28.word.supplication",
+    "LAM.2.9"
    ],
    "covers": [
     "JER.42.4-6"
@@ -413868,7 +416106,8 @@
   },
   "JER 42:6": {
    "cited": [
-    "1KI.8.28.word.supplication"
+    "1KI.8.28.word.supplication",
+    "LAM.2.9"
    ],
    "covers": [
     "JER.42.4-6"
@@ -413876,7 +416115,8 @@
   },
   "JER 42:7": {
    "cited": [
-    "1KI.8.28.word.supplication"
+    "1KI.8.28.word.supplication",
+    "LAM.2.9"
    ],
    "own": [
     "JER.42.7-10"
@@ -416007,6 +418247,7 @@
     "ISA.9.7",
     "ISA.37.35",
     "ISA.55.3",
+    "LAM.3.1",
     "MAT.22.42",
     "LUK.1.32",
     "ROM.3.3-4"
@@ -418873,6 +421114,9 @@
   "1KI 9:8": {
    "covers": [
     "1KI.9.1-9"
+   ],
+   "cited": [
+    "LAM.2.15"
    ]
   },
   "1KI 9:9": {
@@ -420921,7 +423165,8 @@
   "JER 2:1": {
    "cited": [
     "1KI.16.32-33",
-    "JER.31.3"
+    "JER.31.3",
+    "LAM.3.58-60"
    ],
    "own": [
     "JER.2.1-3"
@@ -425757,7 +428002,8 @@
   "JER 49:17": {
    "cited": [
     "2KI.8.20-22",
-    "JER.50.11-13"
+    "JER.50.11-13",
+    "LAM.2.15"
    ],
    "own": [
     "JER.49.17-19"
@@ -427863,7 +430109,8 @@
     "ISA.5.8.word.woe",
     "ISA.10.1",
     "ISA.14.29",
-    "ISA.47.6-7"
+    "ISA.47.6-7",
+    "LAM.3.1"
    ],
    "covers": [
     "ISA.7.1-12.6"
@@ -429383,7 +431630,11 @@
   },
   "LAM 1:5": {
    "cited": [
-    "2KI.23.27"
+    "2KI.23.27",
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.5"
    ]
   },
   "2CH 35:20": {
@@ -430039,7 +432290,8 @@
    ],
    "cited": [
     "EZR.1.7",
-    "ISA.49.17"
+    "ISA.49.17",
+    "LAM.2.8"
    ]
   },
   "NEH 2:11": {
@@ -430723,7 +432975,8 @@
   },
   "PSA 103:19": {
    "cited": [
-    "1CH.17.12.word.throne"
+    "1CH.17.12.word.throne",
+    "LAM.5.19"
    ],
    "covers": [
     "PSA.103.17-19"
@@ -434167,7 +436420,8 @@
   },
   "PSA 96:8": {
    "cited": [
-    "1CH.16.7"
+    "1CH.16.7",
+    "LAM.1.6"
    ],
    "covers": [
     "PSA.96.7-9"
@@ -436844,7 +439098,8 @@
     "JER.11.14",
     "JER.13.17",
     "JER.29.12-13",
-    "JER.33.3"
+    "JER.33.3",
+    "LAM.3.44"
    ],
    "own": [
     "JER.7.16"
@@ -437596,7 +439851,8 @@
   },
   "1SA 4:22": {
    "cited": [
-    "2CH.1.3"
+    "2CH.1.3",
+    "LAM.2.1"
    ]
   },
   "EXO 31:1": {
@@ -438720,34 +440976,39 @@
    "cited": [
     "2CH.21.11",
     "PSA.c139.article.the-sanctity-of-life-created-in-his-imag",
-    "ISA.57.3"
+    "ISA.57.3",
+    "LAM.1.8"
    ]
   },
   "EZK 16:36": {
    "cited": [
     "2CH.21.11",
     "PSA.c139.article.the-sanctity-of-life-created-in-his-imag",
-    "ISA.57.3"
+    "ISA.57.3",
+    "LAM.1.8"
    ]
   },
   "EZK 16:37": {
    "cited": [
     "2CH.21.11",
     "PSA.c139.article.the-sanctity-of-life-created-in-his-imag",
-    "ISA.57.3"
+    "ISA.57.3",
+    "LAM.1.8"
    ]
   },
   "EZK 16:38": {
    "cited": [
     "2CH.21.11",
     "PSA.c139.article.the-sanctity-of-life-created-in-his-imag",
-    "ISA.57.3"
+    "ISA.57.3",
+    "LAM.1.8"
    ]
   },
   "EZK 16:39": {
    "cited": [
     "2CH.21.11",
-    "ISA.57.3"
+    "ISA.57.3",
+    "LAM.1.8"
    ]
   },
   "EZK 16:40": {
@@ -439066,6 +441327,9 @@
   "2CH 24:4": {
    "own": [
     "2CH.24.4"
+   ],
+   "cited": [
+    "LAM.5.21.word.renew"
    ]
   },
   "2CH 24:6": {
@@ -440253,6 +442517,7 @@
    "cited": [
     "2CH.33.8",
     "NEH.1.8",
+    "LAM.1.5",
     "PHP.3.3"
    ]
   },
@@ -440828,7 +443093,8 @@
   },
   "EZR 3:12": {
    "cited": [
-    "EZR.c3.chart.zerubbabel-s-temple"
+    "EZR.c3.chart.zerubbabel-s-temple",
+    "LAM.1.2.word.weeps"
    ],
    "own": [
     "EZR.3.12"
@@ -440958,7 +443224,8 @@
   },
   "EZR 9:15": {
    "cited": [
-    "EZR.9.8.word.remnant"
+    "EZR.9.8.word.remnant",
+    "LAM.1.18"
    ],
    "covers": [
     "EZR.9.13-15"
@@ -441177,7 +443444,8 @@
     "ISA.44.3",
     "ISA.44.27",
     "ISA.48.21",
-    "ISA.61.11"
+    "ISA.61.11",
+    "LAM.5.21.word.renew"
    ],
    "covers": [
     "ISA.40.1-55.13"
@@ -441352,7 +443620,8 @@
   "2KI 25:9": {
    "cited": [
     "EZR.1.7",
-    "ISA.49.17"
+    "ISA.49.17",
+    "LAM.2.8"
    ]
   },
   "2KI 25:13": {
@@ -443600,7 +445869,8 @@
   },
   "JER 48:17": {
    "cited": [
-    "NEH.c2.culture.sanballat"
+    "NEH.c2.culture.sanballat",
+    "LAM.1.1"
    ],
    "covers": [
     "JER.48.14-17"
@@ -443664,7 +445934,8 @@
   },
   "JER 48:25": {
    "cited": [
-    "NEH.c2.culture.sanballat"
+    "NEH.c2.culture.sanballat",
+    "LAM.2.3"
    ],
    "covers": [
     "JER.48.21-25"
@@ -444729,6 +447000,9 @@
   "NEH 9:33": {
    "own": [
     "NEH.9.33"
+   ],
+   "cited": [
+    "LAM.1.18"
    ]
   },
   "NEH 9:36": {
@@ -445239,6 +447513,9 @@
   "NEH 13:3": {
    "covers": [
     "NEH.13.1-3"
+   ],
+   "cited": [
+    "LAM.1.10"
    ]
   },
   "1CO 15:33": {
@@ -447978,7 +450255,11 @@
    "cited": [
     "JOB.19.27.word.behold",
     "JOB.30.16.word.affliction",
-    "PSA.25.6.word.remember"
+    "PSA.25.6.word.remember",
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.9"
    ]
   },
   "MIC 7:9": {
@@ -448082,7 +450363,8 @@
   "PSA 30:3": {
    "cited": [
     "JOB.11.8.word.sheol",
-    "PSA.88.3-5"
+    "PSA.88.3-5",
+    "LAM.3.52-54"
    ],
    "covers": [
     "PSA.30.2-3"
@@ -449747,19 +452029,22 @@
   "DEU 32:23": {
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.5"
    ]
   },
   "DEU 32:26": {
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.5"
    ]
   },
   "DEU 32:27": {
    "cited": [
     "JOB.6.4",
-    "ISA.44.8"
+    "ISA.44.8",
+    "LAM.1.5"
    ]
   },
   "DEU 32:31": {
@@ -450698,7 +452983,8 @@
     "JOB.12.24-25"
    ],
    "cited": [
-    "ISA.2.5.word.light"
+    "ISA.2.5.word.light",
+    "LAM.3.2"
    ]
   },
   "JOB 12:2": {
@@ -451559,6 +453845,7 @@
     "PSA.35.19-21",
     "PSA.71.12-13",
     "PSA.109.21",
+    "LAM.2.15",
     "MAT.27.39"
    ],
    "covers": [
@@ -451716,7 +454003,8 @@
   "JOB 16:13": {
    "cited": [
     "JOB.18.4",
-    "JOB.36.32"
+    "JOB.36.32",
+    "LAM.3.12-13"
    ]
   },
   "JOB 18:8": {
@@ -451969,7 +454257,8 @@
   },
   "JER 12:1": {
    "cited": [
-    "JOB.21.7"
+    "JOB.21.7",
+    "LAM.1.18"
    ],
    "own": [
     "JER.12.1"
@@ -452005,6 +454294,9 @@
   "JOB 21:9": {
    "own": [
     "JOB.21.9"
+   ],
+   "cited": [
+    "LAM.3.1"
    ]
   },
   "JOB 18:6": {
@@ -452305,7 +454597,8 @@
   "JOB 9:34": {
    "cited": [
     "JOB.23.13-16",
-    "JOB.33.7"
+    "JOB.33.7",
+    "LAM.3.1"
    ]
   },
   "JOB 23:17": {
@@ -452519,7 +454812,8 @@
   "PSA 48:2": {
    "cited": [
     "JOB.26.7",
-    "ISA.14.13"
+    "ISA.14.13",
+    "LAM.2.15"
    ],
    "own": [
     "PSA.48.2-3"
@@ -452675,7 +454969,8 @@
     "JOB.27.13-23"
    ],
    "cited": [
-    "JOB.31.40"
+    "JOB.31.40",
+    "LAM.2.15"
    ]
   },
   "JOB 28:1": {
@@ -452889,13 +455184,27 @@
   },
   "LAM 2:11": {
    "cited": [
-    "JOB.30.16-17"
+    "JOB.30.16-17",
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.3.1",
+    "LAM.3.49-51",
+    "LAM.4.4"
+   ],
+   "own": [
+    "LAM.2.11"
    ]
   },
   "LAM 2:12": {
    "cited": [
     "JOB.30.16-17",
-    "ECC.9.7"
+    "ECC.9.7",
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.4.4"
+   ],
+   "own": [
+    "LAM.2.12"
    ]
   },
   "PSA 22:14": {
@@ -453640,7 +455949,8 @@
   },
   "JOB 16:12": {
    "cited": [
-    "JOB.36.32"
+    "JOB.36.32",
+    "LAM.3.12-13"
    ]
   },
   "JOB 37:2": {
@@ -454792,7 +457102,8 @@
   "PSA 99:4": {
    "cited": [
     "PSA.9.16.word.judgment",
-    "PRO.2.9.word.equity"
+    "PRO.2.9.word.equity",
+    "LAM.2.1"
    ]
   },
   "PSA 140:12": {
@@ -454854,6 +457165,7 @@
    "cited": [
     "PSA.9.16.word.judgment",
     "JER.30.5-6",
+    "LAM.3.2",
     "1TH.5.2-11",
     "1TH.5.2"
    ]
@@ -454862,6 +457174,7 @@
    "cited": [
     "PSA.9.16.word.judgment",
     "JER.30.5-6",
+    "LAM.3.10-11",
     "1TH.5.2-11"
    ]
   },
@@ -455385,7 +457698,8 @@
    "cited": [
     "PSA.12.6.word.words",
     "PSA.102.14.word.mercy",
-    "PSA.37.31"
+    "PSA.37.31",
+    "LAM.3.24"
    ]
   },
   "PSA 119:58": {
@@ -456006,7 +458320,8 @@
   },
   "PSA 24:7": {
    "cited": [
-    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa"
+    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
+    "LAM.1.4"
    ],
    "own": [
     "PSA.24.7"
@@ -456014,7 +458329,8 @@
   },
   "PSA 24:8": {
    "cited": [
-    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa"
+    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
+    "LAM.1.4"
    ],
    "own": [
     "PSA.24.8"
@@ -456023,6 +458339,7 @@
   "PSA 24:10": {
    "cited": [
     "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
+    "LAM.1.4",
     "JAS.5.4.word.lord-of-sabaoth"
    ],
    "covers": [
@@ -456245,7 +458562,8 @@
   },
   "PSA 73:26": {
    "cited": [
-    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa"
+    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
+    "LAM.3.24"
    ]
   },
   "PSA 95:3": {
@@ -456280,7 +458598,8 @@
    "cited": [
     "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
     "PSA.61.3",
-    "ISA.57.6"
+    "ISA.57.6",
+    "LAM.3.24"
    ],
    "covers": [
     "PSA.142.3-5"
@@ -456730,21 +459049,33 @@
   "LAM 3:21": {
    "cited": [
     "PSA.38.15.word.hope"
+   ],
+   "own": [
+    "LAM.3.21"
    ]
   },
   "LAM 3:22": {
    "cited": [
     "PSA.38.15.word.hope"
+   ],
+   "own": [
+    "LAM.3.22"
    ]
   },
   "LAM 3:23": {
    "cited": [
     "PSA.38.15.word.hope"
+   ],
+   "own": [
+    "LAM.3.23"
    ]
   },
   "LAM 3:24": {
    "cited": [
     "PSA.38.15.word.hope"
+   ],
+   "own": [
+    "LAM.3.24"
    ]
   },
   "ISA 51:5": {
@@ -457072,7 +459403,8 @@
     "PSA.51.10"
    ],
    "cited": [
-    "PSA.147.2-3"
+    "PSA.147.2-3",
+    "LAM.5.21.word.renew"
    ]
   },
   "PRO 15:13": {
@@ -457824,7 +460156,8 @@
   },
   "PSA 24:9": {
    "cited": [
-    "PSA.c94.article.royal-psalms"
+    "PSA.c94.article.royal-psalms",
+    "LAM.1.4"
    ],
    "own": [
     "PSA.24.9-10"
@@ -461159,6 +463492,7 @@
     "PSA.20.6"
    ],
    "cited": [
+    "LAM.2.3",
     "REV.2.26-27"
    ]
   },
@@ -461923,7 +464257,8 @@
     "PSA.28.1-2"
    ],
    "cited": [
-    "PSA.30.2-3"
+    "PSA.30.2-3",
+    "LAM.3.52-54"
    ]
   },
   "PSA 28:2": {
@@ -462866,7 +465201,8 @@
     "PSA.36.7-9",
     "PSA.88.10-12",
     "ECC.1.8",
-    "ISA.5.14"
+    "ISA.5.14",
+    "LAM.2.5"
    ],
    "own": [
     "PRO.27.20"
@@ -464250,6 +466586,9 @@
   "PSA 50:2": {
    "covers": [
     "PSA.50.1-2"
+   ],
+   "cited": [
+    "LAM.2.15"
    ]
   },
   "PSA 50:3": {
@@ -465304,6 +467643,7 @@
     "PSA.60.6-8",
     "PSA.89.15-18",
     "PSA.92.10",
+    "LAM.2.3",
     "LUK.1.69"
    ],
    "covers": [
@@ -465609,7 +467949,8 @@
   "PRO 30:16": {
    "cited": [
     "PSA.62.11",
-    "PRO.6.16-19"
+    "PRO.6.16-19",
+    "LAM.2.5"
    ]
   },
   "PRO 30:17": {
@@ -466447,6 +468788,7 @@
     "PSA.69.2-3"
    ],
    "cited": [
+    "LAM.3.52-54",
     "LUK.12.50"
    ]
   },
@@ -466997,7 +469339,8 @@
   },
   "PSA 99:2": {
    "cited": [
-    "PSA.74.12"
+    "PSA.74.12",
+    "LAM.2.1"
    ],
    "covers": [
     "PSA.99.1-2"
@@ -467006,6 +469349,7 @@
   "PSA 99:3": {
    "cited": [
     "PSA.74.12",
+    "LAM.2.1",
     "LUK.1.49"
    ],
    "own": [
@@ -467207,6 +469551,9 @@
   "PSA 77:9": {
    "own": [
     "PSA.77.9"
+   ],
+   "cited": [
+    "LAM.2.1"
    ]
   },
   "PSA 77:11": {
@@ -467351,6 +469698,9 @@
   "PSA 78:61": {
    "covers": [
     "PSA.78.58-64"
+   ],
+   "cited": [
+    "LAM.2.1"
    ]
   },
   "PSA 78:62": {
@@ -467409,27 +469759,43 @@
   },
   "LAM 4:1": {
    "cited": [
-    "PSA.79.2-4"
+    "PSA.79.2-4",
+    "LAM.1.1"
+   ],
+   "own": [
+    "LAM.4.1-2"
    ]
   },
   "LAM 4:2": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "covers": [
+    "LAM.4.1-2"
    ]
   },
   "LAM 4:3": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "own": [
+    "LAM.4.3"
    ]
   },
   "LAM 4:4": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "own": [
+    "LAM.4.4"
    ]
   },
   "LAM 4:5": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "own": [
+    "LAM.4.5"
    ]
   },
   "LAM 4:6": {
@@ -467440,16 +469806,25 @@
   "LAM 4:7": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "own": [
+    "LAM.4.7-8"
    ]
   },
   "LAM 4:8": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "covers": [
+    "LAM.4.7-8"
    ]
   },
   "LAM 4:9": {
    "cited": [
     "PSA.79.2-4"
+   ],
+   "own": [
+    "LAM.4.9"
    ]
   },
   "PSA 44:13": {
@@ -467511,6 +469886,9 @@
   "PSA 80:2": {
    "covers": [
     "PSA.80.1-2"
+   ],
+   "cited": [
+    "LAM.5.19"
    ]
   },
   "PSA 81:1": {
@@ -468032,7 +470410,8 @@
    "cited": [
     "PSA.88.3-5",
     "PRO.10.27",
-    "ISA.5.14"
+    "ISA.5.14",
+    "LAM.2.5"
    ],
    "covers": [
     "PRO.1.10-14"
@@ -468041,6 +470420,9 @@
   "PSA 88:6": {
    "own": [
     "PSA.88.6-8"
+   ],
+   "cited": [
+    "LAM.3.6"
    ]
   },
   "PSA 88:7": {
@@ -468095,7 +470477,8 @@
   },
   "PSA 92:10": {
    "cited": [
-    "PSA.89.15-18"
+    "PSA.89.15-18",
+    "LAM.2.3"
    ],
    "own": [
     "PSA.92.10"
@@ -468545,13 +470928,15 @@
     "PSA.99.5"
    ],
    "cited": [
-    "PSA.132.6-8"
+    "PSA.132.6-8",
+    "LAM.2.1"
    ]
   },
   "PSA 132:7": {
    "cited": [
     "PSA.99.5",
-    "PSA.123.1-2"
+    "PSA.123.1-2",
+    "LAM.2.1"
    ],
    "covers": [
     "PSA.132.6-8"
@@ -468759,7 +471144,8 @@
     "PSA.103.3-5"
    ],
    "cited": [
-    "ISA.40.31"
+    "ISA.40.31",
+    "LAM.5.21.word.renew"
    ]
   },
   "PSA 111:5": {
@@ -468831,6 +471217,7 @@
   "1JN 1:5": {
    "cited": [
     "PSA.104.2",
+    "LAM.c3.article.light-bearers",
     "JHN.3.21",
     "1CO.1.9.word.fellowship",
     "COL.1.13",
@@ -471070,6 +473457,9 @@
   "PSA 148:14": {
    "own": [
     "PSA.148.14"
+   ],
+   "cited": [
+    "LAM.2.3"
    ]
   },
   "PSA 149:4": {
@@ -471904,6 +474294,9 @@
     "JER.3.12",
     "JER.7.3",
     "JER.15.19",
+    "LAM.1.2",
+    "LAM.3.40-42",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -475371,6 +477764,9 @@
   "PRO 22:8": {
    "own": [
     "PRO.22.8"
+   ],
+   "cited": [
+    "LAM.3.1"
    ]
   },
   "PRO 21:7": {
@@ -477449,7 +479845,8 @@
     "ECC.3.4"
    ],
    "cited": [
-    "ECC.3.11"
+    "ECC.3.11",
+    "LAM.5.15"
    ]
   },
   "ECC 3:5": {
@@ -479975,7 +482372,8 @@
     "ISA.48.9",
     "ISA.48.16",
     "ISA.49.1-13",
-    "ISA.61.11"
+    "ISA.61.11",
+    "LAM.5.21.word.renew"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -480803,7 +483201,8 @@
   },
   "JOB 16:15": {
    "cited": [
-    "ISA.50.3.word.sackcloth"
+    "ISA.50.3.word.sackcloth",
+    "LAM.2.10"
    ]
   },
   "REV 11:3": {
@@ -481447,6 +483846,7 @@
     "ISA.30.8.word.everlasting",
     "ISA.16.4-5",
     "ISA.58.12",
+    "LAM.2.6-7",
     "ACT.15.15-18"
    ]
   },
@@ -481952,6 +484352,9 @@
   "ISA 1:21": {
    "own": [
     "ISA.1.21-31"
+   ],
+   "cited": [
+    "LAM.1.1"
    ]
   },
   "ISA 1:22": {
@@ -484026,6 +486429,7 @@
    "cited": [
     "ISA.8.19",
     "ISA.28.1-35.10",
+    "LAM.2.10",
     "LUK.19.43"
    ],
    "covers": [
@@ -485132,7 +487536,8 @@
     "ISA.13.1-14.27"
    ],
    "cited": [
-    "ISA.13.1-14.27"
+    "ISA.13.1-14.27",
+    "LAM.1.1"
    ],
    "own": [
     "ISA.14.4"
@@ -489411,7 +491816,8 @@
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
     "JER.29.18.word.hissing",
     "JER.25.18",
-    "JER.50.11-13"
+    "JER.50.11-13",
+    "LAM.2.15"
    ],
    "own": [
     "JER.19.8"
@@ -492218,7 +494624,13 @@
   },
   "LAM 1:2": {
    "cited": [
-    "ISA.40.1"
+    "ISA.40.1",
+    "LAM.2.11",
+    "LAM.3.49-51"
+   ],
+   "own": [
+    "LAM.1.2.word.weeps",
+    "LAM.1.2"
    ]
   },
   "LUK 2:25": {
@@ -492926,6 +495338,7 @@
   "MAT 5:14": {
    "cited": [
     "ISA.42.6",
+    "LAM.c3.article.light-bearers",
     "1CO.5.10",
     "PHP.2.15",
     "2TI.c2.culture.descriptions-of-the-christian-life"
@@ -493097,7 +495510,8 @@
   "JER 51:12": {
    "cited": [
     "ISA.43.14",
-    "JER.c21.culture.chaldeans"
+    "JER.c21.culture.chaldeans",
+    "LAM.2.17"
    ],
    "covers": [
     "JER.51.11-14"
@@ -493517,7 +495931,8 @@
   "ISA 61:4": {
    "cited": [
     "ISA.44.26",
-    "ISA.58.12"
+    "ISA.58.12",
+    "LAM.5.21.word.renew"
    ],
    "covers": [
     "ISA.56.1-66.24",
@@ -493695,12 +496110,21 @@
   },
   "LAM 5:21": {
    "cited": [
-    "ISA.49.14"
+    "ISA.49.14",
+    "LAM.3.40-42"
+   ],
+   "own": [
+    "LAM.5.21.word.renew",
+    "LAM.5.21",
+    "LAM.5.21-22"
    ]
   },
   "LAM 5:22": {
    "cited": [
     "ISA.49.14"
+   ],
+   "covers": [
+    "LAM.5.21-22"
    ]
   },
   "ISA 61:10": {
@@ -493773,6 +496197,8 @@
     "JER.7.29",
     "JER.12.12",
     "JER.15.19",
+    "LAM.1.2",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -493785,6 +496211,8 @@
     "ISA.50.1",
     "JER.3.12",
     "JER.15.19",
+    "LAM.1.2",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -493798,6 +496226,8 @@
     "ISA.63.16",
     "JER.3.12",
     "JER.15.19",
+    "LAM.1.2",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -493813,6 +496243,8 @@
     "JER.3.12",
     "JER.15.19",
     "JER.31.22",
+    "LAM.1.2",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -493826,6 +496258,7 @@
     "ISA.63.16",
     "JER.3.12",
     "JER.15.19",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -493838,6 +496271,7 @@
     "ISA.50.1",
     "ISA.63.16",
     "JER.15.19",
+    "LAM.5.21",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -494212,6 +496646,9 @@
    "cited": [
     "ISA.51.17",
     "ISA.63.1"
+   ],
+   "own": [
+    "LAM.4.21-22"
    ]
   },
   "EZK 23:31": {
@@ -495601,7 +498038,8 @@
     "ISA.62.2"
    ],
    "cited": [
-    "ISA.65.15"
+    "ISA.65.15",
+    "LAM.5.21.word.renew"
    ]
   },
   "ISA 62:3": {
@@ -495862,7 +498300,8 @@
     "ISA.56.1-66.24"
    ],
    "cited": [
-    "ISA.56.1-66.24"
+    "ISA.56.1-66.24",
+    "LAM.2.1"
    ],
    "own": [
     "ISA.64.11"
@@ -496369,7 +498808,8 @@
   },
   "JER 8:10": {
    "cited": [
-    "ISA.57.19"
+    "ISA.57.19",
+    "LAM.4.13-14"
    ],
    "own": [
     "JER.8.10-12"
@@ -496916,6 +499356,9 @@
   "LAM 4:22": {
    "cited": [
     "ISA.63.1"
+   ],
+   "covers": [
+    "LAM.4.21-22"
    ]
   },
   "EZK 25:12": {
@@ -496995,7 +499438,11 @@
   },
   "LAM 1:15": {
    "cited": [
-    "ISA.63.3"
+    "ISA.63.3",
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.15"
    ]
   },
   "REV 14:17": {
@@ -497069,6 +499516,7 @@
    "cited": [
     "ISA.63.16",
     "JER.15.19",
+    "LAM.5.21",
     "MAT.9.15"
    ]
   },
@@ -497077,6 +499525,7 @@
     "ISA.63.16",
     "JER.15.19",
     "JER.29.12-13",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497087,6 +499536,7 @@
    "cited": [
     "ISA.63.16",
     "JER.15.19",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497097,6 +499547,7 @@
    "cited": [
     "ISA.63.16",
     "JER.15.19",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497106,6 +499557,7 @@
   "JER 3:14": {
    "cited": [
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497115,6 +499567,7 @@
   "JER 3:15": {
    "cited": [
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497124,6 +499577,7 @@
   "JER 3:16": {
    "cited": [
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497133,6 +499587,7 @@
   "JER 3:18": {
    "cited": [
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497142,6 +499597,7 @@
   "JER 3:19": {
    "cited": [
     "ISA.63.16",
+    "LAM.5.21",
     "MAT.9.15"
    ],
    "own": [
@@ -497478,7 +499934,8 @@
   },
   "EZK 11:22": {
    "cited": [
-    "ISA.66.18"
+    "ISA.66.18",
+    "LAM.1.6"
    ]
   },
   "EZK 11:23": {
@@ -497797,7 +500254,8 @@
   "JER 6:26": {
    "cited": [
     "JER.4.28.word.mourn",
-    "JER.4.8"
+    "JER.4.8",
+    "LAM.3.16"
    ],
    "own": [
     "JER.6.26"
@@ -497810,7 +500268,13 @@
   },
   "LAM 2:8": {
    "cited": [
-    "JER.4.28.word.mourn"
+    "JER.4.28.word.mourn",
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.2.18"
+   ],
+   "own": [
+    "LAM.2.8"
    ]
   },
   "JER 8:8": {
@@ -498635,7 +501099,8 @@
    "cited": [
     "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
     "JER.19.8",
-    "JER.50.11-13"
+    "JER.50.11-13",
+    "LAM.2.15"
    ],
    "own": [
     "JER.18.16"
@@ -498785,18 +501250,26 @@
   "LAM 2:15": {
    "cited": [
     "JER.29.18.word.hissing",
-    "JER.19.8"
+    "JER.19.8",
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.15"
    ]
   },
   "LAM 2:16": {
    "cited": [
-    "JER.29.18.word.hissing"
+    "JER.29.18.word.hissing",
+    "LAM.1.18",
+    "LAM.1.21"
    ]
   },
   "ZEP 2:15": {
    "cited": [
     "JER.29.18.word.hissing",
-    "JER.19.8"
+    "JER.19.8",
+    "LAM.2.15"
    ]
   },
   "ZEC 10:8": {
@@ -499679,7 +502152,8 @@
    ],
    "cited": [
     "JER.12.12",
-    "JER.18.15"
+    "JER.18.15",
+    "LAM.5.21"
    ]
   },
   "JER 3:22": {
@@ -499688,7 +502162,8 @@
    ],
    "cited": [
     "JER.30.16-17",
-    "JER.33.6"
+    "JER.33.6",
+    "LAM.5.21"
    ]
   },
   "HOS 14:1": {
@@ -499756,6 +502231,9 @@
   "JER 4:1": {
    "own": [
     "JER.4.1"
+   ],
+   "cited": [
+    "LAM.5.21"
    ]
   },
   "JER 4:2": {
@@ -500437,7 +502915,9 @@
   "JER 11:14": {
    "cited": [
     "JER.7.16",
-    "JER.13.17"
+    "JER.13.17",
+    "LAM.3.8",
+    "LAM.3.44"
    ],
    "own": [
     "JER.11.14"
@@ -500448,7 +502928,9 @@
     "JER.7.16",
     "JER.11.14",
     "JER.13.17",
-    "JER.15.2"
+    "JER.15.2",
+    "LAM.3.8",
+    "LAM.3.44"
    ],
    "own": [
     "JER.14.11-12"
@@ -500662,6 +503144,9 @@
   "JER 9:1": {
    "own": [
     "JER.9.1"
+   ],
+   "cited": [
+    "LAM.1.2.word.weeps"
    ]
   },
   "JER 9:4": {
@@ -500682,6 +503167,9 @@
   "JER 9:19": {
    "own": [
     "JER.9.19"
+   ],
+   "cited": [
+    "LAM.1.1"
    ]
   },
   "JER 9:20": {
@@ -501017,7 +503505,8 @@
     "JER.14.11-12"
    ],
    "cited": [
-    "JER.15.2"
+    "JER.15.2",
+    "LAM.3.44"
    ]
   },
   "JER 14:13": {
@@ -501060,6 +503549,9 @@
   "JER 14:18": {
    "covers": [
     "JER.14.17-18"
+   ],
+   "cited": [
+    "LAM.4.13-14"
    ]
   },
   "JER 14:20": {
@@ -501430,6 +503922,9 @@
   "JER 20:7": {
    "own": [
     "JER.20.7"
+   ],
+   "cited": [
+    "LAM.3.14"
    ]
   },
   "JER 20:10": {
@@ -501486,6 +503981,7 @@
   "JER 38:4": {
    "cited": [
     "JER.21.1",
+    "LAM.3.52-54",
     "LUK.13.33"
    ],
    "own": [
@@ -501495,6 +503991,7 @@
   "JER 38:5": {
    "cited": [
     "JER.21.1",
+    "LAM.3.52-54",
     "LUK.13.33"
    ],
    "own": [
@@ -501504,6 +504001,7 @@
   "JER 38:6": {
    "cited": [
     "JER.21.1",
+    "LAM.3.52-54",
     "MAT.21.33-40",
     "LUK.13.33"
    ],
@@ -503314,7 +505812,8 @@
   },
   "JER 52:13": {
    "cited": [
-    "JER.39.8-10"
+    "JER.39.8-10",
+    "LAM.2.8"
    ],
    "own": [
     "JER.52.13-16"
@@ -504145,6 +506644,9 @@
   "JER 50:13": {
    "covers": [
     "JER.50.11-13"
+   ],
+   "cited": [
+    "LAM.2.15"
    ]
   },
   "JER 50:14": {
@@ -504330,6 +506832,9 @@
   "JER 52:14": {
    "covers": [
     "JER.52.13-16"
+   ],
+   "cited": [
+    "LAM.2.8"
    ]
   },
   "JER 52:16": {
@@ -504385,6 +506890,820 @@
   "JER 52:27": {
    "covers": [
     "JER.52.24-27"
+   ]
+  },
+  "LAM 1:3": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.3"
+   ]
+  },
+  "LAM 1:4": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.4"
+   ]
+  },
+  "LAM 1:6": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.6"
+   ]
+  },
+  "LAM 1:7": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.7"
+   ]
+  },
+  "LAM 1:8": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.8"
+   ]
+  },
+  "LAM 1:10": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.10"
+   ]
+  },
+  "LAM 1:11": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.11"
+   ]
+  },
+  "LAM 1:12": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.12"
+   ]
+  },
+  "LAM 1:13": {
+   "cited": [
+    "LAM.1.2.word.weeps",
+    "LAM.5.21"
+   ],
+   "own": [
+    "LAM.1.13"
+   ]
+  },
+  "LAM 1:14": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.14"
+   ]
+  },
+  "LAM 1:16": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.16"
+   ]
+  },
+  "JOB 30:31": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ]
+  },
+  "LAM 1:1": {
+   "cited": [
+    "LAM.1.2.word.weeps"
+   ],
+   "own": [
+    "LAM.1.1"
+   ]
+  },
+  "LAM 3:1": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.1"
+   ]
+  },
+  "LAM 3:2": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.2"
+   ]
+  },
+  "LAM 3:3": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ]
+  },
+  "LAM 3:4": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.4"
+   ]
+  },
+  "LAM 3:5": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ]
+  },
+  "LAM 3:6": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.6"
+   ]
+  },
+  "LAM 3:7": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.7"
+   ]
+  },
+  "LAM 3:8": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.8"
+   ]
+  },
+  "LAM 3:9": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.9"
+   ]
+  },
+  "LAM 3:10": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.10-11"
+   ]
+  },
+  "LAM 3:11": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "covers": [
+    "LAM.3.10-11"
+   ]
+  },
+  "LAM 3:12": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.12-13"
+   ]
+  },
+  "LAM 3:13": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "covers": [
+    "LAM.3.12-13"
+   ]
+  },
+  "LAM 3:14": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.14"
+   ]
+  },
+  "LAM 3:15": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.15"
+   ]
+  },
+  "LAM 3:16": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ],
+   "own": [
+    "LAM.3.16"
+   ]
+  },
+  "LAM 3:17": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ]
+  },
+  "LAM 3:18": {
+   "cited": [
+    "LAM.c3.article.light-bearers"
+   ]
+  },
+  "MAT 5:15": {
+   "cited": [
+    "LAM.c3.article.light-bearers",
+    "1CO.5.10",
+    "2TI.c2.culture.descriptions-of-the-christian-life"
+   ]
+  },
+  "MAT 5:16": {
+   "cited": [
+    "LAM.c3.article.light-bearers",
+    "1CO.5.10",
+    "2TI.c2.culture.descriptions-of-the-christian-life"
+   ],
+   "own": [
+    "MAT.5.16"
+   ]
+  },
+  "EZK 11:19": {
+   "cited": [
+    "LAM.5.21.word.renew",
+    "MAT.3.11"
+   ]
+  },
+  "EZK 18:31": {
+   "cited": [
+    "LAM.5.21.word.renew"
+   ]
+  },
+  "LAM 2:1": {
+   "cited": [
+    "LAM.1.1",
+    "LAM.1.21",
+    "LAM.3.22",
+    "LAM.3.44"
+   ],
+   "own": [
+    "LAM.2.1"
+   ]
+  },
+  "EZK 26:17": {
+   "cited": [
+    "LAM.1.1"
+   ]
+  },
+  "EZK 9:3": {
+   "cited": [
+    "LAM.1.6"
+   ]
+  },
+  "EZK 10:19": {
+   "cited": [
+    "LAM.1.6",
+    "REV.4.6"
+   ]
+  },
+  "EZK 23:29": {
+   "cited": [
+    "LAM.1.8"
+   ]
+  },
+  "EZK 44:7": {
+   "cited": [
+    "LAM.1.10",
+    "PHP.3.3"
+   ]
+  },
+  "EZK 44:8": {
+   "cited": [
+    "LAM.1.10"
+   ]
+  },
+  "ZEP 1:17": {
+   "cited": [
+    "LAM.1.12",
+    "MAT.3.2",
+    "1TH.5.2"
+   ]
+  },
+  "ZEP 1:18": {
+   "cited": [
+    "LAM.1.12",
+    "MAT.3.2",
+    "1TH.5.2",
+    "REV.14.10.word.wrath"
+   ]
+  },
+  "LAM 1:17": {
+   "own": [
+    "LAM.1.17"
+   ],
+   "cited": [
+    "LAM.2.15",
+    "LAM.2.19"
+   ]
+  },
+  "LAM 1:18": {
+   "own": [
+    "LAM.1.18"
+   ],
+   "cited": [
+    "LAM.2.4",
+    "LAM.2.21"
+   ]
+  },
+  "LAM 2:4": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.2.21",
+    "LAM.3.12-13",
+    "LAM.3.22"
+   ],
+   "own": [
+    "LAM.2.4"
+   ]
+  },
+  "LAM 2:5": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.3.22"
+   ],
+   "own": [
+    "LAM.2.5"
+   ]
+  },
+  "LAM 2:6": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.6-7"
+   ]
+  },
+  "LAM 2:7": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.2.18"
+   ],
+   "covers": [
+    "LAM.2.6-7"
+   ]
+  },
+  "LAM 2:9": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.9"
+   ]
+  },
+  "LAM 2:13": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21",
+    "LAM.4.4"
+   ],
+   "own": [
+    "LAM.2.13"
+   ]
+  },
+  "LAM 2:14": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.14"
+   ]
+  },
+  "LAM 2:17": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.17"
+   ]
+  },
+  "LAM 2:18": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.18"
+   ]
+  },
+  "LAM 2:21": {
+   "cited": [
+    "LAM.1.18",
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.21"
+   ]
+  },
+  "LAM 1:19": {
+   "own": [
+    "LAM.1.19"
+   ]
+  },
+  "LAM 1:20": {
+   "own": [
+    "LAM.1.20"
+   ]
+  },
+  "LAM 1:21": {
+   "own": [
+    "LAM.1.21"
+   ],
+   "cited": [
+    "LAM.3.61-63"
+   ]
+  },
+  "LAM 2:2": {
+   "cited": [
+    "LAM.1.21",
+    "LAM.3.22"
+   ]
+  },
+  "LAM 2:3": {
+   "cited": [
+    "LAM.1.21",
+    "LAM.3.22"
+   ],
+   "own": [
+    "LAM.2.3"
+   ]
+  },
+  "LAM 2:22": {
+   "cited": [
+    "LAM.1.21"
+   ],
+   "own": [
+    "LAM.2.22"
+   ]
+  },
+  "MIC 1:10": {
+   "cited": [
+    "LAM.2.10"
+   ]
+  },
+  "PSA 109:25": {
+   "cited": [
+    "LAM.2.15"
+   ]
+  },
+  "EZK 27:36": {
+   "cited": [
+    "LAM.2.15"
+   ]
+  },
+  "HOS 13:8": {
+   "cited": [
+    "LAM.3.10-11"
+   ]
+  },
+  "LAM 3:19": {
+   "own": [
+    "LAM.3.19-20"
+   ],
+   "cited": [
+    "REV.8.11"
+   ]
+  },
+  "LAM 3:20": {
+   "covers": [
+    "LAM.3.19-20"
+   ]
+  },
+  "LAM 3:25": {
+   "own": [
+    "LAM.3.25"
+   ]
+  },
+  "LAM 3:27": {
+   "own": [
+    "LAM.3.27"
+   ]
+  },
+  "LAM 3:29": {
+   "own": [
+    "LAM.3.29"
+   ]
+  },
+  "LAM 3:31": {
+   "own": [
+    "LAM.3.31-32"
+   ]
+  },
+  "LAM 3:32": {
+   "covers": [
+    "LAM.3.31-32"
+   ]
+  },
+  "LAM 3:34": {
+   "own": [
+    "LAM.3.34-36"
+   ]
+  },
+  "LAM 3:35": {
+   "covers": [
+    "LAM.3.34-36"
+   ]
+  },
+  "LAM 3:36": {
+   "covers": [
+    "LAM.3.34-36"
+   ]
+  },
+  "LAM 3:40": {
+   "own": [
+    "LAM.3.40-42"
+   ],
+   "cited": [
+    "LAM.5.21"
+   ]
+  },
+  "LAM 3:41": {
+   "covers": [
+    "LAM.3.40-42"
+   ]
+  },
+  "LAM 3:42": {
+   "covers": [
+    "LAM.3.40-42"
+   ]
+  },
+  "LAM 3:44": {
+   "own": [
+    "LAM.3.44"
+   ],
+   "cited": [
+    "REV.15.8"
+   ]
+  },
+  "LAM 3:47": {
+   "own": [
+    "LAM.3.47"
+   ]
+  },
+  "LAM 3:49": {
+   "own": [
+    "LAM.3.49-51"
+   ]
+  },
+  "LAM 3:50": {
+   "covers": [
+    "LAM.3.49-51"
+   ]
+  },
+  "LAM 3:51": {
+   "covers": [
+    "LAM.3.49-51"
+   ]
+  },
+  "LAM 3:52": {
+   "own": [
+    "LAM.3.52-54"
+   ]
+  },
+  "LAM 3:53": {
+   "covers": [
+    "LAM.3.52-54"
+   ]
+  },
+  "LAM 3:54": {
+   "covers": [
+    "LAM.3.52-54"
+   ]
+  },
+  "LAM 3:55": {
+   "own": [
+    "LAM.3.55-57"
+   ]
+  },
+  "LAM 3:56": {
+   "covers": [
+    "LAM.3.55-57"
+   ]
+  },
+  "LAM 3:57": {
+   "covers": [
+    "LAM.3.55-57"
+   ]
+  },
+  "LAM 3:58": {
+   "own": [
+    "LAM.3.58-60"
+   ]
+  },
+  "LAM 3:59": {
+   "covers": [
+    "LAM.3.58-60"
+   ]
+  },
+  "LAM 3:60": {
+   "covers": [
+    "LAM.3.58-60"
+   ]
+  },
+  "LAM 3:61": {
+   "own": [
+    "LAM.3.61-63"
+   ]
+  },
+  "LAM 3:62": {
+   "covers": [
+    "LAM.3.61-63"
+   ]
+  },
+  "LAM 3:63": {
+   "covers": [
+    "LAM.3.61-63"
+   ]
+  },
+  "LAM 3:64": {
+   "own": [
+    "LAM.3.64-66"
+   ]
+  },
+  "LAM 3:65": {
+   "covers": [
+    "LAM.3.64-66"
+   ]
+  },
+  "LAM 3:66": {
+   "covers": [
+    "LAM.3.64-66"
+   ]
+  },
+  "LAM 4:13": {
+   "own": [
+    "LAM.4.13-14"
+   ]
+  },
+  "LAM 4:14": {
+   "covers": [
+    "LAM.4.13-14"
+   ]
+  },
+  "LAM 4:15": {
+   "own": [
+    "LAM.4.15-16"
+   ]
+  },
+  "LAM 4:16": {
+   "covers": [
+    "LAM.4.15-16"
+   ]
+  },
+  "LAM 4:17": {
+   "own": [
+    "LAM.4.17-19"
+   ],
+   "cited": [
+    "LAM.5.4-6"
+   ]
+  },
+  "LAM 4:18": {
+   "covers": [
+    "LAM.4.17-19"
+   ],
+   "cited": [
+    "LAM.5.4-6"
+   ]
+  },
+  "LAM 4:19": {
+   "covers": [
+    "LAM.4.17-19"
+   ],
+   "cited": [
+    "LAM.5.4-6"
+   ]
+  },
+  "EZK 29:16": {
+   "cited": [
+    "LAM.4.17-19"
+   ]
+  },
+  "LAM 4:20": {
+   "own": [
+    "LAM.4.20"
+   ]
+  },
+  "LAM 5:2": {
+   "own": [
+    "LAM.5.2-3"
+   ]
+  },
+  "LAM 5:3": {
+   "covers": [
+    "LAM.5.2-3"
+   ]
+  },
+  "LAM 5:4": {
+   "own": [
+    "LAM.5.4-6"
+   ]
+  },
+  "LAM 5:5": {
+   "covers": [
+    "LAM.5.4-6"
+   ]
+  },
+  "LAM 5:6": {
+   "covers": [
+    "LAM.5.4-6"
+   ]
+  },
+  "LAM 5:8": {
+   "own": [
+    "LAM.5.8-9"
+   ]
+  },
+  "LAM 5:9": {
+   "covers": [
+    "LAM.5.8-9"
+   ]
+  },
+  "LAM 5:10": {
+   "own": [
+    "LAM.5.10"
+   ]
+  },
+  "LAM 5:11": {
+   "own": [
+    "LAM.5.11-13"
+   ]
+  },
+  "LAM 5:12": {
+   "covers": [
+    "LAM.5.11-13"
+   ]
+  },
+  "LAM 5:13": {
+   "covers": [
+    "LAM.5.11-13"
+   ]
+  },
+  "LAM 5:14": {
+   "own": [
+    "LAM.5.14"
+   ]
+  },
+  "LAM 5:16": {
+   "own": [
+    "LAM.5.16"
+   ]
+  },
+  "LAM 5:17": {
+   "own": [
+    "LAM.5.17"
+   ]
+  },
+  "LAM 5:18": {
+   "own": [
+    "LAM.5.18"
+   ]
+  },
+  "LAM 5:19": {
+   "own": [
+    "LAM.5.19"
+   ]
+  },
+  "JER 3:20": {
+   "cited": [
+    "LAM.5.21",
+    "MAT.9.15"
+   ]
+  },
+  "JER 14:19": {
+   "cited": [
+    "LAM.5.21-22"
    ]
   },
   "ACT 13:6": {
@@ -506666,19 +509985,6 @@
     "MAT.3.2"
    ]
   },
-  "ZEP 1:17": {
-   "cited": [
-    "MAT.3.2",
-    "1TH.5.2"
-   ]
-  },
-  "ZEP 1:18": {
-   "cited": [
-    "MAT.3.2",
-    "1TH.5.2",
-    "REV.14.10.word.wrath"
-   ]
-  },
   "ZEC 13:2": {
    "cited": [
     "MAT.3.2"
@@ -506808,11 +510114,6 @@
     "ACT.11.16",
     "ACT.19.3",
     "2TH.1.7-9"
-   ]
-  },
-  "EZK 11:19": {
-   "cited": [
-    "MAT.3.11"
    ]
   },
   "EZK 39:29": {
@@ -507062,15 +510363,6 @@
   "PRO 2:21": {
    "cited": [
     "MAT.5.5"
-   ]
-  },
-  "MAT 5:16": {
-   "own": [
-    "MAT.5.16"
-   ],
-   "cited": [
-    "1CO.5.10",
-    "2TI.c2.culture.descriptions-of-the-christian-life"
    ]
   },
   "ROM 3:31": {
@@ -508024,11 +511316,6 @@
   },
   "MAT 9:15": {
    "own": [
-    "MAT.9.15"
-   ]
-  },
-  "JER 3:20": {
-   "cited": [
     "MAT.9.15"
    ]
   },
@@ -541142,12 +544429,6 @@
     "1JN.5.16-17"
    ]
   },
-  "MAT 5:15": {
-   "cited": [
-    "1CO.5.10",
-    "2TI.c2.culture.descriptions-of-the-christian-life"
-   ]
-  },
   "1CO 6:1": {
    "own": [
     "1CO.6.1-11"
@@ -545548,11 +548829,6 @@
   },
   "PHP 3:3": {
    "own": [
-    "PHP.3.3"
-   ]
-  },
-  "EZK 44:7": {
-   "cited": [
     "PHP.3.3"
    ]
   },
@@ -551093,11 +554369,6 @@
     "REV.4.6"
    ]
   },
-  "EZK 10:19": {
-   "cited": [
-    "REV.4.6"
-   ]
-  },
   "EZK 10:20": {
    "cited": [
     "REV.4.6"
@@ -551385,11 +554656,6 @@
    ],
    "own": [
     "REV.14.4"
-   ]
-  },
-  "LAM 3:19": {
-   "cited": [
-    "REV.8.11"
    ]
   },
   "REV 9:12": {
@@ -551844,11 +555110,6 @@
    ],
    "cited": [
     "REV.16.1"
-   ]
-  },
-  "LAM 3:44": {
-   "cited": [
-    "REV.15.8"
    ]
   },
   "MAT 24:43": {
