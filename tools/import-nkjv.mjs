@@ -89,8 +89,13 @@ function readPage(page) {
   const fills = [], clips = [[-Infinity, -Infinity, Infinity, Infinity]];
   const clip = r => { const c = clips.at(-1); clips.push([Math.max(c[0], r[0]), Math.max(c[1], r[1]), Math.min(c[2], r[2]), Math.min(c[3], r[3])]); };
   const keep = () => clips.push(clips.at(-1));
+  // A soft mask is a clip too: what is drawn after endMask shows only inside its area, until the popClip that ends
+  // it. Left out, that popClip took off the clip of the map instead, and a sea fill of "Ptolemies and Seleucids"
+  // (Dan. 11, pdf page 1405) ran up over vv. 2–6 and their notes. What is drawn to make the mask is not a fill.
+  const masks = [];
   page.run(new mupdf.Device({
     fillPath(p, evenOdd, ctm, cs, color) {
+      if (masks.length) return;
       const b = pathBounds(p, ctm), c = clips.at(-1);
       const r = [Math.max(b[0], c[0]), Math.max(b[1], c[1]), Math.min(b[2], c[2]), Math.min(b[3], c[3])];
       if (r[2] > r[0] && r[3] > r[1] && (r[2] - r[0]) * (r[3] - r[1]) > 400) fills.push({ r, color: color.map(v => +v.toFixed(2)) });
@@ -99,6 +104,8 @@ function readPage(page) {
     clipStrokePath(p, stroke, ctm) { clip(pathBounds(p, ctm)); },
     clipImageMask(image, m) { const xs = [m[4], m[0] + m[4], m[2] + m[4], m[0] + m[2] + m[4]], ys = [m[5], m[1] + m[5], m[3] + m[5], m[1] + m[3] + m[5]]; clip([Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]); },
     clipText: keep, clipStrokeText: keep,
+    beginMask(area) { masks.push(area); },
+    endMask() { clip(masks.pop()); },
     popClip() { if (clips.length > 1) clips.pop(); }
   }), mupdf.Matrix.identity);
   const [, , width, height] = page.getBounds();
