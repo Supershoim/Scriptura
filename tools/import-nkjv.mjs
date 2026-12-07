@@ -278,7 +278,14 @@ const PLACED = {
   'JER 1215': 9,    // "Sin Is Sin": full width at the bottom, under ch. 10:1–2; cites 9:25–26
   'JER 1231': 19,   // The Valley of Slaughter: full width, under ch. 20:1–6; cites 19:6–14 (Topheth)
   'JER 1252': 31,   // The New Covenant: full width at the bottom, under ch. 32:1–3; cites 31:34
+  'EZK 1343': 27,   // Tin: full width at the top, over 26:20 and the start of ch. 27; cites 27:12 (Tarshish's tin)
 };
+// Tables set in body-sized type whose fill has the culture notes' olive, so they read as a culture box and their
+// cells run together; the user chose to picture them like a chart: "<BOOK> <pdf page>". The 13 older ones (LEV 219,
+// JDG 436, ACT 1797, 2CO 1896…; no "Bible Times & Culture Notes" label either) stay text: they are translated.
+const PICTURED = new Set([
+  'EZK 1360',       // The Visions of Ezekiel: Vision | Reference | Significance
+]);
 function insertChapter(start, starts, insert, P) {
   // The column is the one holding the box's centre: a right-column box often starts over the reference column, left of
   // the middle of the page ("The Potter's Wheel", Jer. 18, pdf page 1228: x 208–428 on a 459-pt page).
@@ -591,7 +598,7 @@ for (const [book, pages] of bookPages) {
       // A table set in cell-sized type in a tinted box ("The Kings and Prophets of Israel and Judah", 2 Kin. 8, pdf
       // pages 625–626): only its headers are body-sized and the cells would be lost, so it is pictured like a chart.
       const cells = sorted.filter(l => !l.gotham && l.size < 6.6).length;
-      const table = (x.kind === 'culture' || x.kind === 'article') && cells >= 12 && cells > 3 * body.length;
+      const table = (x.kind === 'culture' || x.kind === 'article') && (cells >= 12 && cells > 3 * body.length || PICTURED.has(`${book} ${pn + 1}`));
       const kind = x.kind === 'word' || table ? 'chart' : x.kind;
       const atc = PLACED[`${book} ${pn + 1}`] ?? insertChapter(startChapter, starts, x, P);
       const id = uid(`${book}.c${atc}.${kind}.${slug(title || caption || 'insert')}`);
