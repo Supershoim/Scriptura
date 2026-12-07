@@ -202,13 +202,20 @@ function parseLabel(s, single = false) {
 
 // ---------- Figures ----------
 
-function renderClip(page, rect, scale, file) {
+// noText: the text of the page is left out. A cut-out photo in a culture box ("Tin", Ezek. 27, pdf page 1343) has an
+// irregular edge, and its rectangle took in the ends of the box's lines and caption ("used", "than", "fied"); that
+// text is already the box's own HTML and caption. The clips are still passed on, so that popClip stays paired.
+const DEVICE_CALLS = ['fillPath', 'strokePath', 'clipPath', 'clipStrokePath', 'clipText', 'clipStrokeText', 'ignoreText', 'fillShade', 'fillImage', 'fillImageMask',
+  'clipImageMask', 'popClip', 'beginMask', 'endMask', 'beginGroup', 'endGroup', 'beginTile', 'endTile', 'beginLayer', 'endLayer'];
+function renderClip(page, rect, scale, file, noText = false) {
   const box = [Math.floor(rect[0] * scale), Math.floor(rect[1] * scale), Math.ceil(rect[2] * scale), Math.ceil(rect[3] * scale)];
   const pix = new mupdf.Pixmap(mupdf.ColorSpace.DeviceRGB, box, false);
   pix.clear(255);
-  const dev = new mupdf.DrawDevice(mupdf.Matrix.scale(scale, scale), pix);
+  const draw = new mupdf.DrawDevice(mupdf.Matrix.scale(scale, scale), pix);
+  const dev = noText ? new mupdf.Device(Object.fromEntries(DEVICE_CALLS.map(m => [m, (...a) => draw[m](...a)]))) : draw;
   page.run(dev, mupdf.Matrix.identity);
   dev.close();
+  if (noText) draw.close();
   if (!textOnly) fs.writeFileSync(path.join(imageDir, file), pix.asJPEG(80));
   return { w: box[2] - box[0], h: box[3] - box[1] };
 }
@@ -602,12 +609,15 @@ for (const [book, pages] of bookPages) {
       const kind = x.kind === 'word' || table ? 'chart' : x.kind;
       const atc = PLACED[`${book} ${pn + 1}`] ?? insertChapter(startChapter, starts, x, P);
       const id = uid(`${book}.c${atc}.${kind}.${slug(title || caption || 'insert')}`);
-      const clip = (r, more = {}) => { const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`; return { k: 'figure', src: `images/${file}`, ...renderClip(page, r, 2.5, file), ...more }; };
+      const clip = (r, more = {}, noText = false) => { const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`; return { k: 'figure', src: `images/${file}`, ...renderClip(page, r, 2.5, file, noText), ...more }; };
       let item;
       if ((kind === 'culture' || kind === 'article') && html) {
         // The text of the box, and its pictures with the captions printed inside the box.
         const inner = tidy(sorted.filter(l => l.gotham && !l.bold && !l.white && l.size < 7.5).map(l => charsHtml(l.chars)).reduce(joinLine, ''));
-        const pics = (x.pics || []).map((r, i) => clip(r, i === 0 && inner ? { caption: inner } : {}));
+        // The photo credit printed in the box (Esprit 6 pt: "Todd Bolen/www.BiblePlaces.com", 1 Cor. 9, pdf page 1874):
+        // the picture is drawn without text, so it goes with the first picture, as a figure's credit does.
+        const credit = tidy(sorted.filter(l => l.es && !l.gotham && l.size < 6.6).map(l => l.text).reduce(joinLine, ''));
+        const pics = (x.pics || []).map((r, i) => clip(r, i === 0 ? { ...(inner && { caption: inner }), ...(credit && { credit }) } : {}, true));
         item = { k: 'box', kind, id, title, ...(label && { label: tidy(label.text) }), html, ...(pics.length && { figures: pics }) };
       } else item = { ...clip(x.r, { ...(title && { title }), ...(caption && { caption }), ...(credit && { credit }) }), kind, id };
       (extra.chapters[atc] ||= []).push(item);

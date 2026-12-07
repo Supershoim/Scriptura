@@ -36,7 +36,8 @@
       "src": "images/NUM-0248-1.jpg",
       "w": 350,
       "h": 349,
-      "caption": "The Sinai Peninsula from space"
+      "caption": "The Sinai Peninsula from space",
+      "credit": "NASA"
      }
     ]
    }
@@ -66,7 +67,8 @@
       "src": "images/NUM-0260-1.jpg",
       "w": 267,
       "h": 197,
-      "caption": "A silver cup depicting a lion hunt, from Amlash, Iran, 1100–1000 b.c."
+      "caption": "A silver cup depicting a lion hunt, from Amlash, Iran, 1100–1000 b.c.",
+      "credit": "Wikimedia Commons"
      }
     ]
    }
@@ -105,7 +107,8 @@
       "src": "images/NUM-0269-1.jpg",
       "w": 593,
       "h": 409,
-      "caption": "A portion of an Egyptian tomb painting from the tomb chapel of Nebamun showing men catching quail, 1350 b.c., near Thebes"
+      "caption": "A portion of an Egyptian tomb painting from the tomb chapel of Nebamun showing men catching quail, 1350 b.c., near Thebes",
+      "credit": "Baker Photo Archive. The British Museum."
      }
     ]
    }
@@ -153,7 +156,8 @@
       "src": "images/NUM-0297-1.jpg",
       "w": 400,
       "h": 518,
-      "caption": "Ancient Hebrews offering a sacrificial lamb"
+      "caption": "Ancient Hebrews offering a sacrificial lamb",
+      "credit": "© North Wind Picture Archives/Alamy"
      }
     ]
    },
@@ -179,7 +183,8 @@
       "src": "images/NUM-0300-1.jpg",
       "w": 250,
       "h": 285,
-      "caption": "Gold armlet from the Oxus Treasure, 6th–4th centuries b.c."
+      "caption": "Gold armlet from the Oxus Treasure, 6th–4th centuries b.c.",
+      "credit": "© 2013 by Zondervan"
      }
     ]
    }
@@ -198,7 +203,8 @@
       "src": "images/NUM-0304-1.jpg",
       "w": 533,
       "h": 354,
-      "caption": "The Cave of the Patriarchs in Hebron, one of the cities of refuge"
+      "caption": "The Cave of the Patriarchs in Hebron, one of the cities of refuge",
+      "credit": "© David Rabkin/Shutterstock"
      }
     ]
    }
