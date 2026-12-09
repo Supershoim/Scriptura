@@ -293,6 +293,7 @@ const PLACED = {
   'JER 1231': 19,   // The Valley of Slaughter: full width, under ch. 20:1–6; cites 19:6–14 (Topheth)
   'JER 1252': 31,   // The New Covenant: full width at the bottom, under ch. 32:1–3; cites 31:34
   'EZK 1343': 27,   // Tin: full width at the top, over 26:20 and the start of ch. 27; cites 27:12 (Tarshish's tin)
+  'HOS 1419': 6,    // The Morning Dew: top of the left column (5:11–13); ch. 6 starts on the right; cites 6:4
 };
 // Tables set in body-sized type whose fill has the culture notes' olive, so they read as a culture box and their
 // cells run together; the user chose to picture them like a chart: "<BOOK> <pdf page>". The 13 older ones (LEV 219,
