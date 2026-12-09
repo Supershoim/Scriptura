@@ -453,7 +453,11 @@ for (const [book, pages] of bookPages) {
       // timeline after the text of its page. A line opening with an outline mark ("II.", "B.") or a bold date
       // starts its own paragraph.
       const free = lines.filter(l => !l.insert).sort((a, b) => a.y - b.y || a.x0 - b.x0);
-      const side = free.filter(l => l.x0 > P.width * 0.68), main = free.filter(l => !side.includes(l));
+      // A narrow column beside a picture can start near the timeline's edge; the indented first line of its paragraph
+      // then passes it ("When God establishes a bind-", x 321, over "ing relationship", x 309: Hos., pdf page 1412),
+      // and was read with the timeline. Such a line has, right under it, a line 4–20 pt further left.
+      const indented = l => free.some(n => n.y > l.y && n.y - l.y < l.size * 1.6 && l.x0 - n.x0 > 4 && l.x0 - n.x0 < 20);
+      const side = free.filter(l => l.x0 > P.width * 0.68 && !indented(l)), main = free.filter(l => !side.includes(l));
       const margin = Math.min(...main.map(l => l.x0));
       for (const [list, parts] of [[main, intro.parts], [side, intro.side]]) {
         let prev = null;
@@ -463,7 +467,11 @@ for (const [book, pages] of bookPages) {
           else {
             const lead = l.chars.filter(c => c.c.trim()).slice(0, 3);
             const mark = /^\s*(?:[IVX]+|[A-Z])\.\s/.test(l.text) || lead.length && lead.every(c => c.bold);
-            const indent = prev && l.x0 - margin > 4 && l.x0 - margin < 20 && prev.x0 - margin < 2;
+            // Indented from the margin, or, in a narrow column beside a picture, from the lines above and below it, after
+            // a line that ends a sentence (in a numbered list a turnover can be indented too: 1 Sam., "who typically
+            // assassinated" / "the former king").
+            const indent = prev && (l.x0 - margin > 4 && l.x0 - margin < 20 && prev.x0 - margin < 2
+              || indented(l) && l.x0 - prev.x0 > 4 && /[.!?:”’)]\s*$/.test(prev.text));
             const gap = prev && l.y - prev.y > l.size * 2.2;
             if (!parts.length || parts.at(-1).h != null || mark || indent || gap) parts.push({ p: [] });
             parts.at(-1).p.push(html);
