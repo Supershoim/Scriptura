@@ -229810,6 +229810,1067 @@
    "title": "HOSEA",
    "pdf": 1411
   },
+  "JOL.c2.article.the-day-of-the-lord": {
+   "b": "JOL",
+   "k": "article",
+   "title": "The Day of the Lord",
+   "chapter": 2,
+   "pdf": 1432,
+   "page": 1397,
+   "refs": [
+    "JOL 1:15",
+    "JOL 2:1-31",
+    "JOL 3:14",
+    "DEU 1:30",
+    "DEU 3:22",
+    "JOS 5:13-15",
+    "JOS 6:2",
+    "LEV 18:25",
+    "DEU 9:4-5",
+    "ISA 22:1-14",
+    "JER 46:2-12",
+    "LAM 1:1",
+    "LAM 2:22",
+    "EZK 13:1-9",
+    "ISA 13:6-9",
+    "ZEP 1:14-18",
+    "ISA 4:2-6",
+    "HOS 2:18-23",
+    "AMO 9:11-15",
+    "MIC 4:6-8",
+    "JOL 2:30-31",
+    "JOL 2:2",
+    "JOL 3:12-14",
+    "AMO 5:18-20",
+    "JOL 2:32",
+    "JOL 3:16-21",
+    "1TH 5:2-5"
+   ],
+   "text": "The Day of the Lord One of the central themes of the Book of Joel is “the day of the Lord” (1:15; 2:1, 11, 31; 3:14). This language describes a period of time in which God “comes down” in a dramatic way to bring wrath and judgment on the wicked and salvation to the righteous. God is Lord of time. There is no period that is not “the day of the Lord” in a general sense. But at times God enters the s"
+  },
+  "JOL.2.28.word.spirit": {
+   "b": "JOL",
+   "k": "word",
+   "title": "spirit",
+   "from": "2:28",
+   "to": "2:28",
+   "pdf": 1434,
+   "page": 1399,
+   "refs": [
+    "JOL 2:28",
+    "GEN 6:3",
+    "1KI 22:23",
+    "PSA 32:2",
+    "PSA 146:4",
+    "JOB 9:18",
+    "JOB 19:17",
+    "GEN 8:1",
+    "EXO 10:13",
+    "ECC 1:14",
+    "ISA 26:18",
+    "GEN 6:17",
+    "GEN 7:15",
+    "GEN 41:8",
+    "EZK 21:7",
+    "1SA 16:14-16",
+    "GEN 1:2",
+    "PSA 51:11",
+    "JOB 12:10",
+    "JOB 33:4",
+    "ECC 12:7",
+    "PSA 51:10-11",
+    "PSA 143:10",
+    "JDG 6:34",
+    "ISA 11:2",
+    "ISA 61:1-2"
+   ]
+  },
+  "JOL.1.1": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:1",
+   "to": "1:1",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "The word of the Lord... came"
+    },
+    {
+     "w": "Joel",
+     "v": "1:1",
+     "at": 34
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.2": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "Has anything like this happened",
+     "v": "1:2",
+     "at": 70
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.4": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:4",
+   "to": "1:4",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "locust",
+     "v": "1:4",
+     "at": 17
+    }
+   ],
+   "refs": [
+    "DEU 28:38-42"
+   ]
+  },
+  "JOL.1.5": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:5",
+   "to": "1:5",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "Awake, you drunkards",
+     "v": "1:5",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.6": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:6",
+   "to": "1:6",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "Nation",
+     "v": "1:6",
+     "at": 6
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.7": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:7",
+   "to": "1:7",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "Branches",
+     "v": "1:7",
+     "at": 99
+    },
+    {
+     "w": "white",
+     "v": "1:7",
+     "at": 117
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.8": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:8",
+   "to": "1:8",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "Sackcloth",
+     "v": "1:8",
+     "at": 33
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.9": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:9",
+   "to": "1:9",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "The drink offering",
+     "v": "1:9",
+     "at": 23
+    }
+   ],
+   "refs": [
+    "EXO 29:38-41"
+   ]
+  },
+  "JOL.1.10": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:10",
+   "to": "1:10",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "land",
+     "v": "1:10",
+     "at": 25
+    }
+   ],
+   "refs": [
+    "DEU 7:13",
+    "PSA 104:15"
+   ]
+  },
+  "JOL.1.11-12": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:11",
+   "to": "1:12",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "joy has withered away",
+     "v": "1:12",
+     "at": 163
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.13-20": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:13",
+   "to": "1:20",
+   "pdf": 1431,
+   "page": 1396,
+   "refs": [
+    "DEU 30:1-5",
+    "2CH 7:14"
+   ]
+  },
+  "JOL.1.15": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:15",
+   "to": "1:15",
+   "pdf": 1431,
+   "page": 1396,
+   "lemmas": [
+    {
+     "w": "The day of the Lord",
+     "v": "1:15",
+     "at": 22
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.16": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:16",
+   "to": "1:16",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "Is not the food cut off... Joy and gladness"
+    }
+   ],
+   "refs": [
+    "ISA 9:3"
+   ]
+  },
+  "JOL.1.17": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:17",
+   "to": "1:17",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "The seed shrivels",
+     "v": "1:17",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "JOL.1.18-19": {
+   "b": "JOL",
+   "k": "note",
+   "from": "1:18",
+   "to": "1:19",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "animals, cattle"
+    },
+    {
+     "w": "flocks",
+     "v": "1:18",
+     "at": 96
+    },
+    {
+     "w": "I cry out",
+     "v": "1:19",
+     "at": 15
+    }
+   ],
+   "refs": [
+    "ROM 8:22"
+   ]
+  },
+  "JOL.2.1": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:1",
+   "to": "2:1",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "trumpet",
+     "v": "2:1",
+     "at": 9
+    },
+    {
+     "w": "Zion",
+     "v": "2:1",
+     "at": 20
+    },
+    {
+     "w": "coming... at hand"
+    }
+   ],
+   "refs": [
+    "JER 6:17",
+    "AMO 3:6",
+    "PSA 133:3"
+   ]
+  },
+  "JOL.2.2": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:2",
+   "to": "2:2",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "Darkness",
+     "v": "2:2",
+     "at": 9
+    }
+   ],
+   "refs": [
+    "ISA 8:22",
+    "ISA 60:2",
+    "JER 13:16"
+   ]
+  },
+  "JOL.2.3-5": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:5",
+   "pdf": 1432,
+   "page": 1397,
+   "lemmas": [
+    {
+     "w": "fire",
+     "v": "2:3",
+     "at": 2
+    },
+    {
+     "w": "horses",
+     "v": "2:4",
+     "at": 43
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.6-9": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:6",
+   "to": "2:9",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "writhe in pain",
+     "v": "2:6",
+     "at": 23
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.10-11": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:10",
+   "to": "2:11",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "sun, moon"
+    },
+    {
+     "w": "stars",
+     "v": "2:10",
+     "at": 87
+    },
+    {
+     "w": "Who can endure",
+     "v": "2:11",
+     "at": 163
+    }
+   ],
+   "refs": [
+    "ISA 13:10",
+    "MAT 24:29",
+    "REV 6:12-13",
+    "MAT 24:21-22"
+   ]
+  },
+  "JOL.2.12": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:12",
+   "to": "2:12",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "Turn to Me",
+     "v": "2:12",
+     "at": 34
+    }
+   ],
+   "refs": [
+    "ZEP 2:1-3"
+   ]
+  },
+  "JOL.2.13": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:13",
+   "to": "2:13",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "rend your heart",
+     "v": "2:13",
+     "at": 3
+    },
+    {
+     "w": "Slow to anger",
+     "v": "2:13",
+     "at": 105
+    }
+   ],
+   "refs": [
+    "JOS 7:6",
+    "1SA 4:12",
+    "EXO 34:6",
+    "ISA 28:21"
+   ]
+  },
+  "JOL.2.14": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:14",
+   "to": "2:14",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "Who knows",
+     "v": "2:14",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.15": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:15",
+   "to": "2:15",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "Blow the trumpet in Zion",
+     "v": "2:15",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "JOL 2:1"
+   ]
+  },
+  "JOL.2.16": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:16",
+   "to": "2:16",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "bridegroom",
+     "v": "2:16",
+     "at": 114
+    },
+    {
+     "w": "bride",
+     "v": "2:16",
+     "at": 114
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.17": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:17",
+   "to": "2:17",
+   "pdf": 1433,
+   "page": 1398,
+   "lemmas": [
+    {
+     "w": "Spare Your people",
+     "v": "2:17",
+     "at": 96
+    },
+    {
+     "w": "Why should they say among the peoples",
+     "v": "2:17",
+     "at": 206
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.18-19": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:18",
+   "to": "2:19",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "zealous for His land",
+     "v": "2:18",
+     "at": 22
+    },
+    {
+     "w": "pity",
+     "v": "2:18",
+     "at": 48
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.20": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:20",
+   "to": "2:20",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "The eastern sea",
+     "v": "2:20",
+     "at": 129
+    },
+    {
+     "w": "The western sea",
+     "v": "2:20",
+     "at": 165
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.21": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:21",
+   "to": "2:21",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "Fear not",
+     "v": "2:21",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.22": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:22",
+   "to": "2:22",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "open pastures... tree bears its fruit"
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.23-24": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:23",
+   "to": "2:24",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "The former rain",
+     "v": "2:23",
+     "at": 91
+    },
+    {
+     "w": "The latter rain",
+     "v": "2:23",
+     "at": 188
+    }
+   ],
+   "refs": []
+  },
+  "JOL.2.25-26": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:25",
+   "to": "2:26",
+   "pdf": 1434,
+   "page": 1399,
+   "refs": []
+  },
+  "JOL.2.27": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:27",
+   "to": "2:27",
+   "pdf": 1434,
+   "page": 1399,
+   "lemmas": [
+    {
+     "w": "I am in the midst of Israel",
+     "v": "2:27",
+     "at": 25
+    }
+   ],
+   "refs": [
+    "ZEP 3:14-20"
+   ]
+  },
+  "JOL.2.28-32": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:28",
+   "to": "2:32",
+   "pdf": 1434,
+   "page": 1399,
+   "refs": [
+    "ACT 2:17"
+   ]
+  },
+  "JOL.2.28-29": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:28",
+   "to": "2:29",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "Afterward",
+     "v": "2:28",
+     "at": 27
+    },
+    {
+     "w": "Pour out",
+     "v": "2:28",
+     "at": 49
+    },
+    {
+     "w": "All flesh",
+     "v": "2:28",
+     "at": 71
+    },
+    {
+     "w": "Your sons and your daughters",
+     "v": "2:28",
+     "at": 82
+    }
+   ],
+   "refs": [
+    "EPH 2:11",
+    "EPH 3:6",
+    "ACT 11:28",
+    "ACT 21:9",
+    "2CO 12:1-4",
+    "REV 1:1-3"
+   ]
+  },
+  "JOL.2.30-31": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:30",
+   "to": "2:31",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "great and awesome day of the Lord",
+     "v": "2:31",
+     "at": 89
+    },
+    {
+     "w": "Blood and fire",
+     "v": "2:30",
+     "at": 58
+    },
+    {
+     "w": "Smoke",
+     "v": "2:30",
+     "at": 88
+    },
+    {
+     "w": "Darkness",
+     "v": "2:31",
+     "at": 29
+    },
+    {
+     "w": "Moon into blood",
+     "v": "2:31",
+     "at": 47
+    }
+   ],
+   "refs": [
+    "REV 8:7-8",
+    "REV 9:18",
+    "REV 8:12",
+    "REV 6:12"
+   ]
+  },
+  "JOL.2.32": {
+   "b": "JOL",
+   "k": "note",
+   "from": "2:32",
+   "to": "2:32",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "calls on the name of the Lord",
+     "v": "2:32",
+     "at": 39
+    },
+    {
+     "w": "saved",
+     "v": "2:32",
+     "at": 78
+    }
+   ],
+   "refs": []
+  },
+  "JOL.3.1": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:1",
+   "to": "3:1",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "In those days",
+     "v": "3:1",
+     "at": 13
+    }
+   ],
+   "refs": [
+    "JOL 2:28",
+    "MAT 25:31-46"
+   ]
+  },
+  "JOL.3.2": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:2",
+   "to": "3:2",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "Valley of Jehoshaphat",
+     "v": "3:2",
+     "at": 59
+    }
+   ],
+   "refs": []
+  },
+  "JOL.3.4": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:4",
+   "to": "3:4",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "Tyre and Sidon",
+     "v": "3:4",
+     "at": 40
+    },
+    {
+     "w": "Philistia",
+     "v": "3:4",
+     "at": 78
+    }
+   ],
+   "refs": []
+  },
+  "JOL.3.8": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:8",
+   "to": "3:8",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "Sabeans",
+     "v": "3:8",
+     "at": 110
+    }
+   ],
+   "refs": []
+  },
+  "JOL.3.9-10": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:9",
+   "to": "3:10",
+   "pdf": 1435,
+   "page": 1400,
+   "lemmas": [
+    {
+     "w": "plowshares into swords",
+     "v": "3:10",
+     "at": 10
+    },
+    {
+     "w": "pruning hooks into spears",
+     "v": "3:10",
+     "at": 42
+    }
+   ],
+   "refs": [
+    "ISA 2:4",
+    "MIC 4:3"
+   ]
+  },
+  "JOL.3.11": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:11",
+   "to": "3:11",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "nations",
+     "v": "3:11",
+     "at": 27
+    },
+    {
+     "w": "mighty ones",
+     "v": "3:11",
+     "at": 79
+    }
+   ],
+   "refs": [
+    "MRK 8:38",
+    "REV 19:14"
+   ]
+  },
+  "JOL.3.12-13": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:12",
+   "to": "3:13",
+   "pdf": 1436,
+   "page": 1401,
+   "refs": [
+    "JOL 2:18-27",
+    "JOL 3:18-21"
+   ]
+  },
+  "JOL.3.14": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:14",
+   "to": "3:14",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "The valley of decision",
+     "v": "3:14",
+     "at": 26
+    }
+   ],
+   "refs": [
+    "JOL 3:2"
+   ]
+  },
+  "JOL.3.15-16": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:15",
+   "to": "3:16",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "shelter for His people",
+     "v": "3:16",
+     "at": 128
+    }
+   ],
+   "refs": [
+    "JOL 2:30-32",
+    "MAT 24:29",
+    "ZEP 2:1-3"
+   ]
+  },
+  "JOL.3.17": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:17",
+   "to": "3:17",
+   "pdf": 1436,
+   "page": 1401,
+   "refs": [
+    "ZEC 8:20-23"
+   ]
+  },
+  "JOL.3.18": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:18",
+   "to": "3:18",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "In that day",
+     "v": "3:18",
+     "at": 25
+    },
+    {
+     "w": "The Valley of Acacias",
+     "v": "3:18",
+     "at": 230
+    }
+   ],
+   "refs": [
+    "JOL 2:28",
+    "JOL 3:1",
+    "NUM 25:1",
+    "JOS 3:1"
+   ]
+  },
+  "JOL.3.19-20": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:19",
+   "to": "3:20",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "Egypt",
+     "v": "3:19",
+     "at": 1
+    },
+    {
+     "w": "Edom",
+     "v": "3:19",
+     "at": 34
+    },
+    {
+     "w": "Judah",
+     "v": "3:19",
+     "at": 104
+    },
+    {
+     "w": "Jerusalem",
+     "v": "3:20",
+     "at": 35
+    }
+   ],
+   "refs": []
+  },
+  "JOL.3.21": {
+   "b": "JOL",
+   "k": "note",
+   "from": "3:21",
+   "to": "3:21",
+   "pdf": 1436,
+   "page": 1401,
+   "lemmas": [
+    {
+     "w": "the Lord dwells in Zion",
+     "v": "3:21",
+     "at": 80
+    }
+   ],
+   "refs": []
+  },
+  "JOL.intro": {
+   "b": "JOL",
+   "k": "intro",
+   "title": "JOEL",
+   "pdf": 1429
+  },
   "MAT.c2.culture.the-wise-men": {
    "b": "MAT",
    "k": "culture",
@@ -328936,7 +329997,8 @@
     "ISA.51.9",
     "ISA.51.10",
     "JER.4.23",
-    "EZK.26.19"
+    "EZK.26.19",
+    "JOL.2.28.word.spirit"
    ],
    "own": [
     "GEN.1.2"
@@ -330133,7 +331195,8 @@
   "GEN 6:17": {
    "cited": [
     "GEN.c8.chart.a-new-beginning",
-    "ECC.3.19"
+    "ECC.3.19",
+    "JOL.2.28.word.spirit"
    ],
    "own": [
     "GEN.6.17"
@@ -330369,7 +331432,8 @@
   "GEN 7:15": {
    "cited": [
     "GEN.c10.article.the-noahic-covenant",
-    "ECC.3.19"
+    "ECC.3.19",
+    "JOL.2.28.word.spirit"
    ],
    "own": [
     "GEN.7.15"
@@ -334344,6 +335408,9 @@
     "ISA.44.3",
     "EZK.11.18-20",
     "EZK.36.26-27",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.1",
+    "JOL.3.18",
     "MAT.3.11",
     "LUK.17.20",
     "LUK.23.45",
@@ -334351,6 +335418,11 @@
     "ACT.1.6",
     "ACT.2.16-21",
     "1TH.5.2"
+   ],
+   "own": [
+    "JOL.2.28.word.spirit",
+    "JOL.2.28-32",
+    "JOL.2.28-29"
    ]
   },
   "GEN 41:37": {
@@ -335104,6 +336176,7 @@
    "cited": [
     "GEN.1.2",
     "ISA.9.1",
+    "JOL.2.2",
     "2PE.c2.article.demons"
    ],
    "covers": [
@@ -336873,6 +337946,7 @@
     "GEN.5.5",
     "ISA.c42.article.the-holy-spirit-in-the-old-testament",
     "ISA.30.8.word.everlasting",
+    "JOL.2.28.word.spirit",
     "1PE.3.19-20",
     "2PE.2.4"
    ],
@@ -338600,6 +339674,9 @@
   "GEN 8:1": {
    "own": [
     "GEN.8.1"
+   ],
+   "cited": [
+    "JOL.2.28.word.spirit"
    ]
   },
   "GEN 8:3": {
@@ -341318,7 +342395,11 @@
     "1SA.2.9.word.darkness",
     "PSA.97.2",
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "1TH.5.2-11"
+   ],
+   "own": [
+    "JOL.2.2"
    ]
   },
   "JOL 2:3": {
@@ -341327,7 +342408,11 @@
     "JDG.6.5",
     "1SA.2.9.word.darkness",
     "JER.4.4",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "own": [
+    "JOL.2.3-5"
    ]
   },
   "ZEP 1:14": {
@@ -341336,6 +342421,7 @@
     "PSA.21.8-10",
     "ISA.51.5",
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2",
     "1TH.5.2-11",
     "1TH.5.2",
@@ -341348,6 +342434,7 @@
     "PSA.97.2",
     "LAM.1.12",
     "EZK.34.11-16",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2",
     "LUK.23.45",
     "1TH.5.2-11",
@@ -341358,6 +342445,7 @@
    "cited": [
     "GEN.15.17",
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2",
     "1TH.5.2"
    ]
@@ -342175,7 +343263,8 @@
    "cited": [
     "GEN.18.19",
     "GEN.35.21",
-    "2KI.5.24"
+    "2KI.5.24",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "GEN 18:20": {
@@ -348206,7 +349295,8 @@
    "cited": [
     "GEN.37.25",
     "2SA.17.26",
-    "JER.47.6-7"
+    "JER.47.6-7",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "covers": [
     "JER.46.10-12"
@@ -349793,7 +350883,8 @@
     "GEN.41.8"
    ],
    "cited": [
-    "EXO.7.11"
+    "EXO.7.11",
+    "JOL.2.28.word.spirit"
    ]
   },
   "GEN 41:13": {
@@ -351578,7 +352669,8 @@
     "GEN.49.10",
     "ISA.16.4-5",
     "ISA.16.10",
-    "ISA.32.1"
+    "ISA.32.1",
+    "JOL.1.16"
    ],
    "covers": [
     "ISA.7.1-12.6",
@@ -351699,6 +352791,7 @@
     "ISA.66.16",
     "EZK.39.17-20",
     "DAN.11.45",
+    "JOL.3.11",
     "MAT.25.31",
     "MAT.28.3",
     "1TH.3.11-13",
@@ -355737,6 +356830,7 @@
     "ISA.57.15",
     "LAM.3.23",
     "EZK.18.4",
+    "JOL.2.13",
     "MRK.6.34",
     "JHN.1.14"
    ],
@@ -355794,6 +356888,7 @@
    "cited": [
     "EXO.15.13.word.goodness",
     "HOS.c4.chart.hosea-s-heartbreak-and-god-s-grief",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.5.34",
     "REV.19.7"
    ],
@@ -358086,6 +359181,7 @@
     "EXO.12.32",
     "EXO.14.16",
     "EXO.17.5",
+    "JOL.2.28.word.spirit",
     "REV.9.3"
    ],
    "covers": [
@@ -359281,12 +360377,18 @@
     "EXO.7.17",
     "1SA.2.9.word.darkness",
     "ISA.44.3",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.15-16",
     "MAT.24.29",
     "LUK.17.20",
     "LUK.21.25-26",
     "LUK.23.45",
     "ACT.2.16-21",
     "1TH.5.2"
+   ],
+   "covers": [
+    "JOL.2.28-32",
+    "JOL.2.30-31"
    ]
   },
   "PSA 78:44": {
@@ -366925,7 +368027,8 @@
    ],
    "cited": [
     "LEV.23.13",
-    "2CH.8.13"
+    "2CH.8.13",
+    "JOL.1.9"
    ]
   },
   "EXO 29:41": {
@@ -366934,7 +368037,8 @@
    ],
    "cited": [
     "LEV.23.13",
-    "2CH.8.13"
+    "2CH.8.13",
+    "JOL.1.9"
    ]
   },
   "EXO 29:46": {
@@ -372560,6 +373664,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ],
    "own": [
@@ -372574,6 +373679,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ],
    "own": [
@@ -372588,6 +373694,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ]
   },
@@ -372600,6 +373707,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ],
    "own": [
@@ -372622,7 +373730,8 @@
    "cited": [
     "LEV.16.16.word.transgressions",
     "1SA.25.28.word.forgive",
-    "1KI.11.4"
+    "1KI.11.4",
+    "JOL.2.28.word.spirit"
    ]
   },
   "PSA 32:3": {
@@ -375330,6 +376439,7 @@
     "PSA.65.1",
     "PSA.67.5-7",
     "ISA.24.4",
+    "JOL.1.18-19",
     "MAT.24.7-8",
     "JHN.3.16",
     "1CO.3.20.word.futile",
@@ -378718,6 +379828,9 @@
   "LEV 18:25": {
    "covers": [
     "LEV.18.24-30"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "LEV 18:26": {
@@ -379854,13 +380967,15 @@
   "EXO 29:38": {
    "cited": [
     "LEV.23.13",
-    "2CH.8.13"
+    "2CH.8.13",
+    "JOL.1.9"
    ]
   },
   "EXO 29:39": {
    "cited": [
     "LEV.23.13",
-    "2CH.8.13"
+    "2CH.8.13",
+    "JOL.1.9"
    ]
   },
   "RUT 2:14": {
@@ -380171,6 +381286,7 @@
     "ISA.55.3",
     "ISA.59.21",
     "DAN.12.2",
+    "JOL.2.28.word.spirit",
     "MAT.11.2.word.christ",
     "MAT.c26.chart.the-meaning-of-messiah",
     "1JN.2.20.word.anointing"
@@ -382323,7 +383439,8 @@
   "DEU 1:30": {
    "cited": [
     "NUM.14.9.word.rebel",
-    "DEU.29.2-8"
+    "DEU.29.2-8",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "DEU.1.30"
@@ -382751,6 +383868,7 @@
     "ISA.42.1",
     "ISA.48.10",
     "EZK.30.8",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
    ],
    "covers": [
@@ -389399,6 +390517,7 @@
     "JOS.13.22",
     "ISA.c15.culture.moab",
     "JER.31.32",
+    "JOL.3.18",
     "JUD.1.5"
    ]
   },
@@ -392499,6 +393618,7 @@
     "JER.23.6",
     "EZK.17.22",
     "HOS.3.5",
+    "JOL.2.28.word.spirit",
     "LUK.1.32",
     "LUK.1.78-79",
     "JHN.3.34",
@@ -393707,7 +394827,8 @@
    "cited": [
     "DEU.1.1",
     "DEU.1.21",
-    "DEU.29.7-8"
+    "DEU.29.7-8",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "DEU.3.22"
@@ -395937,7 +397058,8 @@
    ],
    "cited": [
     "JOS.1.2",
-    "JDG.3.19"
+    "JDG.3.19",
+    "JOL.1.10"
    ]
   },
   "DEU 7:14": {
@@ -396397,7 +397519,8 @@
    "cited": [
     "JOS.c11.article.god-s-judgment",
     "JOS.1.2",
-    "PSA.2.1.word.nations"
+    "PSA.2.1.word.nations",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "DEU 9:5": {
@@ -396408,7 +397531,8 @@
     "JOS.c11.article.god-s-judgment",
     "JOS.1.2",
     "2CH.20.32.word.right",
-    "PSA.2.1.word.nations"
+    "PSA.2.1.word.nations",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "DEU 9:19": {
@@ -400369,7 +401493,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "DAN.9.11-12"
+    "DAN.9.11-12",
+    "JOL.1.4"
    ]
   },
   "DEU 28:39": {
@@ -400384,7 +401509,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "DAN.9.11-12"
+    "DAN.9.11-12",
+    "JOL.1.4"
    ]
   },
   "DEU 28:40": {
@@ -400399,7 +401525,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "DAN.9.11-12"
+    "DAN.9.11-12",
+    "JOL.1.4"
    ]
   },
   "DEU 28:41": {
@@ -400415,7 +401542,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "DAN.9.11-12"
+    "DAN.9.11-12",
+    "JOL.1.4"
    ]
   },
   "DEU 28:42": {
@@ -400431,7 +401559,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "DAN.9.11-12"
+    "DAN.9.11-12",
+    "JOL.1.4"
    ]
   },
   "DEU 28:43": {
@@ -401070,6 +402199,7 @@
     "JER.29.11",
     "EZK.11.17",
     "HOS.6.2",
+    "JOL.1.13-20",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -401087,6 +402217,7 @@
     "JER.29.11",
     "EZK.11.17",
     "HOS.6.2",
+    "JOL.1.13-20",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -401105,6 +402236,7 @@
     "EZK.11.17",
     "EZK.39.25",
     "HOS.6.2",
+    "JOL.1.13-20",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -401121,6 +402253,7 @@
     "JER.23.3",
     "JER.29.11",
     "EZK.11.17",
+    "JOL.1.13-20",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -401137,6 +402270,7 @@
     "JER.23.3",
     "JER.29.11",
     "EZK.11.17",
+    "JOL.1.13-20",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -402010,10 +403144,15 @@
     "ISA.44.3",
     "EZK.11.18-20",
     "EZK.36.26-27",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.17.20",
     "LUK.23.45",
     "ACT.2.16-21",
     "1TH.5.2"
+   ],
+   "covers": [
+    "JOL.2.28-32",
+    "JOL.2.28-29"
    ]
   },
   "DEU 32:28": {
@@ -402836,13 +403975,15 @@
   },
   "JOS 5:13": {
    "cited": [
-    "JOS.c1.chart.a-comparison-of-moses-and-joshua"
+    "JOS.c1.chart.a-comparison-of-moses-and-joshua",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JOS 5:14": {
    "cited": [
     "JOS.c1.chart.a-comparison-of-moses-and-joshua",
-    "ISA.10.16.word.hosts"
+    "ISA.10.16.word.hosts",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "JOS.5.14"
@@ -402851,7 +403992,8 @@
   "JOS 5:15": {
    "cited": [
     "JOS.c1.chart.a-comparison-of-moses-and-joshua",
-    "ISA.10.16.word.hosts"
+    "ISA.10.16.word.hosts",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "JOS.5.15"
@@ -402862,7 +404004,8 @@
     "JOS.c1.chart.a-comparison-of-moses-and-joshua",
     "JOS.6.17-18",
     "JOS.8.31",
-    "1SA.4.12"
+    "1SA.4.12",
+    "JOL.2.13"
    ],
    "own": [
     "JOS.7.6"
@@ -403125,6 +404268,7 @@
     "PRO.14.31",
     "ISA.58.7",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2",
     "2JN.c1.culture.hospitality"
    ]
@@ -403138,6 +404282,7 @@
     "PRO.14.31",
     "ISA.58.7",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ]
   },
@@ -403148,6 +404293,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ]
   },
@@ -403158,6 +404304,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ]
   },
@@ -403168,6 +404315,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ]
   },
@@ -403178,6 +404326,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2"
    ],
    "own": [
@@ -403191,6 +404340,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "MAT.8.29",
     "ACT.13.2",
     "1CO.10.20.word.demon",
@@ -403204,6 +404354,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2",
     "2TH.1.7-9"
    ]
@@ -403215,6 +404366,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2",
     "2TH.1.7-9"
    ]
@@ -403226,6 +404378,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2",
     "2TH.1.7-9"
    ]
@@ -403237,6 +404390,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "ACT.13.2",
     "2TH.1.7-9"
    ]
@@ -403248,6 +404402,7 @@
     "PSA.9.17-18",
     "PRO.14.31",
     "ISA.65.13",
+    "JOL.3.1",
     "MAT.18.1",
     "ACT.13.2",
     "COL.1.20-21",
@@ -404542,7 +405697,8 @@
     "JOS.3.1"
    ],
    "cited": [
-    "JOS.6.12"
+    "JOS.6.12",
+    "JOL.3.18"
    ]
   },
   "NUM 25:2": {
@@ -405849,6 +407005,9 @@
   "JOS 6:2": {
    "own": [
     "JOS.6.2"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JOS 6:3": {
@@ -410365,7 +411524,8 @@
     "JDG.14.6",
     "1SA.10.6",
     "1KI.18.12",
-    "ISA.11.2"
+    "ISA.11.2",
+    "JOL.2.28.word.spirit"
    ],
    "covers": [
     "JDG.3.7-16.31",
@@ -415956,53 +417116,83 @@
   "JOL 1:4": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.4"
    ]
   },
   "JOL 1:5": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.5"
    ]
   },
   "JOL 1:6": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.6"
    ]
   },
   "JOL 1:7": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.7"
    ]
   },
   "JOL 1:8": {
    "cited": [
     "JDG.6.5",
     "ISA.50.3.word.sackcloth"
+   ],
+   "own": [
+    "JOL.1.8"
    ]
   },
   "JOL 1:9": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.9"
    ]
   },
   "JOL 1:10": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.10"
    ]
   },
   "JOL 1:11": {
    "cited": [
     "JDG.6.5"
+   ],
+   "own": [
+    "JOL.1.11-12"
    ]
   },
   "JOL 1:12": {
    "cited": [
     "JDG.6.5"
+   ],
+   "covers": [
+    "JOL.1.11-12"
    ]
   },
   "JOL 1:13": {
    "cited": [
     "JDG.6.5",
     "ISA.58.5"
+   ],
+   "own": [
+    "JOL.1.13-20"
    ]
   },
   "JOL 1:14": {
@@ -416011,22 +417201,44 @@
     "ISA.58.3-4",
     "ISA.58.5",
     "MAT.3.2"
+   ],
+   "covers": [
+    "JOL.1.13-20"
    ]
   },
   "JOL 1:15": {
    "cited": [
     "JDG.6.5",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
+   ],
+   "covers": [
+    "JOL.1.13-20"
+   ],
+   "own": [
+    "JOL.1.15"
    ]
   },
   "JOL 1:16": {
    "cited": [
     "JDG.6.5"
+   ],
+   "covers": [
+    "JOL.1.13-20"
+   ],
+   "own": [
+    "JOL.1.16"
    ]
   },
   "JOL 1:17": {
    "cited": [
     "JDG.6.5"
+   ],
+   "covers": [
+    "JOL.1.13-20"
+   ],
+   "own": [
+    "JOL.1.17"
    ]
   },
   "JOL 2:1": {
@@ -416035,49 +417247,78 @@
     "PSA.21.8-10",
     "LAM.1.12",
     "EZK.13.5",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.2.15",
     "1TH.5.2-11"
+   ],
+   "own": [
+    "JOL.2.1"
    ]
   },
   "JOL 2:4": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "covers": [
+    "JOL.2.3-5"
    ]
   },
   "JOL 2:5": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "covers": [
+    "JOL.2.3-5"
    ]
   },
   "JOL 2:6": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "own": [
+    "JOL.2.6-9"
    ]
   },
   "JOL 2:7": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "covers": [
+    "JOL.2.6-9"
    ]
   },
   "JOL 2:8": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "covers": [
+    "JOL.2.6-9"
    ]
   },
   "JOL 2:9": {
    "cited": [
     "JDG.6.5",
     "1SA.2.9.word.darkness",
-    "LAM.1.12"
+    "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord"
+   ],
+   "covers": [
+    "JOL.2.6-9"
    ]
   },
   "JOL 2:10": {
@@ -416085,7 +417326,11 @@
     "JDG.6.5",
     "1SA.2.9.word.darkness",
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.10-11"
    ]
   },
   "JOL 2:11": {
@@ -416095,7 +417340,11 @@
     "ISA.13.3-4",
     "JER.30.5-6",
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "covers": [
+    "JOL.2.10-11"
    ]
   },
   "JOS 18:23": {
@@ -416356,7 +417605,8 @@
   "1SA 16:14": {
    "cited": [
     "JDG.9.23",
-    "1SA.17.55"
+    "1SA.17.55",
+    "JOL.2.28.word.spirit"
    ],
    "covers": [
     "1SA.16.1-31.13"
@@ -416369,6 +417619,7 @@
    "cited": [
     "JDG.9.23",
     "1SA.17.55",
+    "JOL.2.28.word.spirit",
     "2PE.c2.article.demons"
    ],
    "covers": [
@@ -416379,6 +417630,7 @@
   "1SA 16:16": {
    "cited": [
     "JDG.9.23",
+    "JOL.2.28.word.spirit",
     "2PE.c2.article.demons"
    ],
    "covers": [
@@ -417439,7 +418691,8 @@
   "PSA 51:11": {
    "cited": [
     "JDG.14.6",
-    "PSA.147.2-3"
+    "PSA.147.2-3",
+    "JOL.2.28.word.spirit"
    ]
   },
   "PRO 31:24": {
@@ -418494,7 +419747,8 @@
   "ISA 28:21": {
    "cited": [
     "RUT.2.10.word.foreigner",
-    "EZK.6.7"
+    "EZK.6.7",
+    "JOL.2.13"
    ],
    "covers": [
     "ISA.28.1-35.10",
@@ -418602,6 +419856,7 @@
    "cited": [
     "RUT.2.10.word.foreigner",
     "ISA.60.10",
+    "JOL.2.28-29",
     "MAT.8.10",
     "MAT.16.18",
     "MAT.20.16",
@@ -418616,6 +419871,7 @@
   "EPH 3:6": {
    "cited": [
     "RUT.2.10.word.foreigner",
+    "JOL.2.28-29",
     "MAT.20.16",
     "LUK.2.32",
     "JHN.16.13",
@@ -419007,7 +420263,11 @@
     "2KI.8.1",
     "2KI.19.1",
     "2KI.19.29",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.12"
    ]
   },
   "JOL 2:13": {
@@ -419017,7 +420277,11 @@
     "2KI.8.1",
     "2KI.19.1",
     "2KI.19.29",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.13"
    ]
   },
   "JOL 2:14": {
@@ -419026,98 +420290,172 @@
     "2KI.8.1",
     "2KI.19.29",
     "ECC.3.20-21",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.14"
    ]
   },
   "JOL 2:15": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.15"
    ]
   },
   "JOL 2:16": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.16"
    ]
   },
   "JOL 2:17": {
    "cited": [
     "1SA.2.9.word.darkness",
     "EZK.8.15-16",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.17"
    ]
   },
   "JOL 2:18": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.18-19"
    ]
   },
   "JOL 2:19": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "covers": [
+    "JOL.2.18-19"
    ]
   },
   "JOL 2:20": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.20"
    ]
   },
   "JOL 2:21": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.21"
    ]
   },
   "JOL 2:22": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.22"
    ]
   },
   "JOL 2:23": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.23-24"
    ]
   },
   "JOL 2:24": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "covers": [
+    "JOL.2.23-24"
    ]
   },
   "JOL 2:25": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.25-26"
    ]
   },
   "JOL 2:26": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "covers": [
+    "JOL.2.25-26"
    ]
   },
   "JOL 2:27": {
    "cited": [
     "1SA.2.9.word.darkness",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13",
     "LUK.23.45"
+   ],
+   "own": [
+    "JOL.2.27"
    ]
   },
   "JOL 2:30": {
    "cited": [
     "1SA.2.9.word.darkness",
     "ISA.44.3",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.15-16",
     "MAT.24.29",
     "LUK.17.20",
     "LUK.21.25-26",
     "LUK.23.45",
     "ACT.2.16-21",
     "1TH.5.2"
+   ],
+   "covers": [
+    "JOL.2.28-32"
+   ],
+   "own": [
+    "JOL.2.30-31"
    ]
   },
   "JOB 17:12": {
@@ -424216,7 +425554,8 @@
    ],
    "cited": [
     "2SA.1.2",
-    "EZK.24.16-17"
+    "EZK.24.16-17",
+    "JOL.2.13"
    ]
   },
   "1SA 4:13": {
@@ -424394,7 +425733,8 @@
   "2CH 7:14": {
    "cited": [
     "1SA.7.3",
-    "JER.17.14.word.heal"
+    "JER.17.14.word.heal",
+    "JOL.1.13-20"
    ],
    "own": [
     "2CH.7.14.word.pray",
@@ -428481,6 +429821,7 @@
    "cited": [
     "1SA.16.14-15",
     "1CH.21.1",
+    "JOL.2.28.word.spirit",
     "2PE.c2.article.demons"
    ],
    "own": [
@@ -429683,7 +431024,8 @@
     "2KI.19.29",
     "PSA.68.33-35",
     "ISA.40.5",
-    "EZK.37.26-28"
+    "EZK.37.26-28",
+    "JOL.2.27"
    ]
   },
   "ZEP 3:17": {
@@ -429696,6 +431038,7 @@
     "ISA.40.5",
     "ISA.46.10",
     "EZK.37.26-28",
+    "JOL.2.27",
     "LUK.1.49"
    ]
   },
@@ -429703,19 +431046,22 @@
    "cited": [
     "2SA.5.5.word.jerusalem",
     "2KI.19.29",
-    "EZK.37.26-28"
+    "EZK.37.26-28",
+    "JOL.2.27"
    ]
   },
   "ZEP 3:19": {
    "cited": [
     "2SA.5.5.word.jerusalem",
-    "2KI.19.29"
+    "2KI.19.29",
+    "JOL.2.27"
    ]
   },
   "ZEP 3:20": {
    "cited": [
     "2SA.5.5.word.jerusalem",
-    "2KI.19.29"
+    "2KI.19.29",
+    "JOL.2.27"
    ]
   },
   "2CH 3:1": {
@@ -430942,6 +432288,9 @@
   "JOL 3:9": {
    "cited": [
     "2SA.23.8.word.mighty-men"
+   ],
+   "own": [
+    "JOL.3.9-10"
    ]
   },
   "PRO 30:30": {
@@ -434051,7 +435400,8 @@
     "2SA.14.2",
     "PSA.111.2-9",
     "PSA.149.2-5",
-    "SNG.2.4"
+    "SNG.2.4",
+    "JOL.1.10"
    ],
    "covers": [
     "PSA.104.14-15"
@@ -442011,7 +443361,8 @@
   "ISA 22:8": {
    "cited": [
     "1KI.7.1-2",
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "covers": [
     "ISA.13.1-27.13",
@@ -446490,19 +447841,31 @@
   "JOL 3:12": {
    "cited": [
     "1KI.20.26",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
+   ],
+   "own": [
+    "JOL.3.12-13"
    ]
   },
   "JOL 3:13": {
    "cited": [
     "1KI.20.26",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
+   ],
+   "covers": [
+    "JOL.3.12-13"
    ]
   },
   "JOL 3:14": {
    "cited": [
     "1KI.20.26",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
+   ],
+   "own": [
+    "JOL.3.14"
    ]
   },
   "1KI 20:31": {
@@ -450217,6 +451580,9 @@
   "JOL 3:4": {
    "cited": [
     "2KI.8.20-22"
+   ],
+   "own": [
+    "JOL.3.4"
    ]
   },
   "JOL 3:5": {
@@ -450237,6 +451603,9 @@
   "JOL 3:8": {
    "cited": [
     "2KI.8.20-22"
+   ],
+   "own": [
+    "JOL.3.8"
    ]
   },
   "2KI 14:22": {
@@ -453071,6 +454440,7 @@
     "2KI.19.29",
     "PSA.68.33-35",
     "ISA.40.5",
+    "JOL.2.27",
     "1TH.5.2"
    ]
   },
@@ -453224,6 +454594,7 @@
     "PSA.68.33-35",
     "ISA.40.5",
     "EZK.37.26-28",
+    "JOL.2.27",
     "1TH.5.2"
    ]
   },
@@ -453617,7 +454988,12 @@
   "JOL 3:19": {
    "cited": [
     "2KI.21.16",
-    "EZK.25.13"
+    "EZK.25.13",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13"
+   ],
+   "own": [
+    "JOL.3.19-20"
    ]
   },
   "1KI 13:2": {
@@ -476122,7 +477498,8 @@
    "cited": [
     "JOB.11.4",
     "JOB.23.13-16",
-    "JOB.34.17"
+    "JOB.34.17",
+    "JOL.2.28.word.spirit"
    ]
   },
   "JOB 9:19": {
@@ -477579,6 +478956,9 @@
   "JOB 19:17": {
    "own": [
     "JOB.19.17"
+   ],
+   "cited": [
+    "JOL.2.28.word.spirit"
    ]
   },
   "JOB 19:20": {
@@ -480592,6 +481972,7 @@
     "JER.30.5-6",
     "LAM.3.2",
     "EZK.32.3-8",
+    "JOL.c2.article.the-day-of-the-lord",
     "1TH.5.2-11",
     "1TH.5.2"
    ]
@@ -480602,6 +481983,7 @@
     "JER.30.5-6",
     "LAM.3.10-11",
     "EZK.32.3-8",
+    "JOL.c2.article.the-day-of-the-lord",
     "1TH.5.2-11"
    ]
   },
@@ -480610,6 +481992,7 @@
     "PSA.9.16.word.judgment",
     "JER.30.5-6",
     "EZK.32.3-8",
+    "JOL.c2.article.the-day-of-the-lord",
     "1TH.5.2-11"
    ]
   },
@@ -482539,7 +483922,8 @@
   },
   "EZK 13:6": {
    "cited": [
-    "PSA.38.15.word.hope"
+    "PSA.38.15.word.hope",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "covers": [
     "EZK.13.1-23"
@@ -482921,7 +484305,8 @@
    ],
    "cited": [
     "PSA.147.2-3",
-    "LAM.5.21.word.renew"
+    "LAM.5.21.word.renew",
+    "JOL.2.28.word.spirit"
    ]
   },
   "PRO 15:13": {
@@ -483302,6 +484687,7 @@
     "ISA.58.8",
     "ISA.59.9",
     "ISA.61.11",
+    "JOL.2.2",
     "LUK.2.32"
    ],
    "covers": [
@@ -485011,7 +486397,8 @@
   },
   "PSA 146:4": {
    "cited": [
-    "PSA.146.1.word.praise"
+    "PSA.146.1.word.praise",
+    "JOL.2.28.word.spirit"
    ]
   },
   "PSA 146:5": {
@@ -488776,7 +490163,8 @@
   },
   "MIC 4:6": {
    "cited": [
-    "PSA.36.1-4"
+    "PSA.36.1-4",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "PSA 36:6": {
@@ -494004,7 +495392,8 @@
     "ISA.45.14",
     "ISA.49.11",
     "ISA.56.7",
-    "ISA.60.3"
+    "ISA.60.3",
+    "JOL.3.9-10"
    ],
    "covers": [
     "ISA.2.1-5"
@@ -494568,6 +495957,8 @@
     "ISA.6.4",
     "ISA.24.21",
     "ISA.34.4",
+    "JOL.2.10-11",
+    "JOL.3.15-16",
     "HEB.12.26-28",
     "REV.6.1-8.1",
     "REV.6.12-13",
@@ -495508,6 +496899,7 @@
   "2CO 12:1": {
    "cited": [
     "PSA.113.4-6",
+    "JOL.2.28-29",
     "2CO.c7.chart.a-faithful-minister"
    ],
    "own": [
@@ -495518,6 +496910,7 @@
    "cited": [
     "PSA.113.4-6",
     "PSA.115.16-17",
+    "JOL.2.28-29",
     "2CO.c7.chart.a-faithful-minister",
     "REV.2.7"
    ],
@@ -495528,6 +496921,7 @@
   "2CO 12:3": {
    "cited": [
     "PSA.113.4-6",
+    "JOL.2.28-29",
     "2CO.c7.chart.a-faithful-minister",
     "REV.2.7"
    ],
@@ -495538,6 +496932,7 @@
   "2CO 12:4": {
    "cited": [
     "PSA.113.4-6",
+    "JOL.2.28-29",
     "LUK.23.43.word.paradise",
     "2CO.c7.chart.a-faithful-minister",
     "REV.2.7"
@@ -496614,7 +498009,8 @@
    ],
    "cited": [
     "ISA.19.24.word.blessing",
-    "ISA.26.19"
+    "ISA.26.19",
+    "JOL.2.1"
    ]
   },
   "1TI 2:8": {
@@ -500294,6 +501690,7 @@
   "ACT 11:28": {
    "cited": [
     "PRO.12.25",
+    "JOL.2.28-29",
     "ACT.21.10-14",
     "ACT.21.19",
     "GAL.2.1",
@@ -502816,7 +504213,8 @@
    "cited": [
     "ECC.c1.chart.solomon-s-search-for-satisfaction",
     "ECC.2.17",
-    "ECC.5.16"
+    "ECC.5.16",
+    "JOL.2.28.word.spirit"
    ]
   },
   "ECC 2:1": {
@@ -504493,6 +505891,9 @@
    ],
    "own": [
     "ECC.12.7"
+   ],
+   "cited": [
+    "JOL.2.28.word.spirit"
    ]
   },
   "ECC 12:8": {
@@ -506231,7 +507632,8 @@
   },
   "PSA 143:10": {
    "cited": [
-    "ISA.c42.article.the-holy-spirit-in-the-old-testament"
+    "ISA.c42.article.the-holy-spirit-in-the-old-testament",
+    "JOL.2.28.word.spirit"
    ]
   },
   "ISA 61:2": {
@@ -506240,6 +507642,7 @@
     "ISA.58.12",
     "ISA.63.4",
     "DAN.12.2",
+    "JOL.2.28.word.spirit",
     "LUK.4.20",
     "JHN.5.29"
    ],
@@ -507657,6 +509060,7 @@
     "ISA.16.4-5",
     "ISA.58.12",
     "LAM.2.6-7",
+    "JOL.c2.article.the-day-of-the-lord",
     "ACT.15.15-18"
    ]
   },
@@ -507723,6 +509127,7 @@
     "ISA.56.10",
     "JER.6.26",
     "JER.47.2",
+    "JOL.2.1",
     "LUK.19.43"
    ],
    "covers": [
@@ -508371,6 +509776,7 @@
     "ISA.2.2",
     "ISA.44.3",
     "EZK.36.26-27",
+    "JOL.2.28-32",
     "LUK.c12.chart.the-ministry-of-the-holy-spirit-in-luke-",
     "LUK.24.26",
     "LUK.24.49",
@@ -508397,7 +509803,8 @@
   "MIC 4:3": {
    "cited": [
     "ISA.2.2",
-    "DAN.2.28"
+    "DAN.2.28",
+    "JOL.3.9-10"
    ]
   },
   "HEB 12:22": {
@@ -508916,7 +510323,8 @@
     "ISA.49.7",
     "ISA.55.3",
     "ISA.60.21",
-    "JER.23.5"
+    "JER.23.5",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 4:3": {
@@ -508928,7 +510336,8 @@
    ],
    "cited": [
     "ISA.60.21",
-    "ISA.62.12"
+    "ISA.62.12",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 4:5": {
@@ -508942,6 +510351,7 @@
     "ISA.40.26",
     "ISA.41.20",
     "ISA.58.8",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
    ]
   },
@@ -508954,7 +510364,8 @@
    ],
    "cited": [
     "ISA.57.13",
-    "ISA.58.8"
+    "ISA.58.8",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 23:5": {
@@ -511207,7 +512618,8 @@
     "ISA.13.1-14.27"
    ],
    "cited": [
-    "ISA.13.1-14.27"
+    "ISA.13.1-14.27",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.13.6"
@@ -511219,7 +512631,8 @@
     "ISA.13.1-14.27"
    ],
    "cited": [
-    "ISA.13.1-14.27"
+    "ISA.13.1-14.27",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.13.7-8"
@@ -511232,7 +512645,8 @@
     "ISA.13.7-8"
    ],
    "cited": [
-    "ISA.13.1-14.27"
+    "ISA.13.1-14.27",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 13:9": {
@@ -511242,6 +512656,7 @@
    ],
    "cited": [
     "ISA.13.1-14.27",
+    "JOL.c2.article.the-day-of-the-lord",
     "1TH.5.2"
    ]
   },
@@ -511253,6 +512668,7 @@
    "cited": [
     "ISA.13.1-14.27",
     "ISA.34.4",
+    "JOL.2.10-11",
     "MAT.24.29",
     "1TH.5.2"
    ]
@@ -512400,7 +513816,8 @@
     "ISA.13.1-27.13"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.1-25",
@@ -512413,7 +513830,8 @@
     "ISA.22.1-25"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.2-3"
@@ -512426,7 +513844,8 @@
     "ISA.22.2-3"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:4": {
@@ -512435,7 +513854,8 @@
     "ISA.22.1-25"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.4"
@@ -512447,7 +513867,8 @@
     "ISA.22.1-25"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:6": {
@@ -512457,7 +513878,8 @@
    ],
    "cited": [
     "ISA.13.1-27.13",
-    "JER.49.34-36"
+    "JER.49.34-36",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.6-7"
@@ -512470,7 +513892,8 @@
     "ISA.22.6-7"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:9": {
@@ -512479,7 +513902,8 @@
     "ISA.22.1-25"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.9-11"
@@ -512492,7 +513916,8 @@
     "ISA.22.9-11"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:11": {
@@ -512502,7 +513927,8 @@
     "ISA.22.9-11"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:12": {
@@ -512512,7 +513938,8 @@
    ],
    "cited": [
     "ISA.13.1-27.13",
-    "EZK.5.1"
+    "EZK.5.1",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "ISA.22.12-13"
@@ -512525,7 +513952,8 @@
     "ISA.22.12-13"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 22:14": {
@@ -512534,7 +513962,8 @@
     "ISA.22.1-25"
    ],
    "cited": [
-    "ISA.13.1-27.13"
+    "ISA.13.1-27.13",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "ISA 23:15": {
@@ -513159,7 +514588,8 @@
    ],
    "cited": [
     "ISA.26.1-27.1",
-    "ISA.49.4"
+    "ISA.49.4",
+    "JOL.2.28.word.spirit"
    ]
   },
   "ISA 26:20": {
@@ -513598,6 +515028,7 @@
    "cited": [
     "ISA.16.4-5",
     "ISA.58.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "ACT.15.15-18"
    ]
   },
@@ -515989,6 +517420,7 @@
   "1TH 5:2": {
    "cited": [
     "ISA.33.4",
+    "JOL.c2.article.the-day-of-the-lord",
     "2TH.2.1-2",
     "2TH.2.3",
     "2PE.3.10"
@@ -516042,6 +517474,7 @@
   "REV 6:13": {
    "cited": [
     "ISA.34.4",
+    "JOL.2.10-11",
     "MAT.24.29",
     "1TH.5.9-10",
     "REV.11.15",
@@ -519814,9 +521247,17 @@
   "JOL 2:32": {
    "cited": [
     "ISA.44.3",
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.15-16",
     "LUK.17.20",
     "ACT.2.16-21",
     "1TH.5.2"
+   ],
+   "covers": [
+    "JOL.2.28-32"
+   ],
+   "own": [
+    "JOL.2.32"
    ]
   },
   "ACT 2:14": {
@@ -519974,7 +521415,8 @@
   },
   "AMO 3:6": {
    "cited": [
-    "ISA.45.6"
+    "ISA.45.6",
+    "JOL.2.1"
    ]
   },
   "JER 18:6": {
@@ -520425,6 +521867,7 @@
   "1TH 5:4": {
    "cited": [
     "ISA.51.5",
+    "JOL.c2.article.the-day-of-the-lord",
     "2TH.2.1-2",
     "2TH.2.3"
    ],
@@ -520438,6 +521881,7 @@
   "1TH 5:5": {
    "cited": [
     "ISA.51.5",
+    "JOL.c2.article.the-day-of-the-lord",
     "COL.1.13",
     "2TH.2.3"
    ],
@@ -523295,7 +524739,8 @@
   "JER 13:16": {
    "cited": [
     "ISA.60.2",
-    "JER.c25.chart.the-object-lessons-and-parables-of-a-pro"
+    "JER.c25.chart.the-object-lessons-and-parables-of-a-pro",
+    "JOL.2.2"
    ],
    "own": [
     "JER.13.16"
@@ -526334,6 +527779,9 @@
    "cited": [
     "JER.1.4",
     "JER.30.5-6"
+   ],
+   "own": [
+    "JOL.1.1"
    ]
   },
   "JON 1:1": {
@@ -528863,7 +530311,11 @@
   "JOL 3:16": {
    "cited": [
     "JER.25.30",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2"
+   ],
+   "covers": [
+    "JOL.3.15-16"
    ]
   },
   "AMO 1:2": {
@@ -530917,17 +532369,24 @@
     "JER.46.2"
    ],
    "cited": [
-    "DAN.1.1"
+    "DAN.1.1",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:3": {
    "own": [
     "JER.46.3-4"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:4": {
    "covers": [
     "JER.46.3-4"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:5": {
@@ -530935,27 +532394,40 @@
     "JER.46.5-6"
    ],
    "cited": [
-    "JER.49.29"
+    "JER.49.29",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:6": {
    "covers": [
     "JER.46.5-6"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:7": {
    "own": [
     "JER.46.7-9"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:8": {
    "covers": [
     "JER.46.7-9"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:9": {
    "covers": [
     "JER.46.7-9"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:10": {
@@ -530963,7 +532435,8 @@
     "JER.46.10-12"
    ],
    "cited": [
-    "JER.47.6-7"
+    "JER.47.6-7",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:12": {
@@ -530971,7 +532444,8 @@
     "JER.46.10-12"
    ],
    "cited": [
-    "JER.47.6-7"
+    "JER.47.6-7",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "JER 46:13": {
@@ -531785,7 +533259,8 @@
   },
   "LAM 1:1": {
    "cited": [
-    "LAM.1.2.word.weeps"
+    "LAM.1.2.word.weeps",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "LAM.1.1"
@@ -532031,6 +533506,7 @@
   "ZEP 1:17": {
    "cited": [
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2",
     "1TH.5.2"
    ]
@@ -532038,6 +533514,7 @@
   "ZEP 1:18": {
    "cited": [
     "LAM.1.12",
+    "JOL.c2.article.the-day-of-the-lord",
     "MAT.3.2",
     "1TH.5.2",
     "REV.14.10.word.wrath"
@@ -532193,7 +533670,8 @@
   },
   "LAM 2:22": {
    "cited": [
-    "LAM.1.21"
+    "LAM.1.21",
+    "JOL.c2.article.the-day-of-the-lord"
    ],
    "own": [
     "LAM.2.22"
@@ -533520,7 +534998,8 @@
    "cited": [
     "EZK.c25.chart.unforgettable-sermons",
     "EZK.24.19",
-    "EZK.29.8"
+    "EZK.29.8",
+    "JOL.2.28.word.spirit"
    ],
    "own": [
     "EZK.21.7"
@@ -537275,6 +538754,9 @@
   "EZK 13:1": {
    "own": [
     "EZK.13.1-23"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:2": {
@@ -537283,18 +538765,27 @@
    ],
    "own": [
     "EZK.13.2-4"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:3": {
    "covers": [
     "EZK.13.1-23",
     "EZK.13.2-4"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:4": {
    "covers": [
     "EZK.13.1-23",
     "EZK.13.2-4"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:5": {
@@ -537303,6 +538794,9 @@
    ],
    "own": [
     "EZK.13.5"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:7": {
@@ -537311,7 +538805,8 @@
     "EZK.13.6-7"
    ],
    "cited": [
-    "EZK.22.28"
+    "EZK.22.28",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:8": {
@@ -537320,6 +538815,9 @@
    ],
    "own": [
     "EZK.13.8"
+   ],
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:9": {
@@ -537330,7 +538828,8 @@
     "EZK.13.9"
    ],
    "cited": [
-    "EZK.14.8"
+    "EZK.14.8",
+    "JOL.c2.article.the-day-of-the-lord"
    ]
   },
   "EZK 13:17": {
@@ -544672,6 +546171,7 @@
   "HOS 2:23": {
    "cited": [
     "HOS.1.11",
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.5.34"
    ],
    "covers": [
@@ -544779,6 +546279,7 @@
     "HOS.2.19-20"
    ],
    "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.5.34",
     "REV.19.7"
    ]
@@ -544788,6 +546289,7 @@
     "HOS.2.21-23"
    ],
    "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.5.34"
    ]
   },
@@ -544796,6 +546298,7 @@
     "HOS.2.21-23"
    ],
    "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
     "LUK.5.34"
    ]
   },
@@ -545403,6 +546906,345 @@
   "HOS 14:9": {
    "own": [
     "HOS.14.9"
+   ]
+  },
+  "HOS 2:18": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "LUK.5.34"
+   ]
+  },
+  "AMO 9:13": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
+   ]
+  },
+  "AMO 9:14": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
+   ]
+  },
+  "AMO 9:15": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
+   ]
+  },
+  "MIC 4:7": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord"
+   ]
+  },
+  "JOL 3:17": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "MAT.3.2"
+   ],
+   "own": [
+    "JOL.3.17"
+   ]
+  },
+  "JOL 3:18": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13"
+   ],
+   "own": [
+    "JOL.3.18"
+   ]
+  },
+  "JOL 3:20": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13"
+   ],
+   "covers": [
+    "JOL.3.19-20"
+   ]
+  },
+  "JOL 3:21": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "JOL.3.12-13"
+   ],
+   "own": [
+    "JOL.3.21"
+   ]
+  },
+  "1TH 5:3": {
+   "cited": [
+    "JOL.c2.article.the-day-of-the-lord",
+    "2TH.1.9.word.destruction",
+    "2TH.2.1-2",
+    "2TH.2.3"
+   ],
+   "covers": [
+    "1TH.5.2-11"
+   ],
+   "own": [
+    "1TH.5.3"
+   ]
+  },
+  "JOB 12:10": {
+   "cited": [
+    "JOL.2.28.word.spirit"
+   ]
+  },
+  "JOB 33:4": {
+   "cited": [
+    "JOL.2.28.word.spirit"
+   ]
+  },
+  "JOL 1:2": {
+   "own": [
+    "JOL.1.2"
+   ],
+   "cited": [
+    "REV.9.3"
+   ]
+  },
+  "JOL 1:18": {
+   "covers": [
+    "JOL.1.13-20"
+   ],
+   "own": [
+    "JOL.1.18-19"
+   ]
+  },
+  "JOL 1:19": {
+   "covers": [
+    "JOL.1.13-20",
+    "JOL.1.18-19"
+   ]
+  },
+  "JOL 1:20": {
+   "covers": [
+    "JOL.1.13-20"
+   ]
+  },
+  "REV 6:12": {
+   "cited": [
+    "JOL.2.10-11",
+    "JOL.2.30-31",
+    "MAT.24.29",
+    "1TH.5.9-10",
+    "REV.8.12",
+    "REV.11.13",
+    "REV.11.15",
+    "REV.16.10-11"
+   ],
+   "covers": [
+    "REV.6.1-8.1"
+   ],
+   "own": [
+    "REV.6.12-13"
+   ]
+  },
+  "MAT 24:21": {
+   "cited": [
+    "JOL.2.10-11",
+    "REV.2.9",
+    "REV.3.10",
+    "REV.4.1",
+    "REV.6.1-8.1",
+    "REV.7.14",
+    "REV.17.6"
+   ]
+  },
+  "MAT 24:22": {
+   "cited": [
+    "JOL.2.10-11",
+    "REV.6.1-8.1"
+   ],
+   "own": [
+    "MAT.24.22"
+   ]
+  },
+  "ZEP 2:1": {
+   "cited": [
+    "JOL.2.12",
+    "JOL.3.15-16"
+   ]
+  },
+  "ZEP 2:2": {
+   "cited": [
+    "JOL.2.12",
+    "JOL.3.15-16"
+   ]
+  },
+  "ZEP 2:3": {
+   "cited": [
+    "JOL.2.12",
+    "JOL.3.15-16"
+   ]
+  },
+  "ACT 21:9": {
+   "cited": [
+    "JOL.2.28-29",
+    "LUK.2.37",
+    "ACT.16.10",
+    "ACT.27.1"
+   ],
+   "own": [
+    "ACT.21.9"
+   ]
+  },
+  "REV 1:1": {
+   "cited": [
+    "JOL.2.28-29",
+    "ROM.16.25.word.revelation",
+    "GAL.1.12.word.revelation-of-jesus-christ",
+    "REV.c4.article.revelation-as-apocalyptic-literature"
+   ],
+   "own": [
+    "REV.1.1"
+   ]
+  },
+  "REV 1:2": {
+   "cited": [
+    "JOL.2.28-29",
+    "REV.19.10"
+   ],
+   "own": [
+    "REV.1.2"
+   ]
+  },
+  "REV 1:3": {
+   "cited": [
+    "JOL.2.28-29",
+    "REV.c4.article.revelation-as-apocalyptic-literature",
+    "REV.3.8",
+    "REV.14.13",
+    "REV.16.15",
+    "REV.17.9-10",
+    "REV.17.11-12",
+    "REV.19.9",
+    "REV.19.10",
+    "REV.20.6",
+    "REV.22.6-7",
+    "REV.22.14-15",
+    "REV.22.18-19"
+   ],
+   "own": [
+    "REV.1.3"
+   ]
+  },
+  "REV 8:7": {
+   "cited": [
+    "JOL.2.30-31",
+    "MAT.24.7-8",
+    "REV.9.14-16",
+    "REV.12.4"
+   ],
+   "own": [
+    "REV.8.7-12",
+    "REV.8.7"
+   ]
+  },
+  "REV 8:8": {
+   "cited": [
+    "JOL.2.30-31",
+    "MAT.24.7-8",
+    "REV.9.14-16",
+    "REV.16.3"
+   ],
+   "covers": [
+    "REV.8.7-12"
+   ],
+   "own": [
+    "REV.8.8-9"
+   ]
+  },
+  "REV 9:18": {
+   "cited": [
+    "JOL.2.30-31",
+    "MAT.24.7-8",
+    "REV.11.14",
+    "REV.16.12-14"
+   ],
+   "covers": [
+    "REV.9.17-19"
+   ]
+  },
+  "REV 8:12": {
+   "cited": [
+    "JOL.2.30-31",
+    "MAT.24.7-8",
+    "REV.9.14-16",
+    "REV.12.4",
+    "REV.16.8"
+   ],
+   "covers": [
+    "REV.8.7-12"
+   ],
+   "own": [
+    "REV.8.12"
+   ]
+  },
+  "JOL 3:1": {
+   "own": [
+    "JOL.3.1"
+   ],
+   "cited": [
+    "JOL.3.18",
+    "ACT.1.6"
+   ]
+  },
+  "JOL 3:2": {
+   "own": [
+    "JOL.3.2"
+   ],
+   "cited": [
+    "JOL.3.14"
+   ]
+  },
+  "JOL 3:10": {
+   "covers": [
+    "JOL.3.9-10"
+   ]
+  },
+  "JOL 3:11": {
+   "own": [
+    "JOL.3.11"
+   ]
+  },
+  "MRK 8:38": {
+   "cited": [
+    "JOL.3.11",
+    "1TI.4.16",
+    "HEB.c2.article.angels"
+   ],
+   "own": [
+    "MRK.8.38"
+   ]
+  },
+  "JOL 3:15": {
+   "own": [
+    "JOL.3.15-16"
+   ],
+   "cited": [
+    "MAT.3.2",
+    "MAT.24.29"
+   ]
+  },
+  "ZEC 8:20": {
+   "cited": [
+    "JOL.3.17"
+   ]
+  },
+  "ZEC 8:21": {
+   "cited": [
+    "JOL.3.17"
+   ]
+  },
+  "ZEC 8:22": {
+   "cited": [
+    "JOL.3.17"
+   ]
+  },
+  "ZEC 8:23": {
+   "cited": [
+    "JOL.3.17",
+    "MAT.8.10"
    ]
   },
   "ACT 13:6": {
@@ -547324,17 +549166,6 @@
     "ACT.19.3"
    ]
   },
-  "JOL 3:15": {
-   "cited": [
-    "MAT.3.2",
-    "MAT.24.29"
-   ]
-  },
-  "JOL 3:17": {
-   "cited": [
-    "MAT.3.2"
-   ]
-  },
   "ZEP 1:2": {
    "cited": [
     "MAT.3.2"
@@ -548231,11 +550062,6 @@
    ],
    "covers": [
     "MRK.5.1-8.30"
-   ]
-  },
-  "ZEC 8:23": {
-   "cited": [
-    "MAT.8.10"
    ]
   },
   "ROM 9:4": {
@@ -553553,30 +555379,6 @@
     "REV.8.1"
    ]
   },
-  "REV 8:7": {
-   "cited": [
-    "MAT.24.7-8",
-    "REV.9.14-16",
-    "REV.12.4"
-   ],
-   "own": [
-    "REV.8.7-12",
-    "REV.8.7"
-   ]
-  },
-  "REV 8:8": {
-   "cited": [
-    "MAT.24.7-8",
-    "REV.9.14-16",
-    "REV.16.3"
-   ],
-   "covers": [
-    "REV.8.7-12"
-   ],
-   "own": [
-    "REV.8.8-9"
-   ]
-  },
   "REV 8:9": {
    "cited": [
     "MAT.24.7-8",
@@ -553612,20 +555414,6 @@
    ],
    "own": [
     "REV.8.11"
-   ]
-  },
-  "REV 8:12": {
-   "cited": [
-    "MAT.24.7-8",
-    "REV.9.14-16",
-    "REV.12.4",
-    "REV.16.8"
-   ],
-   "covers": [
-    "REV.8.7-12"
-   ],
-   "own": [
-    "REV.8.12"
    ]
   },
   "REV 8:13": {
@@ -553678,16 +555466,6 @@
     "REV.11.14"
    ],
    "own": [
-    "REV.9.17-19"
-   ]
-  },
-  "REV 9:18": {
-   "cited": [
-    "MAT.24.7-8",
-    "REV.11.14",
-    "REV.16.12-14"
-   ],
-   "covers": [
     "REV.9.17-19"
    ]
   },
@@ -553954,14 +555732,6 @@
     "REV.13.12-15"
    ]
   },
-  "MAT 24:22": {
-   "own": [
-    "MAT.24.22"
-   ],
-   "cited": [
-    "REV.6.1-8.1"
-   ]
-  },
   "MAT 24:24": {
    "own": [
     "MAT.24.24"
@@ -554017,22 +555787,6 @@
    ],
    "own": [
     "LUK.17.37"
-   ]
-  },
-  "REV 6:12": {
-   "cited": [
-    "MAT.24.29",
-    "1TH.5.9-10",
-    "REV.8.12",
-    "REV.11.13",
-    "REV.11.15",
-    "REV.16.10-11"
-   ],
-   "covers": [
-    "REV.6.1-8.1"
-   ],
-   "own": [
-    "REV.6.12-13"
    ]
   },
   "MAT 24:32": {
@@ -560482,15 +562236,6 @@
     "1TI.4.16"
    ]
   },
-  "MRK 8:38": {
-   "own": [
-    "MRK.8.38"
-   ],
-   "cited": [
-    "1TI.4.16",
-    "HEB.c2.article.angels"
-   ]
-  },
   "2TI 2:11": {
    "cited": [
     "MRK.8.38",
@@ -564248,16 +565993,6 @@
     "ACT.17.22-31"
    ]
   },
-  "ACT 21:9": {
-   "cited": [
-    "LUK.2.37",
-    "ACT.16.10",
-    "ACT.27.1"
-   ],
-   "own": [
-    "ACT.21.9"
-   ]
-  },
   "LUK 4:43": {
    "cited": [
     "LUK.2.49",
@@ -565407,11 +567142,6 @@
   },
   "LUK 5:34": {
    "own": [
-    "LUK.5.34"
-   ]
-  },
-  "HOS 2:18": {
-   "cited": [
     "LUK.5.34"
    ]
   },
@@ -574292,11 +576022,6 @@
     "1CO.12.12"
    ]
   },
-  "JOL 3:1": {
-   "cited": [
-    "ACT.1.6"
-   ]
-  },
   "ZEC 12:8": {
    "cited": [
     "ACT.1.6"
@@ -576937,16 +578662,6 @@
    "cited": [
     "ROM.16.25.word.revelation",
     "EPH.c5.culture.the-blessings-and-the-responsibilities-o"
-   ]
-  },
-  "REV 1:1": {
-   "cited": [
-    "ROM.16.25.word.revelation",
-    "GAL.1.12.word.revelation-of-jesus-christ",
-    "REV.c4.article.revelation-as-apocalyptic-literature"
-   ],
-   "own": [
-    "REV.1.1"
    ]
   },
   "ROM 2:14": {
@@ -585347,19 +587062,6 @@
     "2TH.2.3"
    ]
   },
-  "1TH 5:3": {
-   "covers": [
-    "1TH.5.2-11"
-   ],
-   "own": [
-    "1TH.5.3"
-   ],
-   "cited": [
-    "2TH.1.9.word.destruction",
-    "2TH.2.1-2",
-    "2TH.2.3"
-   ]
-  },
   "ZEC 14:17": {
    "cited": [
     "1TH.5.2-11"
@@ -589186,25 +590888,6 @@
     "REV.2.1-3.22"
    ]
   },
-  "REV 1:3": {
-   "cited": [
-    "REV.c4.article.revelation-as-apocalyptic-literature",
-    "REV.3.8",
-    "REV.14.13",
-    "REV.16.15",
-    "REV.17.9-10",
-    "REV.17.11-12",
-    "REV.19.9",
-    "REV.19.10",
-    "REV.20.6",
-    "REV.22.6-7",
-    "REV.22.14-15",
-    "REV.22.18-19"
-   ],
-   "own": [
-    "REV.1.3"
-   ]
-  },
   "REV 22:20": {
    "cited": [
     "REV.c4.article.revelation-as-apocalyptic-literature",
@@ -589282,14 +590965,6 @@
     "REV.1.19"
    ]
   },
-  "REV 1:2": {
-   "own": [
-    "REV.1.2"
-   ],
-   "cited": [
-    "REV.19.10"
-   ]
-  },
   "REV 8:2": {
    "cited": [
     "REV.1.4",
@@ -589324,16 +590999,6 @@
    ],
    "own": [
     "REV.4.2"
-   ]
-  },
-  "MAT 24:21": {
-   "cited": [
-    "REV.2.9",
-    "REV.3.10",
-    "REV.4.1",
-    "REV.6.1-8.1",
-    "REV.7.14",
-    "REV.17.6"
    ]
   },
   "1JN 5:5": {
@@ -589634,11 +591299,6 @@
    ],
    "cited": [
     "REV.11.7-8"
-   ]
-  },
-  "JOL 1:2": {
-   "cited": [
-    "REV.9.3"
    ]
   },
   "REV 9:5": {

@@ -56,7 +56,9 @@ function readPage(page) {
   // inhibit-spaces: MuPDF otherwise adds a space of its own wherever a glyph starts further on than the font's
   // width table says. In Proverbs–Song of Songs (pdf pages ~1011–1090) the capitals of the notes' font have
   // narrow widths, which made "T he", "L ev.", "R om.", "O ne"; the spaces printed in the PDF are kept.
-  page.toStructuredText('preserve-whitespace,preserve-images,inhibit-spaces').walk({
+  // Freed at once: MuPDF keeps its pages in WASM memory (4 GB at most), which a whole-Bible scan fills.
+  const stext = page.toStructuredText('preserve-whitespace,preserve-images,inhibit-spaces');
+  stext.walk({
     onImageBlock(bbox) { images.push(bbox); },
     beginLine() { chars = []; },
     onChar(c, origin, font, size, quad, color) {
@@ -74,6 +76,7 @@ function readPage(page) {
       if (cur.length) push(cur);
     }
   });
+  stext.destroy();
   // MuPDF can return each word of a justified line as a line of its own (Ex. 2, pdf page 130: "bordered", "by",
   // "the", "Sahara"); read apart, the words right of a box's middle were taken for a second column.
   // Words on the same baseline, closer than the 12 pt of a column gap, are one line when the first ends in its
@@ -326,7 +329,8 @@ const titleOf = P => {
 const bookPages = new Map();       // BOOK -> [pdf page index]
 let current = null;
 for (let pn = 0; pn < doc.countPages(); pn++) {
-  const P = readPage(doc.loadPage(pn));
+  const page = doc.loadPage(pn), P = readPage(page);
+  page.destroy();
   const t = titleOf(P);
   if (t) current = t;
   if (P.lines.some(l => /^\s*CONCORDANCE/.test(l.text) && l.gotham)) break;
@@ -381,8 +385,10 @@ for (const [book, pages] of bookPages) {
   };
   const startVerse = v => { flush(); verse = v; buf = { text: '', marks: [] }; };
 
+  let page = null;
   for (const { pn, P } of pages) {
-    const page = doc.loadPage(pn);
+    page?.destroy();
+    page = doc.loadPage(pn);
     const head = P.lines.find(header);
     const printed = head && +(head.text.match(/(?:^\s*(\d+)\s*\|)|(?:\|\s*(\d+)\s*$)/) || []).slice(1).find(Boolean);
     const lines = P.lines.filter(l => !header(l));
