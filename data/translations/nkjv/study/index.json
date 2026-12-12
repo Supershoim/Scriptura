@@ -234543,6 +234543,3287 @@
    "title": "JONAH",
    "pdf": 1458
   },
+  "MIC.c2.chart.micah-a-picture-of-the-gospel": {
+   "b": "MIC",
+   "k": "chart",
+   "title": "Micah: A Picture of the Gospel",
+   "chapter": 2,
+   "pdf": 1471,
+   "page": 1436,
+   "refs": [
+    "MIC 1:7",
+    "MIC 5:13-14",
+    "MIC 2:1",
+    "MIC 2:2",
+    "MIC 3:2",
+    "MIC 6:8",
+    "MIC 3:11",
+    "MIC 6:11-12",
+    "MIC 7:2",
+    "MIC 7:6",
+    "ROM 3:23",
+    "MAT 5:48",
+    "MIC 7:18-19",
+    "EPH 1:7"
+   ],
+   "text": "Micah: A Picture of the Gospel The essential message of the Bible remains the same no matter whether we are reading about the patriarch Abraham or the apostle Paul, Deborah the judge or Mary the mother of Jesus. Like a spotlight, the Scripture reveals the stain of sin in our lives. But it does not leave us exposed; it offers a way to become clean. Even Micah, a prophet who spent most of his time w"
+  },
+  "MIC.c5.article.the-king-s-hometown": {
+   "b": "MIC",
+   "k": "article",
+   "title": "The King’s Hometown",
+   "chapter": 5,
+   "pdf": 1474,
+   "page": 1439,
+   "refs": [
+    "MAT 2:2",
+    "MIC 5:2",
+    "MIC 4:10",
+    "MIC 4:1-5"
+   ],
+   "text": "The King’s Hometown Almost two years after Jesus was born, a dusty and majestic caravan made its way into Jerusalem. The members of the caravan stopped for directions. Their simple question shook the city: “Where is He who has been born King of the Jews?” (Matt. 2:2). A strange star had announced the birth. King Herod knew the wise men had no interest in him. But he also realized that if their que"
+  },
+  "MIC.c1.figure.nations-and-cities-in-micah": {
+   "b": "MIC",
+   "k": "figure",
+   "title": "Nations and Cities In Micah",
+   "chapter": 1,
+   "pdf": 1475,
+   "page": 1440,
+   "refs": [],
+   "text": "Nations and Cities In Micah ea n S ea Samaria an rr I te di Jerusalem Me Gath Achzib Adullam Moresheth Gath Mareshah Lachish D U J 0 10 km. 0 10 miles n a h s a B Sea of Galilee L E d A R a S J l e o r d an G i R. Bethlehem H Dead A Sea"
+  },
+  "MIC.6.2.word.complaint": {
+   "b": "MIC",
+   "k": "word",
+   "title": "complaint",
+   "from": "6:2",
+   "to": "6:2",
+   "pdf": 1476,
+   "page": 1441,
+   "refs": [
+    "MIC 6:2",
+    "JDG 12:2",
+    "PRO 17:14",
+    "PRO 18:6",
+    "JER 11:20",
+    "NUM 20:13",
+    "JOB 31:13-35",
+    "JER 25:31",
+    "HOS 4:1",
+    "HOS 12:2",
+    "MIC 6:2-16"
+   ]
+  },
+  "MIC.7.19.word.compassion": {
+   "b": "MIC",
+   "k": "word",
+   "title": "compassion",
+   "from": "7:19",
+   "to": "7:19",
+   "pdf": 1477,
+   "page": 1442,
+   "refs": [
+    "MIC 7:19",
+    "EXO 33:19",
+    "PRO 28:13",
+    "ISA 14:1",
+    "1KI 3:26",
+    "EXO 34:6"
+   ]
+  },
+  "MIC.1.1": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:1",
+   "to": "1:1",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "Micah",
+     "v": "1:1",
+     "at": 34
+    },
+    {
+     "w": "Samaria",
+     "v": "1:1",
+     "at": 136
+    },
+    {
+     "w": "Jerusalem",
+     "v": "1:1",
+     "at": 148
+    }
+   ],
+   "refs": [
+    "MIC 7:18",
+    "DEU 4:32-40",
+    "PSA 113:4-6"
+   ]
+  },
+  "MIC.1.2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "all you peoples",
+     "v": "1:2",
+     "at": 6
+    },
+    {
+     "w": "against",
+     "v": "1:2",
+     "at": 93
+    },
+    {
+     "w": "the Lord God",
+     "v": "1:2",
+     "at": 67
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:3",
+   "to": "1:3",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "the Lord is coming",
+     "v": "1:3",
+     "at": 12
+    },
+    {
+     "w": "high places",
+     "v": "1:3",
+     "at": 84
+    }
+   ],
+   "refs": [
+    "PSA 18:7-19"
+   ]
+  },
+  "MIC.1.5": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:5",
+   "to": "1:5",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "Jacob",
+     "v": "1:5",
+     "at": 37
+    },
+    {
+     "w": "transgression",
+     "v": "1:5",
+     "at": 20
+    },
+    {
+     "w": "high places",
+     "v": "1:5",
+     "at": 156
+    }
+   ],
+   "refs": [
+    "PSA 48:2"
+   ]
+  },
+  "MIC.1.6": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:6",
+   "to": "1:6",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "a heap of ruins",
+     "v": "1:6",
+     "at": 31
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:7",
+   "to": "1:7",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "idols",
+     "v": "1:7",
+     "at": 116
+    }
+   ],
+   "refs": [
+    "JER 3:1",
+    "HOS 4:15",
+    "JER 2:20"
+   ]
+  },
+  "MIC.1.8": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:8",
+   "to": "1:8",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "I will wail... I will go stripped"
+    },
+    {
+     "w": "naked",
+     "v": "1:8",
+     "at": 55
+    }
+   ],
+   "refs": [
+    "MIC 7:1"
+   ]
+  },
+  "MIC.1.9": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:9",
+   "to": "1:9",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "her wounds",
+     "v": "1:9",
+     "at": 4
+    },
+    {
+     "w": "to Judah. My people"
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.10": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:10",
+   "to": "1:10",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "in Gath",
+     "v": "1:10",
+     "at": 12
+    },
+    {
+     "w": "tell",
+     "v": "1:10",
+     "at": 0
+    },
+    {
+     "w": "Beth Aphrah",
+     "v": "1:10",
+     "at": 41
+    },
+    {
+     "w": "roll",
+     "v": "1:10",
+     "at": 53
+    },
+    {
+     "w": "in the dust",
+     "v": "1:10",
+     "at": 67
+    }
+   ],
+   "refs": [
+    "2SA 1:20"
+   ]
+  },
+  "MIC.1.11": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:11",
+   "to": "1:11",
+   "pdf": 1469,
+   "page": 1434,
+   "lemmas": [
+    {
+     "w": "Shaphir",
+     "v": "1:11",
+     "at": 42
+    },
+    {
+     "w": "Zaanan",
+     "v": "1:11",
+     "at": 69
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.12": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:12",
+   "to": "1:12",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "Maroth",
+     "v": "1:12",
+     "at": 22
+    },
+    {
+     "w": "Jerusalem",
+     "v": "1:12",
+     "at": 97
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.13": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:13",
+   "to": "1:13",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "Lachish",
+     "v": "1:13",
+     "at": 16
+    },
+    {
+     "w": "daughter of Zion",
+     "v": "1:13",
+     "at": 102
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.14": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:14",
+   "to": "1:14",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "Moresheth Gath",
+     "v": "1:14",
+     "at": 37
+    },
+    {
+     "w": "presents",
+     "v": "1:14",
+     "at": 25
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.15": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:15",
+   "to": "1:15",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "heir",
+     "v": "1:15",
+     "at": 20
+    },
+    {
+     "w": "the glory of Israel",
+     "v": "1:15",
+     "at": 59
+    },
+    {
+     "w": "Mareshah",
+     "v": "1:15",
+     "at": 49
+    }
+   ],
+   "refs": []
+  },
+  "MIC.1.16": {
+   "b": "MIC",
+   "k": "note",
+   "from": "1:16",
+   "to": "1:16",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "cut off",
+     "v": "1:16",
+     "at": 23
+    },
+    {
+     "w": "hair",
+     "v": "1:16",
+     "at": 36
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.1-2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:1",
+   "to": "2:2",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "devise iniquity... covet"
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:3",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "devising disaster",
+     "v": "2:3",
+     "at": 64
+    },
+    {
+     "w": "your necks",
+     "v": "2:3",
+     "at": 112
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.4": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:4",
+   "to": "2:4",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "proverb",
+     "v": "2:4",
+     "at": 32
+    },
+    {
+     "w": "To a turncoat",
+     "v": "2:4",
+     "at": 199
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.5-6": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:5",
+   "to": "2:6",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "no one to determine boundaries",
+     "v": "2:5",
+     "at": 24
+    },
+    {
+     "w": "Do not prattle",
+     "v": "2:6",
+     "at": 1
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:7",
+   "to": "2:7",
+   "pdf": 1470,
+   "page": 1435,
+   "lemmas": [
+    {
+     "w": "words",
+     "v": "2:7",
+     "at": 109
+    },
+    {
+     "w": "good",
+     "v": "2:7",
+     "at": 118
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.10-11": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:10",
+   "to": "2:11",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "rest",
+     "v": "2:10",
+     "at": 40
+    },
+    {
+     "w": "utter destruction",
+     "v": "2:10",
+     "at": 97
+    },
+    {
+     "w": "wine and drink",
+     "v": "2:11",
+     "at": 91
+    }
+   ],
+   "refs": []
+  },
+  "MIC.2.12-13": {
+   "b": "MIC",
+   "k": "note",
+   "from": "2:12",
+   "to": "2:13",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "assemble... gather... put them together"
+    },
+    {
+     "w": "breaks open... break out"
+    }
+   ],
+   "refs": [
+    "DEU 30:1-6"
+   ]
+  },
+  "MIC.3.1": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:1",
+   "to": "3:1",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "Is it not for you to know justice",
+     "v": "3:1",
+     "at": 80
+    },
+    {
+     "w": "rulers",
+     "v": "3:1",
+     "at": 49
+    }
+   ],
+   "refs": [
+    "DEU 10:18",
+    "DEU 32:4",
+    "DEU 33:21",
+    "DEU 16:19",
+    "DEU 24:17"
+   ]
+  },
+  "MIC.3.2-3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:2",
+   "to": "3:3",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "the flesh",
+     "v": "3:2",
+     "at": 72
+    },
+    {
+     "w": "bones",
+     "v": "3:2",
+     "at": 93
+    }
+   ],
+   "refs": []
+  },
+  "MIC.3.4": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:4",
+   "to": "3:4",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "He will not hear them",
+     "v": "3:4",
+     "at": 36
+    }
+   ],
+   "refs": [
+    "JER 11:11"
+   ]
+  },
+  "MIC.3.5-7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:5",
+   "to": "3:7",
+   "pdf": 1471,
+   "page": 1436,
+   "lemmas": [
+    {
+     "w": "prophets",
+     "v": "3:5",
+     "at": 34
+    },
+    {
+     "w": "peace",
+     "v": "3:5",
+     "at": 80
+    },
+    {
+     "w": "vision",
+     "v": "3:6",
+     "at": 40
+    },
+    {
+     "w": "divination",
+     "v": "3:6",
+     "at": 84
+    },
+    {
+     "w": "no answer from God",
+     "v": "3:7",
+     "at": 110
+    }
+   ],
+   "refs": []
+  },
+  "MIC.3.8": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:8",
+   "to": "3:8",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "full of power",
+     "v": "3:8",
+     "at": 15
+    },
+    {
+     "w": "Justice and might",
+     "v": "3:8",
+     "at": 63
+    }
+   ],
+   "refs": [
+    "1CO 2:13",
+    "2PE 1:21"
+   ]
+  },
+  "MIC.3.11": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:11",
+   "to": "3:11",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "bribe... pay... money"
+    },
+    {
+     "w": "Is not the Lord among us",
+     "v": "3:11",
+     "at": 128
+    }
+   ],
+   "refs": []
+  },
+  "MIC.3.12": {
+   "b": "MIC",
+   "k": "note",
+   "from": "3:12",
+   "to": "3:12",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "Zion",
+     "v": "3:12",
+     "at": 25
+    },
+    {
+     "w": "be plowed like a field",
+     "v": "3:12",
+     "at": 36
+    }
+   ],
+   "refs": [
+    "JER 26:18"
+   ]
+  },
+  "MIC.4.1": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:1",
+   "to": "4:1",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "in the latter days",
+     "v": "4:1",
+     "at": 26
+    },
+    {
+     "w": "The mountain of the Lord’s house",
+     "v": "4:1",
+     "at": 50
+    },
+    {
+     "w": "above the hills",
+     "v": "4:1",
+     "at": 154
+    }
+   ],
+   "refs": [
+    "ZEC 8:1-3",
+    "ZEC 14:1-11"
+   ]
+  },
+  "MIC.4.2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:2",
+   "to": "4:2",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "Many nations",
+     "v": "4:2",
+     "at": 0
+    },
+    {
+     "w": "the God of Jacob. He will teach"
+    },
+    {
+     "w": "we shall walk",
+     "v": "4:2",
+     "at": 151
+    }
+   ],
+   "refs": [
+    "MIC 3:1"
+   ]
+  },
+  "MIC.4.3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:3",
+   "to": "4:3",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "judge... rebuke"
+    },
+    {
+     "w": "swords... spears"
+    },
+    {
+     "w": "War",
+     "v": "4:3",
+     "at": 228
+    }
+   ],
+   "refs": []
+  },
+  "MIC.4.4": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:4",
+   "to": "4:4",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "vine",
+     "v": "4:4",
+     "at": 33
+    },
+    {
+     "w": "fig tree",
+     "v": "4:4",
+     "at": 52
+    },
+    {
+     "w": "no one shall make them afraid",
+     "v": "4:4",
+     "at": 66
+    }
+   ],
+   "refs": [
+    "ZEC 3:10"
+   ]
+  },
+  "MIC.4.6-7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:6",
+   "to": "4:7",
+   "pdf": 1472,
+   "page": 1437,
+   "lemmas": [
+    {
+     "w": "In that day",
+     "v": "4:6",
+     "at": 1
+    },
+    {
+     "w": "lame... outcast"
+    },
+    {
+     "w": "afflicted",
+     "v": "4:6",
+     "at": 105
+    },
+    {
+     "w": "remnant",
+     "v": "4:7",
+     "at": 23
+    }
+   ],
+   "refs": []
+  },
+  "MIC.4.8": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:8",
+   "to": "4:8",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "Tower of the flock",
+     "v": "4:8",
+     "at": 11
+    },
+    {
+     "w": "stronghold",
+     "v": "4:8",
+     "at": 35
+    }
+   ],
+   "refs": [
+    "MIC 2:12"
+   ]
+  },
+  "MIC.4.9-10": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:9",
+   "to": "4:10",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "Zion",
+     "v": "4:10",
+     "at": 52
+    },
+    {
+     "w": "woman in labor",
+     "v": "4:9",
+     "at": 120
+    },
+    {
+     "w": "To Babylon you shall go",
+     "v": "4:10",
+     "at": 163
+    }
+   ],
+   "refs": []
+  },
+  "MIC.4.13": {
+   "b": "MIC",
+   "k": "note",
+   "from": "4:13",
+   "to": "4:13",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "Arise and thresh",
+     "v": "4:13",
+     "at": 1
+    }
+   ],
+   "refs": []
+  },
+  "MIC.5.1": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:1",
+   "to": "5:1",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "gather yourself in troops",
+     "v": "5:1",
+     "at": 4
+    },
+    {
+     "w": "strike... on the cheek"
+    }
+   ],
+   "refs": [
+    "MRK 15:19"
+   ]
+  },
+  "MIC.5.2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:2",
+   "to": "5:2",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "Bethlehem",
+     "v": "5:2",
+     "at": 10
+    },
+    {
+     "w": "Ephrathah",
+     "v": "5:2",
+     "at": 20
+    },
+    {
+     "w": "goings forth",
+     "v": "5:2",
+     "at": 158
+    },
+    {
+     "w": "from everlasting",
+     "v": "5:2",
+     "at": 188
+    }
+   ],
+   "refs": [
+    "RUT 1:1",
+    "GEN 35:16",
+    "MAT 2:1-12",
+    "1KI 13:2",
+    "ISA 44:28",
+    "ISA 45:7"
+   ]
+  },
+  "MIC.5.3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:3",
+   "to": "5:3",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "She who is in labor",
+     "v": "5:3",
+     "at": 53
+    },
+    {
+     "w": "the remnant",
+     "v": "5:3",
+     "at": 95
+    }
+   ],
+   "refs": [
+    "MIC 4:10",
+    "MIC 4:9",
+    "MIC 5:1"
+   ]
+  },
+  "MIC.5.5-6": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:5",
+   "to": "5:6",
+   "pdf": 1473,
+   "page": 1438,
+   "lemmas": [
+    {
+     "w": "And this One shall be peace",
+     "v": "5:5",
+     "at": 0
+    },
+    {
+     "w": "When the Assyrian comes",
+     "v": "5:5",
+     "at": 29
+    },
+    {
+     "w": "Seven shepherds and eight princely men",
+     "v": "5:5",
+     "at": 134
+    }
+   ],
+   "refs": [
+    "ISA 9:6"
+   ]
+  },
+  "MIC.5.7-9": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:7",
+   "to": "5:9",
+   "pdf": 1474,
+   "page": 1439,
+   "lemmas": [
+    {
+     "w": "the remnant of Jacob",
+     "v": "5:7",
+     "at": 5
+    },
+    {
+     "w": "In the midst of many peoples",
+     "v": "5:7",
+     "at": 35
+    },
+    {
+     "w": "dew",
+     "v": "5:7",
+     "at": 70
+    },
+    {
+     "w": "showers",
+     "v": "5:7",
+     "at": 94
+    },
+    {
+     "w": "lion",
+     "v": "5:8",
+     "at": 91
+    }
+   ],
+   "refs": []
+  },
+  "MIC.5.10": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:10",
+   "to": "5:10",
+   "pdf": 1474,
+   "page": 1439,
+   "lemmas": [
+    {
+     "w": "I will cut off",
+     "v": "5:10",
+     "at": 52
+    },
+    {
+     "w": "Horses",
+     "v": "5:10",
+     "at": 72
+    },
+    {
+     "w": "chariots",
+     "v": "5:10",
+     "at": 112
+    }
+   ],
+   "refs": []
+  },
+  "MIC.5.12": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:12",
+   "to": "5:12",
+   "pdf": 1474,
+   "page": 1439,
+   "refs": [
+    "DEU 18:10"
+   ]
+  },
+  "MIC.5.13-14": {
+   "b": "MIC",
+   "k": "note",
+   "from": "5:13",
+   "to": "5:14",
+   "pdf": 1474,
+   "page": 1439,
+   "lemmas": [
+    {
+     "w": "carved images",
+     "v": "5:13",
+     "at": 5
+    },
+    {
+     "w": "Sacred pillars",
+     "v": "5:13",
+     "at": 49
+    },
+    {
+     "w": "Wooden images",
+     "v": "5:14",
+     "at": 18
+    }
+   ],
+   "refs": [
+    "EXO 20:4",
+    "DEU 16:21-22"
+   ]
+  },
+  "MIC.6.1-2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:1",
+   "to": "6:2",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "plead",
+     "v": "6:1",
+     "at": 37
+    },
+    {
+     "w": "case. The mountains"
+    },
+    {
+     "w": "hills",
+     "v": "6:1",
+     "at": 87
+    },
+    {
+     "w": "He will contend",
+     "v": "6:2",
+     "at": 139
+    },
+    {
+     "w": "mountains",
+     "v": "6:1",
+     "at": 64
+    }
+   ],
+   "refs": [
+    "DEU 4:26",
+    "DEU 32:1",
+    "ISA 1:2"
+   ]
+  },
+  "MIC.6.3": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:3",
+   "to": "6:3",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "what have I done",
+     "v": "6:3",
+     "at": 14
+    }
+   ],
+   "refs": [
+    "JER 2:5"
+   ]
+  },
+  "MIC.6.4-5": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:4",
+   "to": "6:5",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "Egypt",
+     "v": "6:4",
+     "at": 38
+    },
+    {
+     "w": "Balak",
+     "v": "6:5",
+     "at": 31
+    },
+    {
+     "w": "Balaam",
+     "v": "6:5",
+     "at": 70
+    }
+   ],
+   "refs": []
+  },
+  "MIC.6.6-7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:6",
+   "to": "6:7",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "Come before",
+     "v": "6:6",
+     "at": 18
+    },
+    {
+     "w": "burnt offerings... calves a year old"
+    },
+    {
+     "w": "be pleased",
+     "v": "6:7",
+     "at": 14
+    }
+   ],
+   "refs": [
+    "LEV 1:3",
+    "LEV 9:3",
+    "GEN 4:1-8"
+   ]
+  },
+  "MIC.6.8": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:8",
+   "to": "6:8",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "what does the Lord require of you",
+     "v": "6:8",
+     "at": 43
+    },
+    {
+     "w": "do justly... love mercy... walk humbly"
+    },
+    {
+     "w": "with your God",
+     "v": "6:8",
+     "at": 129
+    }
+   ],
+   "refs": [
+    "MIC 3:1",
+    "MIC 3:2-3",
+    "MIC 3:11"
+   ]
+  },
+  "MIC.6.9": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:9",
+   "to": "6:9",
+   "pdf": 1475,
+   "page": 1440,
+   "lemmas": [
+    {
+     "w": "The rod",
+     "v": "6:9",
+     "at": 69
+    }
+   ],
+   "refs": [
+    "PSA 2:9-12"
+   ]
+  },
+  "MIC.6.10-12": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:10",
+   "to": "6:12",
+   "pdf": 1476,
+   "page": 1441,
+   "lemmas": [
+    {
+     "w": "violence",
+     "v": "6:12",
+     "at": 29
+    },
+    {
+     "w": "lies",
+     "v": "6:12",
+     "at": 67
+    }
+   ],
+   "refs": [
+    "MIC 3:11-12"
+   ]
+  },
+  "MIC.6.16": {
+   "b": "MIC",
+   "k": "note",
+   "from": "6:16",
+   "to": "6:16",
+   "pdf": 1476,
+   "page": 1441,
+   "lemmas": [
+    {
+     "w": "Omri",
+     "v": "6:16",
+     "at": 20
+    },
+    {
+     "w": "Ahab",
+     "v": "6:16",
+     "at": 52
+    }
+   ],
+   "refs": [
+    "1KI 12:25-33",
+    "1KI 16:21-34"
+   ]
+  },
+  "MIC.7.1-2": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:1",
+   "to": "7:2",
+   "pdf": 1476,
+   "page": 1441,
+   "lemmas": [
+    {
+     "w": "no cluster",
+     "v": "7:1",
+     "at": 103
+    },
+    {
+     "w": "The faithful man has perished",
+     "v": "7:2",
+     "at": 0
+    }
+   ],
+   "refs": [
+    "MIC 1:8"
+   ]
+  },
+  "MIC.7.3-4": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:3",
+   "to": "7:4",
+   "pdf": 1476,
+   "page": 1441,
+   "lemmas": [
+    {
+     "w": "with both hands",
+     "v": "7:3",
+     "at": 35
+    },
+    {
+     "w": "evil",
+     "v": "7:3",
+     "at": 30
+    },
+    {
+     "w": "The day of your watchman",
+     "v": "7:4",
+     "at": 82
+    }
+   ],
+   "refs": [
+    "MIC 3:11"
+   ]
+  },
+  "MIC.7.7": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:7",
+   "to": "7:7",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "Therefore I will look",
+     "v": "7:7",
+     "at": 0
+    },
+    {
+     "w": "the Lord",
+     "v": "7:7",
+     "at": 25
+    }
+   ],
+   "refs": []
+  },
+  "MIC.7.8-9": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:8",
+   "to": "7:9",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "I have sinned",
+     "v": "7:9",
+     "at": 49
+    },
+    {
+     "w": "He pleads my case",
+     "v": "7:9",
+     "at": 82
+    },
+    {
+     "w": "His righteousness",
+     "v": "7:9",
+     "at": 177
+    }
+   ],
+   "refs": []
+  },
+  "MIC.7.10": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:10",
+   "to": "7:10",
+   "pdf": 1477,
+   "page": 1442,
+   "refs": []
+  },
+  "MIC.7.11-12": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:11",
+   "to": "7:12",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "In the day",
+     "v": "7:11",
+     "at": 0
+    },
+    {
+     "w": "You",
+     "v": "7:11",
+     "at": 16
+    },
+    {
+     "w": "The River",
+     "v": "7:12",
+     "at": 95
+    }
+   ],
+   "refs": [
+    "MIC 2:12-13",
+    "MIC 4:1-8",
+    "MIC 5:3-8",
+    "DEU 30:1-6"
+   ]
+  },
+  "MIC.7.14-15": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:14",
+   "to": "7:15",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "Shepherd",
+     "v": "7:14",
+     "at": 0
+    },
+    {
+     "w": "flock",
+     "v": "7:14",
+     "at": 42
+    }
+   ],
+   "refs": []
+  },
+  "MIC.7.16-17": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:16",
+   "to": "7:17",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "nations",
+     "v": "7:16",
+     "at": 4
+    }
+   ],
+   "refs": []
+  },
+  "MIC.7.18": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:18",
+   "to": "7:18",
+   "pdf": 1477,
+   "page": 1442,
+   "lemmas": [
+    {
+     "w": "Who is a God like You",
+     "v": "7:18",
+     "at": 0
+    },
+    {
+     "w": "Pardoning iniquity",
+     "v": "7:18",
+     "at": 23
+    }
+   ],
+   "refs": [
+    "ISA 40:25",
+    "EXO 34:6-9"
+   ]
+  },
+  "MIC.7.20": {
+   "b": "MIC",
+   "k": "note",
+   "from": "7:20",
+   "to": "7:20",
+   "pdf": 1477,
+   "page": 1442,
+   "refs": [
+    "PSA 89:33"
+   ]
+  },
+  "MIC.intro": {
+   "b": "MIC",
+   "k": "intro",
+   "title": "MICAH",
+   "pdf": 1466
+  },
+  "NAM.1.2.word.jealous": {
+   "b": "NAM",
+   "k": "word",
+   "title": "jealous",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1480,
+   "page": 1445,
+   "refs": [
+    "NAM 1:2",
+    "JOS 24:19",
+    "1KI 19:10-14",
+    "ZEC 8:2",
+    "EXO 34:14",
+    "EXO 20:5",
+    "DEU 4:24",
+    "DEU 5:9",
+    "DEU 6:15",
+    "PSA 95:6-7",
+    "PSA 96:2-5",
+    "ISA 6:3",
+    "ISA 40:25"
+   ]
+  },
+  "NAM.1.1": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:1",
+   "to": "1:1",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "Nahum",
+     "v": "1:1",
+     "at": 54
+    },
+    {
+     "w": "against Nineveh",
+     "v": "1:1",
+     "at": 11
+    },
+    {
+     "w": "burden",
+     "v": "1:1",
+     "at": 4
+    }
+   ],
+   "refs": [
+    "HAB 1:1",
+    "MAL 1:1"
+   ]
+  },
+  "NAM.1.2": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "avenges... furious"
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.3": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:3",
+   "to": "1:3",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "Slow to anger",
+     "v": "1:3",
+     "at": 12
+    },
+    {
+     "w": "whirlwind... storm... clouds"
+    }
+   ],
+   "refs": [
+    "EXO 34:6-7"
+   ]
+  },
+  "NAM.1.4": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:4",
+   "to": "1:4",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "sea... rivers"
+    },
+    {
+     "w": "Bashan, Carmel"
+    },
+    {
+     "w": "Lebanon",
+     "v": "1:4",
+     "at": 110
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.5-6": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:5",
+   "to": "1:6",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "quake... melt... heaves"
+    },
+    {
+     "w": "indignation... anger... fury"
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.7": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:7",
+   "to": "1:7",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "The Lord is good",
+     "v": "1:7",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.8": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:8",
+   "to": "1:8",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "flood... end... darkness"
+    }
+   ],
+   "refs": [
+    "NAM 2:6"
+   ]
+  },
+  "NAM.1.9-10": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:9",
+   "to": "1:10",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "What do you conspire against the Lord",
+     "v": "1:9",
+     "at": 0
+    },
+    {
+     "w": "thorns",
+     "v": "1:10",
+     "at": 23
+    },
+    {
+     "w": "drunkards",
+     "v": "1:10",
+     "at": 54
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.11": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:11",
+   "to": "1:11",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "Wicked",
+     "v": "1:11",
+     "at": 60
+    }
+   ],
+   "refs": []
+  },
+  "NAM.1.12-13": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:12",
+   "to": "1:13",
+   "pdf": 1480,
+   "page": 1445,
+   "lemmas": [
+    {
+     "w": "Thus says the Lord",
+     "v": "1:12",
+     "at": 0
+    },
+    {
+     "w": "break off",
+     "v": "1:13",
+     "at": 15
+    },
+    {
+     "w": "yoke",
+     "v": "1:13",
+     "at": 29
+    }
+   ],
+   "refs": [
+    "ISA 9:4"
+   ]
+  },
+  "NAM.1.14": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:14",
+   "to": "1:14",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "name",
+     "v": "1:14",
+     "at": 51
+    },
+    {
+     "w": "You are vile",
+     "v": "1:14",
+     "at": 199
+    },
+    {
+     "w": "dig",
+     "v": "1:14",
+     "at": 179
+    },
+    {
+     "w": "grave",
+     "v": "1:14",
+     "at": 188
+    }
+   ],
+   "refs": [
+    "NAM 3:13-15"
+   ]
+  },
+  "NAM.1.15": {
+   "b": "NAM",
+   "k": "note",
+   "from": "1:15",
+   "to": "1:15",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "Behold... The feet"
+    },
+    {
+     "w": "peace",
+     "v": "1:15",
+     "at": 80
+    },
+    {
+     "w": "O Judah",
+     "v": "1:15",
+     "at": 87
+    }
+   ],
+   "refs": [
+    "ISA 52:7"
+   ]
+  },
+  "NAM.2.1": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:1",
+   "to": "2:1",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "Man the fort",
+     "v": "2:1",
+     "at": 46
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.2": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:2",
+   "to": "2:2",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "the Lord will restore",
+     "v": "2:2",
+     "at": 4
+    },
+    {
+     "w": "Excellence",
+     "v": "2:2",
+     "at": 30
+    }
+   ],
+   "refs": [
+    "ISA 4:2"
+   ]
+  },
+  "NAM.2.3-13": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:13",
+   "pdf": 1481,
+   "page": 1446,
+   "refs": []
+  },
+  "NAM.2.3": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:3",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "red... scarlet... flaming torches"
+    },
+    {
+     "w": "shields, chariots"
+    },
+    {
+     "w": "spears",
+     "v": "2:3",
+     "at": 154
+    }
+   ],
+   "refs": [
+    "ISA 9:5"
+   ]
+  },
+  "NAM.2.4": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:4",
+   "to": "2:4",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "The chariots rage",
+     "v": "2:4",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.5": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:5",
+   "to": "2:5",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "stumble",
+     "v": "2:5",
+     "at": 30
+    },
+    {
+     "w": "Nobles",
+     "v": "2:5",
+     "at": 17
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.6": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:6",
+   "to": "2:6",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "gates of the rivers",
+     "v": "2:6",
+     "at": 4
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.7-8": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:7",
+   "to": "2:8",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "She shall be led away",
+     "v": "2:7",
+     "at": 15
+    },
+    {
+     "w": "Halt! Halt!",
+     "v": "2:8",
+     "at": 69
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.9-10": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:9",
+   "to": "2:10",
+   "pdf": 1481,
+   "page": 1446,
+   "lemmas": [
+    {
+     "w": "spoil",
+     "v": "2:9",
+     "at": 5
+    },
+    {
+     "w": "empty",
+     "v": "2:10",
+     "at": 7
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.11-12": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:11",
+   "to": "2:12",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "lions",
+     "v": "2:11",
+     "at": 29
+    }
+   ],
+   "refs": []
+  },
+  "NAM.2.13": {
+   "b": "NAM",
+   "k": "note",
+   "from": "2:13",
+   "to": "2:13",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "the Lord of hosts",
+     "v": "2:13",
+     "at": 33
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.1-19": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:1",
+   "to": "3:19",
+   "pdf": 1482,
+   "page": 1447,
+   "refs": []
+  },
+  "NAM.3.1": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:1",
+   "to": "3:1",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "the bloody city",
+     "v": "3:1",
+     "at": 7
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.2-3": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:2",
+   "to": "3:3",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "Horses",
+     "v": "3:2",
+     "at": 67
+    },
+    {
+     "w": "chariots",
+     "v": "3:2",
+     "at": 89
+    },
+    {
+     "w": "countless corpses",
+     "v": "3:3",
+     "at": 113
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.4": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:4",
+   "to": "3:4",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "Harlotries",
+     "v": "3:4",
+     "at": 28
+    },
+    {
+     "w": "the mistress of sorceries",
+     "v": "3:4",
+     "at": 64
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.5": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:5",
+   "to": "3:5",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "I am against you",
+     "v": "3:5",
+     "at": 9
+    },
+    {
+     "w": "lift your skirts",
+     "v": "3:5",
+     "at": 60
+    }
+   ],
+   "refs": [
+    "NAM 2:13"
+   ]
+  },
+  "NAM.3.6-7": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:6",
+   "to": "3:7",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "filth",
+     "v": "3:6",
+     "at": 23
+    },
+    {
+     "w": "bemoan her",
+     "v": "3:7",
+     "at": 111
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.8": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:8",
+   "to": "3:8",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "No Amon... the River"
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.9-10": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:9",
+   "to": "3:10",
+   "pdf": 1482,
+   "page": 1447,
+   "refs": []
+  },
+  "NAM.3.11": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:11",
+   "to": "3:11",
+   "pdf": 1482,
+   "page": 1447,
+   "lemmas": [
+    {
+     "w": "drunk... hidden... seek refuge"
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.12": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:12",
+   "to": "3:12",
+   "pdf": 1483,
+   "page": 1448,
+   "lemmas": [
+    {
+     "w": "strongholds",
+     "v": "3:12",
+     "at": 9
+    },
+    {
+     "w": "figs",
+     "v": "3:12",
+     "at": 48
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.14-15": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:14",
+   "to": "3:15",
+   "pdf": 1483,
+   "page": 1448,
+   "refs": []
+  },
+  "NAM.3.16-17": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:16",
+   "to": "3:17",
+   "pdf": 1483,
+   "page": 1448,
+   "lemmas": [
+    {
+     "w": "When the sun rises",
+     "v": "3:17",
+     "at": 126
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.18": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:18",
+   "to": "3:18",
+   "pdf": 1483,
+   "page": 1448,
+   "lemmas": [
+    {
+     "w": "Your shepherds slumber",
+     "v": "3:18",
+     "at": 0
+    }
+   ],
+   "refs": []
+  },
+  "NAM.3.19": {
+   "b": "NAM",
+   "k": "note",
+   "from": "3:19",
+   "to": "3:19",
+   "pdf": 1483,
+   "page": 1448,
+   "lemmas": [
+    {
+     "w": "All who hear",
+     "v": "3:19",
+     "at": 50
+    },
+    {
+     "w": "clap",
+     "v": "3:19",
+     "at": 80
+    }
+   ],
+   "refs": []
+  },
+  "NAM.intro": {
+   "b": "NAM",
+   "k": "intro",
+   "title": "NAHUM",
+   "pdf": 1478
+  },
+  "HAB.2.18.word.image": {
+   "b": "HAB",
+   "k": "word",
+   "title": "image",
+   "from": "2:18",
+   "to": "2:18",
+   "pdf": 1488,
+   "page": 1453,
+   "refs": [
+    "HAB 2:18",
+    "LEV 26:1",
+    "DEU 5:8",
+    "2KI 21:7",
+    "ISA 42:17",
+    "EXO 34:4",
+    "EXO 20:4",
+    "JDG 18:30",
+    "2CH 33:7",
+    "PSA 97:7",
+    "ISA 40:19-20",
+    "ISA 44:9-20",
+    "HAB 2:18-19"
+   ]
+  },
+  "HAB.1.1": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:1",
+   "to": "1:1",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "burden",
+     "v": "1:1",
+     "at": 4
+    }
+   ],
+   "refs": [
+    "ISA 13:1"
+   ]
+  },
+  "HAB.1.2": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:2",
+   "to": "1:2",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "Lord",
+     "v": "1:2",
+     "at": 2
+    },
+    {
+     "w": "how long",
+     "v": "1:2",
+     "at": 8
+    }
+   ],
+   "refs": [
+    "EXO 3:14-15",
+    "PSA 13:1-2"
+   ]
+  },
+  "HAB.1.3": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:3",
+   "to": "1:3",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "iniquity... trouble"
+    },
+    {
+     "w": "plundering and violence",
+     "v": "1:3",
+     "at": 62
+    },
+    {
+     "w": "strife... contention"
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.4": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:4",
+   "to": "1:4",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "the law is powerless",
+     "v": "1:4",
+     "at": 10
+    },
+    {
+     "w": "wicked",
+     "v": "1:4",
+     "at": 70
+    },
+    {
+     "w": "righteous",
+     "v": "1:4",
+     "at": 90
+    },
+    {
+     "w": "perverse judgment",
+     "v": "1:4",
+     "at": 111
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.5": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:5",
+   "to": "1:5",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "Look among the nations",
+     "v": "1:5",
+     "at": 1
+    },
+    {
+     "w": "work a work",
+     "v": "1:5",
+     "at": 67
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.6": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:6",
+   "to": "1:6",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "I am raising up",
+     "v": "1:6",
+     "at": 11
+    },
+    {
+     "w": "Chaldeans",
+     "v": "1:6",
+     "at": 31
+    },
+    {
+     "w": "bitter",
+     "v": "1:6",
+     "at": 44
+    },
+    {
+     "w": "hasty",
+     "v": "1:6",
+     "at": 55
+    }
+   ],
+   "refs": [
+    "DAN 2:21"
+   ]
+  },
+  "HAB.1.7": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:7",
+   "to": "1:7",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "terrible and dreadful",
+     "v": "1:7",
+     "at": 9
+    },
+    {
+     "w": "Their judgment and their dignity proceed from themselves",
+     "v": "1:7",
+     "at": 32
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.8": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:8",
+   "to": "1:8",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "horses",
+     "v": "1:8",
+     "at": 6
+    },
+    {
+     "w": "fierce... wolves"
+    },
+    {
+     "w": "eagle",
+     "v": "1:8",
+     "at": 158
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.9": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:9",
+   "to": "1:9",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "violence",
+     "v": "1:9",
+     "at": 19
+    },
+    {
+     "w": "gather captives like sand",
+     "v": "1:9",
+     "at": 74
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.10": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:10",
+   "to": "1:10",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "scoff... scorned"
+    },
+    {
+     "w": "deride every stronghold",
+     "v": "1:10",
+     "at": 59
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.12": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:12",
+   "to": "1:12",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "Are You not... my Holy One"
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.13": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:13",
+   "to": "1:13",
+   "pdf": 1486,
+   "page": 1451,
+   "lemmas": [
+    {
+     "w": "purer eyes",
+     "v": "1:13",
+     "at": 11
+    },
+    {
+     "w": "A person more righteous than he",
+     "v": "1:13",
+     "at": 168
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.14": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:14",
+   "to": "1:14",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "fish",
+     "v": "1:14",
+     "at": 25
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.16": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:16",
+   "to": "1:16",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "they sacrifice to their net",
+     "v": "1:16",
+     "at": 10
+    }
+   ],
+   "refs": []
+  },
+  "HAB.1.17": {
+   "b": "HAB",
+   "k": "note",
+   "from": "1:17",
+   "to": "1:17",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "continue",
+     "v": "1:17",
+     "at": 42
+    }
+   ],
+   "refs": []
+  },
+  "HAB.2.1": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:1",
+   "to": "2:1",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "my watch... on the rampart"
+    },
+    {
+     "w": "what He will say to me",
+     "v": "2:1",
+     "at": 70
+    },
+    {
+     "w": "when I am corrected",
+     "v": "2:1",
+     "at": 117
+    }
+   ],
+   "refs": [
+    "HAB 1:5",
+    "HAB 1:12-17"
+   ]
+  },
+  "HAB.2.2": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:2",
+   "to": "2:2",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "write",
+     "v": "2:2",
+     "at": 37
+    },
+    {
+     "w": "vision",
+     "v": "2:2",
+     "at": 47
+    },
+    {
+     "w": "he may run who reads it",
+     "v": "2:2",
+     "at": 89
+    }
+   ],
+   "refs": [
+    "HAB 1:1",
+    "ISA 1:1"
+   ]
+  },
+  "HAB.2.3": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:3",
+   "to": "2:3",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "An appointed time",
+     "v": "2:3",
+     "at": 26
+    },
+    {
+     "w": "Though it tarries, wait for it",
+     "v": "2:3",
+     "at": 96
+    },
+    {
+     "w": "it will surely come",
+     "v": "2:3",
+     "at": 136
+    },
+    {
+     "w": "It will not tarry",
+     "v": "2:3",
+     "at": 157
+    }
+   ],
+   "refs": []
+  },
+  "HAB.2.4": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:4",
+   "to": "2:4",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "The proud",
+     "v": "2:4",
+     "at": 8
+    },
+    {
+     "w": "His soul is not upright in him",
+     "v": "2:4",
+     "at": 19
+    },
+    {
+     "w": "the just shall live by his faith",
+     "v": "2:4",
+     "at": 55
+    }
+   ],
+   "refs": []
+  },
+  "HAB.2.5": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:5",
+   "to": "2:5",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "proud man",
+     "v": "2:5",
+     "at": 50
+    },
+    {
+     "w": "hell",
+     "v": "2:5",
+     "at": 125
+    },
+    {
+     "w": "all nations... all peoples"
+    }
+   ],
+   "refs": [
+    "PRO 30:15-16",
+    "PSA 117:1"
+   ]
+  },
+  "HAB.2.6": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:6",
+   "to": "2:6",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "woe",
+     "v": "2:6",
+     "at": 96
+    },
+    {
+     "w": "increases... what is not his"
+    },
+    {
+     "w": "pledges",
+     "v": "2:6",
+     "at": 186
+    }
+   ],
+   "refs": [
+    "DEU 23:19",
+    "EXO 22:26-27",
+    "DEU 24:10-13"
+   ]
+  },
+  "HAB.2.7": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:7",
+   "to": "2:7",
+   "pdf": 1487,
+   "page": 1452,
+   "lemmas": [
+    {
+     "w": "creditors",
+     "v": "2:7",
+     "at": 14
+    }
+   ],
+   "refs": [
+    "MIC 3:5"
+   ]
+  },
+  "HAB.2.9": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:9",
+   "to": "2:9",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "evil gain",
+     "v": "2:9",
+     "at": 23
+    },
+    {
+     "w": "his nest",
+     "v": "2:9",
+     "at": 64
+    }
+   ],
+   "refs": [
+    "DEU 16:19"
+   ]
+  },
+  "HAB.2.11": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:11",
+   "to": "2:11",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "the stone will cry out... the timbers will answer it"
+    }
+   ],
+   "refs": []
+  },
+  "HAB.2.12": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:12",
+   "to": "2:12",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "city",
+     "v": "2:12",
+     "at": 64
+    }
+   ],
+   "refs": [
+    "MIC 3:10"
+   ]
+  },
+  "HAB.2.13": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:13",
+   "to": "2:13",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "Lord of hosts",
+     "v": "2:13",
+     "at": 25
+    }
+   ],
+   "refs": [
+    "HAG 1:5"
+   ]
+  },
+  "HAB.2.14": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:14",
+   "to": "2:14",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "knowledge",
+     "v": "2:14",
+     "at": 38
+    },
+    {
+     "w": "The glory of the Lord",
+     "v": "2:14",
+     "at": 51
+    },
+    {
+     "w": "the waters",
+     "v": "2:14",
+     "at": 77
+    }
+   ],
+   "refs": [
+    "ISA 2:1-4",
+    "MIC 4:1-5",
+    "GEN 3:5"
+   ]
+  },
+  "HAB.2.16": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:16",
+   "to": "2:16",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "glory",
+     "v": "2:16",
+     "at": 37
+    },
+    {
+     "w": "be exposed",
+     "v": "2:16",
+     "at": 64
+    },
+    {
+     "w": "uncircumcised",
+     "v": "2:16",
+     "at": 78
+    },
+    {
+     "w": "The cup of the Lord’s right hand",
+     "v": "2:16",
+     "at": 93
+    }
+   ],
+   "refs": [
+    "ISA 51:17-22",
+    "REV 14:10",
+    "REV 16:19"
+   ]
+  },
+  "HAB.2.18": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:18",
+   "to": "2:18",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "teacher of lies... trust in it"
+    }
+   ],
+   "refs": [
+    "ISA 44:20"
+   ]
+  },
+  "HAB.2.20": {
+   "b": "HAB",
+   "k": "note",
+   "from": "2:20",
+   "to": "2:20",
+   "pdf": 1488,
+   "page": 1453,
+   "lemmas": [
+    {
+     "w": "the Lord is in His holy temple",
+     "v": "2:20",
+     "at": 5
+    },
+    {
+     "w": "keep silence before Him",
+     "v": "2:20",
+     "at": 55
+    }
+   ],
+   "refs": [
+    "ZEP 1:7"
+   ]
+  },
+  "HAB.3.2": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:2",
+   "to": "3:2",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "I have heard",
+     "v": "3:2",
+     "at": 8
+    },
+    {
+     "w": "Speech",
+     "v": "3:2",
+     "at": 26
+    },
+    {
+     "w": "afraid",
+     "v": "3:2",
+     "at": 41
+    },
+    {
+     "w": "revive... make it known"
+    },
+    {
+     "w": "In the midst of the years",
+     "v": "3:2",
+     "at": 74
+    }
+   ],
+   "refs": []
+  },
+  "HAB.3.3": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:3",
+   "to": "3:3",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "Teman",
+     "v": "3:3",
+     "at": 14
+    },
+    {
+     "w": "Selah",
+     "v": "3:3",
+     "at": 52
+    }
+   ],
+   "refs": [
+    "DEU 33:2"
+   ]
+  },
+  "HAB.3.4": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:4",
+   "to": "3:4",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "His power was hidden",
+     "v": "3:4",
+     "at": 81
+    }
+   ],
+   "refs": [
+    "PSA 18:9-14"
+   ]
+  },
+  "HAB.3.5": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:5",
+   "to": "3:5",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "pestilence... fever"
+    }
+   ],
+   "refs": [
+    "DEU 28:21-22"
+   ]
+  },
+  "HAB.3.6": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:6",
+   "to": "3:6",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "everlasting mountains... perpetual hills"
+    }
+   ],
+   "refs": [
+    "ISA 24:1-3",
+    "JER 4:24-26",
+    "MIC 1:3-4",
+    "NAM 1:5"
+   ]
+  },
+  "HAB.3.7": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:7",
+   "to": "3:7",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "Cushan... Midian"
+    }
+   ],
+   "refs": []
+  },
+  "HAB.3.8": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:8",
+   "to": "3:8",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "rivers... sea"
+    },
+    {
+     "w": "chariots of salvation",
+     "v": "3:8",
+     "at": 147
+    }
+   ],
+   "refs": [
+    "EXO 14:26",
+    "EXO 15:5",
+    "JOS 3:14-17"
+   ]
+  },
+  "HAB.3.11": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:11",
+   "to": "3:11",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "The sun and moon stood still",
+     "v": "3:11",
+     "at": 0
+    },
+    {
+     "w": "arrows",
+     "v": "3:11",
+     "at": 71
+    },
+    {
+     "w": "spear",
+     "v": "3:11",
+     "at": 123
+    }
+   ],
+   "refs": [
+    "JOS 10:12-13",
+    "EXO 15:3",
+    "PSA 18:14",
+    "PSA 77:17"
+   ]
+  },
+  "HAB.3.13": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:13",
+   "to": "3:13",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "salvation",
+     "v": "3:13",
+     "at": 23
+    },
+    {
+     "w": "anointed",
+     "v": "3:13",
+     "at": 73
+    },
+    {
+     "w": "The house of the wicked",
+     "v": "3:13",
+     "at": 108
+    }
+   ],
+   "refs": [
+    "2TH 1:7",
+    "EXO 19:6",
+    "PSA 114:2"
+   ]
+  },
+  "HAB.3.16": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:16",
+   "to": "3:16",
+   "pdf": 1489,
+   "page": 1454,
+   "lemmas": [
+    {
+     "w": "rest in the day of trouble",
+     "v": "3:16",
+     "at": 131
+    }
+   ],
+   "refs": []
+  },
+  "HAB.3.19": {
+   "b": "HAB",
+   "k": "note",
+   "from": "3:19",
+   "to": "3:19",
+   "pdf": 1490,
+   "page": 1455,
+   "lemmas": [
+    {
+     "w": "The Lord God",
+     "v": "3:19",
+     "at": 0
+    },
+    {
+     "w": "my strength",
+     "v": "3:19",
+     "at": 16
+    },
+    {
+     "w": "deer",
+     "v": "3:19",
+     "at": 55
+    },
+    {
+     "w": "high hills",
+     "v": "3:19",
+     "at": 99
+    }
+   ],
+   "refs": [
+    "PSA 18:32-39",
+    "MAL 4:2"
+   ]
+  },
+  "HAB.intro": {
+   "b": "HAB",
+   "k": "intro",
+   "title": "HABAKKUK",
+   "pdf": 1484
+  },
   "MAT.c2.culture.the-wise-men": {
    "b": "MAT",
    "k": "culture",
@@ -334523,9 +337804,14 @@
     "ISA.1.10-15",
     "JER.c31.article.the-new-covenant",
     "HOS.8.1-3",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.6.2.word.complaint",
     "MAT.5.2",
     "MAT.23.23",
     "LUK.11.42"
+   ],
+   "own": [
+    "MIC.6.8"
    ]
   },
   "GEN 13:17": {
@@ -338787,6 +342073,7 @@
     "PRO.20.9",
     "ISA.1.18",
     "JER.c9.article.sin-is-sin",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
     "MAT.5.17-18",
     "MAT.19.21",
     "ROM.c10.article.righteousness",
@@ -340164,6 +343451,8 @@
     "EZK.23.37-39",
     "EZK.33.25-26",
     "HOS.c13.article.back-to-baal",
+    "MIC.5.13-14",
+    "HAB.2.18.word.image",
     "1TI.1.9",
     "1PE.4.3",
     "REV.19.10"
@@ -340198,6 +343487,7 @@
     "EZK.23.37-39",
     "EZK.33.25-26",
     "HOS.c13.article.back-to-baal",
+    "NAM.1.2.word.jealous",
     "LUK.13.2",
     "1TI.1.9",
     "JAS.4.5",
@@ -340318,7 +343608,11 @@
     "1KI.2.4",
     "PSA.103.8-14",
     "PSA.130.3-4",
-    "ISA.1.9"
+    "ISA.1.9",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "own": [
+    "MIC.7.19.word.compassion"
    ]
   },
   "GEN 3:17": {
@@ -340817,6 +344111,7 @@
     "ISA.49.26",
     "ISA.52.6",
     "LAM.3.55-57",
+    "HAB.1.2",
     "MAT.14.27",
     "MAT.22.32",
     "LUK.20.38",
@@ -340872,6 +344167,7 @@
     "ISA.43.15",
     "ISA.49.26",
     "LAM.3.55-57",
+    "HAB.1.2",
     "MAT.22.32",
     "LUK.20.38",
     "JHN.1.12"
@@ -341098,7 +344394,8 @@
     "NUM.c31.article.sacrifices-of-joy",
     "1SA.1.19",
     "PSA.51.16",
-    "EZK.3.8-9"
+    "EZK.3.8-9",
+    "MIC.6.6-7"
    ],
    "own": [
     "GEN.4.1"
@@ -341162,6 +344459,7 @@
    ],
    "cited": [
     "PSA.c9.article.image-of-god-his-reflection-in-us",
+    "HAB.2.14",
     "HEB.c2.article.angels",
     "JUD.1.9",
     "REV.20.13-14"
@@ -341424,6 +344722,7 @@
     "GEN.3.16",
     "NUM.c31.article.sacrifices-of-joy",
     "PSA.51.16",
+    "MIC.6.6-7",
     "JUD.1.11"
    ],
    "own": [
@@ -342124,7 +345423,8 @@
     "GEN.25.27",
     "NUM.c31.article.sacrifices-of-joy",
     "1SA.6.18",
-    "PSA.51.16"
+    "PSA.51.16",
+    "MIC.6.6-7"
    ]
   },
   "GEN 25:26": {
@@ -342150,6 +345450,7 @@
     "GEN.8.21",
     "NUM.c31.article.sacrifices-of-joy",
     "PSA.51.16",
+    "MIC.6.6-7",
     "JUD.1.11"
    ]
   },
@@ -342261,6 +345562,7 @@
     "NUM.c31.article.sacrifices-of-joy",
     "PSA.51.16",
     "JON.4.9",
+    "MIC.6.6-7",
     "JUD.1.11"
    ]
   },
@@ -342324,6 +345626,7 @@
     "GEN.8.20",
     "NUM.c31.article.sacrifices-of-joy",
     "PSA.51.16",
+    "MIC.6.6-7",
     "JUD.1.11"
    ]
   },
@@ -342333,6 +345636,7 @@
    ],
    "cited": [
     "NUM.c31.article.sacrifices-of-joy",
+    "MIC.6.6-7",
     "MAT.23.35",
     "JUD.1.11"
    ]
@@ -343144,7 +346448,8 @@
     "PSA.99.3",
     "PSA.123.1-2",
     "ISA.6.3",
-    "ISA.40.18"
+    "ISA.40.18",
+    "MIC.1.1"
    ],
    "covers": [
     "PSA.113.4-6"
@@ -344060,13 +347365,21 @@
   "MIC 5:5": {
    "cited": [
     "GEN.10.7-11",
-    "GEN.15.18"
+    "GEN.15.18",
+    "MIC.7.11-12"
+   ],
+   "own": [
+    "MIC.5.5-6"
    ]
   },
   "MIC 5:6": {
    "cited": [
     "GEN.10.7-11",
-    "ISA.11.14"
+    "ISA.11.14",
+    "MIC.7.11-12"
+   ],
+   "covers": [
+    "MIC.5.5-6"
    ]
   },
   "GEN 14:13": {
@@ -345249,7 +348562,8 @@
   "RUT 1:1": {
    "cited": [
     "GEN.12.10",
-    "RUT.1.22"
+    "RUT.1.22",
+    "MIC.5.2"
    ],
    "own": [
     "RUT.1.1"
@@ -345617,7 +348931,8 @@
     "PSA.99.3",
     "PSA.123.1-2",
     "ISA.6.3",
-    "ISA.40.18"
+    "ISA.40.18",
+    "MIC.1.1"
    ],
    "own": [
     "PSA.113.4-6"
@@ -345635,7 +348950,8 @@
     "PSA.99.3",
     "PSA.123.1-2",
     "ISA.6.3",
-    "ISA.40.18"
+    "ISA.40.18",
+    "MIC.1.1"
    ],
    "covers": [
     "PSA.113.4-6"
@@ -345657,6 +348973,7 @@
     "ISA.26.3",
     "EZK.3.12-13",
     "EZK.43.10-12",
+    "NAM.1.2.word.jealous",
     "HEB.c2.article.angels",
     "REV.4.8-11"
    ],
@@ -345681,7 +348998,9 @@
     "ISA.37.23",
     "ISA.40.18",
     "ISA.45.22",
-    "ISA.46.4-5"
+    "ISA.46.4-5",
+    "MIC.7.18",
+    "NAM.1.2.word.jealous"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -346174,24 +349493,33 @@
     "2KI.22.1",
     "1CH.4.4",
     "2CH.17.13-18",
+    "MIC.c5.article.the-king-s-hometown",
     "MAT.c2.chart.the-prophecies-of-jesus-birth",
     "MAT.2.4",
     "JHN.7.27",
     "JHN.7.40-42",
     "HEB.1.2"
+   ],
+   "own": [
+    "MIC.5.2"
    ]
   },
   "MIC 5:3": {
    "cited": [
     "GEN.15.18",
+    "MIC.7.11-12",
     "REV.12.2"
+   ],
+   "own": [
+    "MIC.5.3"
    ]
   },
   "MIC 5:4": {
    "cited": [
     "GEN.15.18",
     "ISA.40.11",
-    "ISA.44.28"
+    "ISA.44.28",
+    "MIC.7.11-12"
    ]
   },
   "2SA 21:15": {
@@ -346743,7 +350071,8 @@
     "PRO.15.25",
     "JER.4.4",
     "JER.5.26-28",
-    "JER.9.25-26"
+    "JER.9.25-26",
+    "MIC.3.1"
    ],
    "covers": [
     "DEU.10.17-18"
@@ -346869,6 +350198,7 @@
     "ISA.40.1-55.13",
     "ISA.55.3",
     "EZK.26.2",
+    "MIC.5.5-6",
     "MAT.c26.chart.the-meaning-of-messiah",
     "LUK.1.32",
     "HEB.1.2"
@@ -346946,7 +350276,12 @@
   "MIC 3:1": {
    "cited": [
     "GEN.18.19",
-    "EZK.45.7-8"
+    "EZK.45.7-8",
+    "MIC.4.2",
+    "MIC.6.8"
+   ],
+   "own": [
+    "MIC.3.1"
    ]
   },
   "MIC 4:8": {
@@ -346954,7 +350289,11 @@
     "GEN.18.19",
     "GEN.35.21",
     "2KI.5.24",
-    "JOL.c2.article.the-day-of-the-lord"
+    "JOL.c2.article.the-day-of-the-lord",
+    "MIC.7.11-12"
+   ],
+   "own": [
+    "MIC.4.8"
    ]
   },
   "GEN 18:20": {
@@ -352305,7 +355644,8 @@
     "EXO.1.2",
     "1SA.4.20",
     "1SA.10.2",
-    "JER.31.15"
+    "JER.31.15",
+    "MIC.5.2"
    ]
   },
   "GEN 48:7": {
@@ -352333,6 +355673,7 @@
     "GEN.35.16",
     "PSA.68.29-30",
     "JER.c21.culture.chaldeans",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "JHN.c4.chart.jesus-in-judea-and-samaria"
@@ -356397,7 +359738,8 @@
     "ISA.14.5-6",
     "ISA.14.25",
     "ISA.16.4-5",
-    "ISA.32.1"
+    "ISA.32.1",
+    "NAM.1.12-13"
    ],
    "covers": [
     "ISA.7.1-12.6",
@@ -356411,7 +359753,8 @@
    "cited": [
     "GEN.49.10",
     "ISA.16.4-5",
-    "ISA.32.1"
+    "ISA.32.1",
+    "NAM.2.3"
    ],
    "covers": [
     "ISA.7.1-12.6",
@@ -358042,6 +361385,8 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
     "LUK.12.50"
    ],
    "covers": [
@@ -359505,6 +362850,7 @@
     "EZK.22.26",
     "EZK.25.8",
     "EZK.33.12-20",
+    "HAB.3.13",
     "REV.1.6"
    ]
   },
@@ -360566,6 +363912,9 @@
     "EZK.18.4",
     "JOL.2.13",
     "JON.4.2",
+    "MIC.7.19.word.compassion",
+    "MIC.7.18",
+    "NAM.1.3",
     "MRK.6.34",
     "JHN.1.14"
    ],
@@ -363256,6 +366605,7 @@
     "JER.27.9-10",
     "EZK.13.6-7",
     "EZK.23.28-31",
+    "MIC.5.12",
     "2PE.c2.article.demons"
    ],
    "own": [
@@ -364163,7 +367513,8 @@
     "EXO.23.3",
     "DEU.23.19",
     "PRO.20.16",
-    "AMO.2.8"
+    "AMO.2.8",
+    "HAB.2.6"
    ],
    "covers": [
     "EXO.22.25-27"
@@ -364293,7 +367644,8 @@
     "EXO.23.3",
     "DEU.23.19",
     "PRO.20.16",
-    "AMO.2.8"
+    "AMO.2.8",
+    "HAB.2.6"
    ],
    "covers": [
     "EXO.22.25-27"
@@ -364835,6 +368187,7 @@
     "ISA.42.13",
     "JON.1.9",
     "JON.2.9",
+    "HAB.3.11",
     "REV.15.3-4"
    ],
    "covers": [
@@ -365770,7 +369123,8 @@
     "1SA.11.11",
     "ISA.11.15",
     "ISA.42.15",
-    "ISA.63.11"
+    "ISA.63.11",
+    "HAB.3.8"
    ]
   },
   "EXO 14:27": {
@@ -365885,6 +369239,7 @@
     "ISA.42.10-11",
     "JON.1.9",
     "JON.2.9",
+    "HAB.3.8",
     "REV.15.3-4"
    ]
   },
@@ -366099,7 +369454,8 @@
    "cited": [
     "EXO.15.9-11",
     "1CH.16.7",
-    "PSA.48.1"
+    "PSA.48.1",
+    "NAM.1.2.word.jealous"
    ],
    "own": [
     "PSA.96.4-6"
@@ -366108,7 +369464,8 @@
   "PSA 96:5": {
    "cited": [
     "EXO.15.9-11",
-    "1CH.16.7"
+    "1CH.16.7",
+    "NAM.1.2.word.jealous"
    ],
    "covers": [
     "PSA.96.4-6"
@@ -366118,7 +369475,12 @@
    "cited": [
     "EXO.15.9-11",
     "1SA.25.28.word.forgive",
-    "1KI.2.4"
+    "1KI.2.4",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.1.1"
+   ],
+   "own": [
+    "MIC.7.18"
    ]
   },
   "JOS 2:9": {
@@ -366189,7 +369551,11 @@
   "MIC 6:4": {
    "cited": [
     "EXO.15.20",
-    "NUM.12.15"
+    "NUM.12.15",
+    "MIC.6.2.word.complaint"
+   ],
+   "own": [
+    "MIC.6.4-5"
    ]
   },
   "PSA 68:25": {
@@ -366777,6 +370143,12 @@
   "MIC 6:2": {
    "cited": [
     "EXO.17.2"
+   ],
+   "own": [
+    "MIC.6.2.word.complaint"
+   ],
+   "covers": [
+    "MIC.6.1-2"
    ]
   },
   "NUM 20:13": {
@@ -366789,7 +370161,8 @@
     "PSA.78.12-16",
     "PSA.95.8",
     "PSA.106.32-33",
-    "EZK.47.19"
+    "EZK.47.19",
+    "MIC.6.2.word.complaint"
    ],
    "own": [
     "NUM.20.13"
@@ -367148,7 +370521,8 @@
     "EXO.18.3",
     "JOS.19.47",
     "1KI.12.29",
-    "1CH.23.14"
+    "1CH.23.14",
+    "HAB.2.18.word.image"
    ],
    "covers": [
     "JDG.17.1-21.25",
@@ -367754,6 +371128,7 @@
     "2KI.17.10.word.wooden-image",
     "NEH.10.30",
     "EZK.23.28-31",
+    "NAM.1.2.word.jealous",
     "JAS.4.5"
    ]
   },
@@ -368551,7 +371926,9 @@
     "JER.32.18-19",
     "LAM.3.23",
     "EZK.18.4",
-    "JON.4.2"
+    "JON.4.2",
+    "MIC.7.18",
+    "NAM.1.3"
    ],
    "own": [
     "EXO.34.7"
@@ -372707,7 +376084,8 @@
   "EXO 34:9": {
    "cited": [
     "EXO.32.9",
-    "EXO.33.22-23"
+    "EXO.33.22-23",
+    "MIC.7.18"
    ],
    "own": [
     "EXO.34.9"
@@ -372940,6 +376318,7 @@
     "JDG.6.22",
     "2CH.5.13",
     "PSA.102.14.word.mercy",
+    "MIC.7.19.word.compassion",
     "ROM.9.15"
    ]
   },
@@ -372972,7 +376351,8 @@
     "EZR.9.13-15",
     "PSA.78.34-35",
     "ISA.17.10",
-    "ISA.44.8"
+    "ISA.44.8",
+    "MIC.3.1"
    ],
    "own": [
     "DEU.32.4"
@@ -372999,7 +376379,8 @@
   },
   "EXO 34:8": {
    "cited": [
-    "EXO.33.22-23"
+    "EXO.33.22-23",
+    "MIC.7.18"
    ]
   },
   "EXO 34:1": {
@@ -373031,7 +376412,8 @@
     "EXO.34.10",
     "2SA.7.22",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.32-34"
@@ -373042,7 +376424,8 @@
     "EXO.34.10",
     "2SA.7.22",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "covers": [
     "DEU.4.32-34"
@@ -373058,6 +376441,7 @@
     "PSA.98.1-2",
     "EZK.20.33-36",
     "EZK.23.37-39",
+    "MIC.1.1",
     "LUK.1.51-53"
    ],
    "covers": [
@@ -373070,7 +376454,8 @@
     "2SA.7.22",
     "NEH.9.6",
     "ISA.64.4",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.35"
@@ -373081,7 +376466,8 @@
     "EXO.34.10",
     "2SA.7.22",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.36"
@@ -373093,7 +376479,8 @@
     "DEU.7.6.word.chosen",
     "2SA.7.22",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ]
   },
   "DEU 4:38": {
@@ -373103,7 +376490,8 @@
     "2SA.7.22",
     "NEH.9.6",
     "PSA.2.1.word.nations",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.38"
@@ -373116,7 +376504,8 @@
     "JOS.1.2",
     "2SA.7.22",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.39"
@@ -373129,7 +376518,8 @@
     "2SA.7.22",
     "2CH.34.31",
     "NEH.9.6",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.1.1"
    ],
    "own": [
     "DEU.4.40"
@@ -373193,7 +376583,8 @@
   },
   "EXO 34:4": {
    "cited": [
-    "EXO.34.28"
+    "EXO.34.28",
+    "HAB.2.18.word.image"
    ]
   },
   "EXO 34:29": {
@@ -374905,7 +378296,8 @@
   },
   "MIC 6:15": {
    "cited": [
-    "LEV.c1.culture.olives"
+    "LEV.c1.culture.olives",
+    "MIC.6.2.word.complaint"
    ]
   },
   "LEV 3:2": {
@@ -375759,6 +379151,7 @@
     "2CH.36.14",
     "ISA.33.14",
     "EZK.23.37-39",
+    "NAM.1.2.word.jealous",
     "HEB.12.29"
    ],
    "own": [
@@ -376241,6 +379634,7 @@
     "JOS.8.31",
     "2SA.24.25",
     "2CH.29.21",
+    "MIC.6.6-7",
     "JHN.2.14"
    ],
    "own": [
@@ -380964,7 +384358,11 @@
     "LEV.6.22",
     "NUM.c31.article.sacrifices-of-joy",
     "ISA.1.10-15",
-    "JER.c31.article.the-new-covenant"
+    "JER.c31.article.the-new-covenant",
+    "MIC.6.2.word.complaint"
+   ],
+   "own": [
+    "MIC.6.6-7"
    ]
   },
   "MIC 6:7": {
@@ -380973,7 +384371,11 @@
     "NUM.c31.article.sacrifices-of-joy",
     "ISA.1.10-15",
     "ISA.58.5",
-    "JER.c31.article.the-new-covenant"
+    "JER.c31.article.the-new-covenant",
+    "MIC.6.2.word.complaint"
+   ],
+   "covers": [
+    "MIC.6.6-7"
    ]
   },
   "LEV 6:25": {
@@ -381513,6 +384915,9 @@
   "LEV 9:3": {
    "own": [
     "LEV.9.3"
+   ],
+   "cited": [
+    "MIC.6.6-7"
    ]
   },
   "LEV 9:4": {
@@ -381925,6 +385330,7 @@
     "2KI.13.3.word.anger",
     "1CH.29.19",
     "2CH.34.31",
+    "NAM.1.2.word.jealous",
     "MAT.4.10"
    ],
    "covers": [
@@ -385116,7 +388522,8 @@
    "cited": [
     "DEU.26.10.word.worship",
     "2CH.36.14",
-    "PSA.147.7-9"
+    "PSA.147.7-9",
+    "HAB.2.18.word.image"
    ]
   },
   "LEV 26:4": {
@@ -385932,6 +389339,7 @@
     "PSA.46.8-10",
     "ISA.41.1",
     "EZK.13.5",
+    "HAB.2.20",
     "MAT.3.2"
    ]
   },
@@ -387984,11 +391392,15 @@
   "MIC 7:14": {
    "cited": [
     "NUM.24.17.word.scepter"
+   ],
+   "own": [
+    "MIC.7.14-15"
    ]
   },
   "PSA 2:9": {
    "cited": [
     "NUM.24.17.word.scepter",
+    "MIC.6.9",
     "LUK.1.32",
     "LUK.4.43",
     "REV.2.26-27",
@@ -388161,6 +391573,7 @@
    "cited": [
     "NUM.c31.article.sacrifices-of-joy",
     "PSA.51.16",
+    "MIC.6.6-7",
     "JUD.1.11"
    ]
   },
@@ -393605,7 +397018,11 @@
   "MIC 6:5": {
    "cited": [
     "NUM.22.5",
-    "JOS.13.22"
+    "JOS.13.22",
+    "MIC.6.2.word.complaint"
+   ],
+   "covers": [
+    "MIC.6.4-5"
    ]
   },
   "2PE 2:15": {
@@ -396551,7 +399968,11 @@
   "MIC 6:16": {
    "cited": [
     "DEU.5.1.word.statutes",
-    "JER.29.18.word.hissing"
+    "JER.29.18.word.hissing",
+    "MIC.6.2.word.complaint"
+   ],
+   "own": [
+    "MIC.6.16"
    ]
   },
   "DEU 6:1": {
@@ -396904,7 +400325,8 @@
    "cited": [
     "DEU.7.6.word.chosen",
     "ISA.13.1-14.27",
-    "ISA.45.14-25"
+    "ISA.45.14-25",
+    "MIC.7.19.word.compassion"
    ],
    "covers": [
     "ISA.13.1-27.13",
@@ -399584,6 +403006,7 @@
     "DEU.4.5",
     "2SA.23.2",
     "JER.14.14",
+    "MIC.3.8",
     "MRK.12.36-37",
     "LUK.9.36",
     "JHN.14.17",
@@ -399726,7 +403149,8 @@
    ],
    "cited": [
     "2CH.36.14",
-    "EZK.23.37-39"
+    "EZK.23.37-39",
+    "MIC.6.1-2"
    ]
   },
   "DEU 30:19": {
@@ -399756,7 +403180,8 @@
     "ISA.58.1",
     "ISA.63.8",
     "ISA.66.24",
-    "JER.6.18-19"
+    "JER.6.18-19",
+    "MIC.6.1-2"
    ],
    "own": [
     "ISA.1.2-3",
@@ -399823,7 +403248,8 @@
     "ISA.41.11-12",
     "ISA.44.9-20",
     "ISA.46.4-5",
-    "ISA.46.6-7"
+    "ISA.46.6-7",
+    "HAB.2.18.word.image"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -399839,7 +403265,8 @@
     "ISA.41.11-12",
     "ISA.44.9-20",
     "ISA.46.4-5",
-    "ISA.46.6-7"
+    "ISA.46.6-7",
+    "HAB.2.18.word.image"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -400503,7 +403930,8 @@
     "DEU.12.3-4",
     "DEU.27.15-16",
     "2SA.12.9",
-    "EZK.c18.article.accountability"
+    "EZK.c18.article.accountability",
+    "HAB.2.18.word.image"
    ]
   },
   "DEU 5:9": {
@@ -400517,7 +403945,8 @@
     "JER.31.29-30",
     "JER.32.18-19",
     "EZK.c18.article.accountability",
-    "EZK.18.4"
+    "EZK.18.4",
+    "NAM.1.2.word.jealous"
    ]
   },
   "DEU 5:10": {
@@ -400822,7 +404251,8 @@
    "cited": [
     "DEU.7.5",
     "2KI.17.10.word.wooden-image",
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "MIC.5.13-14"
    ],
    "own": [
     "DEU.16.21-22"
@@ -400832,7 +404262,8 @@
    "cited": [
     "DEU.7.5",
     "1KI.14.23",
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "MIC.5.13-14"
    ],
    "covers": [
     "DEU.16.21-22"
@@ -401692,6 +405123,8 @@
     "JER.29.11",
     "EZK.11.17",
     "EZK.44.4-9",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.24.31",
     "PHP.3.3"
    ],
@@ -401705,7 +405138,8 @@
   "DEU 24:17": {
    "cited": [
     "DEU.10.17-18",
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "MIC.3.1"
    ]
   },
   "DEU 24:18": {
@@ -402418,7 +405852,8 @@
     "1KI.16.31.word.baal",
     "2KI.17.10.word.wooden-image",
     "2KI.23.6",
-    "2KI.24.3"
+    "2KI.24.3",
+    "HAB.2.18.word.image"
    ],
    "covers": [
     "2KI.21.4-9"
@@ -403073,7 +406508,9 @@
     "DEU.16.19"
    ],
    "cited": [
-    "ECC.7.7"
+    "ECC.7.7",
+    "MIC.3.1",
+    "HAB.2.9"
    ]
   },
   "EXO 23:8": {
@@ -404225,7 +407662,8 @@
    ],
    "cited": [
     "NEH.5.1-5",
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "HAB.2.6"
    ]
   },
   "MAT 5:37": {
@@ -404405,7 +407843,8 @@
     "DEU.24.10-13"
    ],
    "cited": [
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "HAB.2.6"
    ]
   },
   "DEU 24:11": {
@@ -404413,7 +407852,8 @@
     "DEU.24.10-13"
    ],
    "cited": [
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "HAB.2.6"
    ]
   },
   "DEU 24:12": {
@@ -404421,12 +407861,16 @@
     "DEU.24.10-13"
    ],
    "cited": [
-    "EZK.22.6-12"
+    "EZK.22.6-12",
+    "HAB.2.6"
    ]
   },
   "DEU 24:13": {
    "covers": [
     "DEU.24.10-13"
+   ],
+   "cited": [
+    "HAB.2.6"
    ]
   },
   "DEU 25:3": {
@@ -405084,7 +408528,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "EZK.22.24"
+    "EZK.22.24",
+    "HAB.3.5"
    ]
   },
   "DEU 28:22": {
@@ -405100,7 +408545,8 @@
     "LAM.1.11",
     "EZK.4.7",
     "EZK.5.9-17",
-    "EZK.22.24"
+    "EZK.22.24",
+    "HAB.3.5"
    ]
   },
   "DEU 28:23": {
@@ -406036,6 +409482,8 @@
     "EZK.11.17",
     "HOS.6.2",
     "JOL.1.13-20",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -406054,6 +409502,8 @@
     "EZK.11.17",
     "HOS.6.2",
     "JOL.1.13-20",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -406073,6 +409523,8 @@
     "EZK.39.25",
     "HOS.6.2",
     "JOL.1.13-20",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -406090,6 +409542,8 @@
     "JER.29.11",
     "EZK.11.17",
     "JOL.1.13-20",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -406107,6 +409561,8 @@
     "JER.29.11",
     "EZK.11.17",
     "JOL.1.13-20",
+    "MIC.2.12-13",
+    "MIC.7.11-12",
     "MAT.22.32",
     "MAT.24.31",
     "REV.5.5-6"
@@ -406145,6 +409601,7 @@
    "cited": [
     "DEU.30.7",
     "ISA.66.6",
+    "HAB.3.13",
     "HEB.c2.article.angels"
    ],
    "own": [
@@ -406444,7 +409901,8 @@
   },
   "DEU 32:1": {
    "cited": [
-    "DEU.30.19"
+    "DEU.30.19",
+    "MIC.6.1-2"
    ],
    "own": [
     "DEU.32.1"
@@ -407357,6 +410815,7 @@
     "DEU.33.2"
    ],
    "cited": [
+    "HAB.3.3",
     "HEB.2.2"
    ]
   },
@@ -407502,6 +410961,9 @@
   "DEU 33:21": {
    "covers": [
     "DEU.33.20-21"
+   ],
+   "cited": [
+    "MIC.3.1"
    ]
   },
   "JOS 22:1": {
@@ -407641,7 +411103,11 @@
     "1KI.14.23",
     "ISA.41.15",
     "ISA.57.7",
-    "EZK.1.4"
+    "EZK.1.4",
+    "HAB.3.6"
+   ],
+   "own": [
+    "MIC.1.3"
    ]
   },
   "DEU 29:14": {
@@ -407939,6 +411405,7 @@
     "JOS.9.15",
     "JOS.10.28-43",
     "PSA.84.11.word.sun",
+    "HAB.3.11",
     "MAT.16.1"
    ],
    "own": [
@@ -407954,6 +411421,7 @@
     "JOS.10.28-43",
     "2SA.1.18",
     "PSA.84.11.word.sun",
+    "HAB.3.11",
     "MAT.16.1"
    ],
    "own": [
@@ -410326,7 +413794,8 @@
    "cited": [
     "JOS.3.5",
     "1CH.16.7",
-    "PSA.71.17.word.wondrous-works"
+    "PSA.71.17.word.wondrous-works",
+    "NAM.1.2.word.jealous"
    ],
    "own": [
     "PSA.96.3"
@@ -410507,6 +413976,7 @@
     "ISA.42.15",
     "ISA.43.2",
     "ISA.44.27",
+    "HAB.3.8",
     "REV.11.19"
    ]
   },
@@ -410535,6 +414005,7 @@
     "ISA.42.15",
     "ISA.43.2",
     "ISA.44.27",
+    "HAB.3.8",
     "REV.11.19"
    ]
   },
@@ -410548,6 +414019,7 @@
     "ISA.42.15",
     "ISA.43.2",
     "ISA.44.27",
+    "HAB.3.8",
     "REV.11.19"
    ]
   },
@@ -411648,7 +415120,8 @@
   },
   "1KI 16:34": {
    "cited": [
-    "JOS.6.26"
+    "JOS.6.26",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.16.34"
@@ -415049,7 +418522,8 @@
    ],
    "cited": [
     "2CH.10.1",
-    "2CH.15.12"
+    "2CH.15.12",
+    "NAM.1.2.word.jealous"
    ]
   },
   "MAT 16:24": {
@@ -416911,6 +420385,9 @@
   "HAB 2:6": {
    "cited": [
     "JDG.14.12.word.riddle"
+   ],
+   "own": [
+    "HAB.2.6"
    ]
   },
   "JDG 1:6": {
@@ -419236,6 +422713,7 @@
    "cited": [
     "JDG.6.1-32",
     "PSA.78.9",
+    "MIC.6.2.word.complaint",
     "ROM.c1.article.salvation"
    ]
   },
@@ -422395,7 +425873,8 @@
   },
   "2SA 1:20": {
    "cited": [
-    "JDG.14.3"
+    "JDG.14.3",
+    "MIC.1.10"
    ],
    "own": [
     "2SA.1.20"
@@ -428362,6 +431841,9 @@
   "NAM 1:11": {
    "cited": [
     "1SA.30.22.word.worthless"
+   ],
+   "own": [
+    "NAM.1.11"
    ]
   },
   "1SA 1:1": {
@@ -430012,7 +433494,8 @@
     "1SA.9.12",
     "1KI.11.38",
     "2CH.11.13-14",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.26-27"
@@ -430026,7 +433509,8 @@
     "2CH.11.16",
     "2CH.11.17",
     "JER.31.6",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.12.26-27"
@@ -430042,7 +433526,8 @@
     "2CH.11.16",
     "JER.31.6",
     "HOS.8.5",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.28"
@@ -430060,7 +433545,8 @@
     "2CH.13.19",
     "JER.31.6",
     "HOS.8.5",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.29"
@@ -430074,7 +433560,8 @@
     "2CH.11.13-14",
     "2CH.11.16",
     "HOS.8.5",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.30"
@@ -430087,7 +433574,8 @@
     "2CH.11.13-14",
     "2CH.11.16",
     "2CH.13.9",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.31-33"
@@ -430099,7 +433587,8 @@
     "1KI.11.38",
     "2CH.11.13-14",
     "2CH.11.16",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.12.31-33"
@@ -430112,7 +433601,8 @@
     "1KI.11.38",
     "2CH.11.13-14",
     "2CH.11.16",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.12.31-33"
@@ -430685,6 +434175,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430704,6 +434195,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430722,6 +434214,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430740,6 +434233,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430755,6 +434249,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430773,6 +434268,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430788,6 +434284,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430806,6 +434303,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430822,6 +434320,7 @@
     "ISA.45.11",
     "ISA.46.6-7",
     "ISA.57.13",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430840,6 +434339,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430855,6 +434355,7 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -430873,6 +434374,8 @@
     "ISA.44.24",
     "ISA.45.11",
     "ISA.46.6-7",
+    "HAB.2.18.word.image",
+    "HAB.2.18",
     "LUK.1.54-55"
    ],
    "covers": [
@@ -434815,7 +438318,12 @@
    "cited": [
     "2SA.5.5.word.jerusalem",
     "ISA.50.1",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.5.3",
     "REV.12.2"
+   ],
+   "covers": [
+    "MIC.4.9-10"
    ]
   },
   "MIC 4:11": {
@@ -434900,7 +438408,8 @@
     "ISA.48.14",
     "ISA.49.5",
     "ISA.49.17",
-    "ISA.58.12"
+    "ISA.58.12",
+    "MIC.5.2"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -436360,7 +439869,8 @@
    "cited": [
     "2SA.1.18",
     "PSA.18.30.word.shield",
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 144:1": {
@@ -439904,7 +443414,11 @@
    "cited": [
     "2SA.16.1",
     "HOS.9.10",
+    "MIC.1.8",
     "LUK.13.6"
+   ],
+   "own": [
+    "MIC.7.1-2"
    ]
   },
   "MAT 9:17": {
@@ -441816,6 +445330,9 @@
   "HAB 3:2": {
    "cited": [
     "2SA.24.14"
+   ],
+   "own": [
+    "HAB.3.2"
    ]
   },
   "2CO 8:1": {
@@ -443927,7 +447444,8 @@
     "2KI.8.27",
     "ISA.19.18",
     "EZK.8.17-18",
-    "EZK.26.2"
+    "EZK.26.2",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.16.30-31"
@@ -445712,6 +449230,7 @@
     "ISA.9.7",
     "ISA.37.35",
     "ISA.55.3",
+    "MIC.7.20",
     "MAT.22.42",
     "LUK.1.32",
     "ROM.3.3-4"
@@ -446059,6 +449578,9 @@
    "cited": [
     "1KI.2.4",
     "ISA.1.9"
+   ],
+   "own": [
+    "MIC.7.20"
    ]
   },
   "ACT 3:25": {
@@ -446653,6 +450175,9 @@
   "1KI 3:26": {
    "own": [
     "1KI.3.26"
+   ],
+   "cited": [
+    "MIC.7.19.word.compassion"
    ]
   },
   "ISA 11:5": {
@@ -449516,7 +453041,8 @@
     "1KI.15.33",
     "1CH.6.67",
     "2CH.11.13-14",
-    "AMO.7.7-9"
+    "AMO.7.7-9",
+    "MIC.6.16"
    ],
    "own": [
     "1KI.12.25"
@@ -449845,7 +453371,8 @@
   "1KI 16:24": {
    "cited": [
     "1KI.13.32~2",
-    "2KI.23.18"
+    "2KI.23.18",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.16.23-28"
@@ -449857,7 +453384,8 @@
   "1KI 16:26": {
    "cited": [
     "1KI.13.33",
-    "1KI.16.30-31"
+    "1KI.16.30-31",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.16.23-28"
@@ -449918,7 +453446,8 @@
    "cited": [
     "1KI.14.15",
     "2KI.17.10.word.wooden-image",
-    "2KI.17.21"
+    "2KI.17.21",
+    "MIC.6.16"
    ],
    "covers": [
     "1KI.16.32-33"
@@ -450745,6 +454274,9 @@
   "1KI 16:21": {
    "own": [
     "1KI.16.21"
+   ],
+   "cited": [
+    "MIC.6.16"
    ]
   },
   "1KI 16:23": {
@@ -450752,27 +454284,40 @@
     "1KI.16.23-28"
    ],
    "cited": [
-    "2KI.23.18"
+    "2KI.23.18",
+    "MIC.6.16"
    ]
   },
   "1KI 16:25": {
    "covers": [
     "1KI.16.23-28"
+   ],
+   "cited": [
+    "MIC.6.16"
    ]
   },
   "1KI 16:27": {
    "covers": [
     "1KI.16.23-28"
+   ],
+   "cited": [
+    "MIC.6.16"
    ]
   },
   "1KI 16:28": {
    "covers": [
     "1KI.16.23-28"
+   ],
+   "cited": [
+    "MIC.6.16"
    ]
   },
   "1KI 16:30": {
    "own": [
     "1KI.16.30-31"
+   ],
+   "cited": [
+    "MIC.6.16"
    ]
   },
   "1KI 16:32": {
@@ -450783,7 +454328,8 @@
     "2KI.10.18-20",
     "2KI.10.21-23",
     "2KI.11.18",
-    "2KI.17.21"
+    "2KI.17.21",
+    "MIC.6.16"
    ]
   },
   "JER 2:1": {
@@ -451192,6 +454738,8 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
     "LUK.12.50"
    ]
   },
@@ -451202,12 +454750,18 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
+    "HAB.3.11",
     "LUK.12.50"
    ]
   },
   "HAB 3:11": {
    "cited": [
     "1KI.18.24"
+   ],
+   "own": [
+    "HAB.3.11"
    ]
   },
   "1KI 18:27": {
@@ -451413,6 +454967,7 @@
     "1KI.19.10"
    ],
    "cited": [
+    "NAM.1.2.word.jealous",
     "MAT.21.33-40",
     "LUK.13.33"
    ]
@@ -451422,6 +454977,7 @@
     "1KI.19.11-12"
    ],
    "cited": [
+    "NAM.1.2.word.jealous",
     "LUK.13.33"
    ]
   },
@@ -451430,6 +454986,7 @@
     "1KI.19.11-12"
    ],
    "cited": [
+    "NAM.1.2.word.jealous",
     "LUK.13.33"
    ]
   },
@@ -451437,6 +454994,7 @@
    "cited": [
     "1KI.19.11-12",
     "ISA.40.4",
+    "MIC.4.1",
     "MAT.24.22",
     "1TH.5.2-11"
    ]
@@ -451447,6 +455005,7 @@
     "ISA.40.4",
     "DAN.7.18",
     "AMO.1.1",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
@@ -453049,6 +456608,9 @@
   "MIC 5:12": {
    "cited": [
     "2KI.9.22.word.witchcraft"
+   ],
+   "own": [
+    "MIC.5.12"
    ]
   },
   "ISA 47:9": {
@@ -453065,6 +456627,12 @@
    "cited": [
     "2KI.9.22.word.witchcraft",
     "JON.1.2"
+   ],
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.4"
    ]
   },
   "ACT 3:22": {
@@ -453361,6 +456929,7 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
     "LUK.12.50"
    ],
    "covers": [
@@ -453971,7 +457540,11 @@
   },
   "MIC 5:14": {
    "cited": [
-    "2KI.17.10.word.wooden-image"
+    "2KI.17.10.word.wooden-image",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "covers": [
+    "MIC.5.13-14"
    ]
   },
   "JER 52:28": {
@@ -457126,7 +460699,8 @@
     "2CH.32.32",
     "JER.23.16",
     "EZK.1.1",
-    "DAN.8.1.word.vision"
+    "DAN.8.1.word.vision",
+    "HAB.2.2"
    ],
    "own": [
     "ISA.1.1"
@@ -458175,12 +461749,19 @@
     "2KI.18.29-32",
     "ISA.2.2",
     "ISA.65.21-22",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.7.11-12",
+    "HAB.2.14",
     "JHN.1.48-49"
+   ],
+   "own": [
+    "MIC.4.4"
    ]
   },
   "ZEC 3:10": {
    "cited": [
     "2KI.18.29-32",
+    "MIC.4.4",
     "JHN.1.48-49"
    ]
   },
@@ -458523,12 +462104,21 @@
   "MIC 2:12": {
    "cited": [
     "2KI.19.29",
-    "2CH.30.6"
+    "2CH.30.6",
+    "MIC.4.8",
+    "MIC.7.11-12"
+   ],
+   "own": [
+    "MIC.2.12-13"
    ]
   },
   "MIC 2:13": {
    "cited": [
-    "2KI.19.29"
+    "2KI.19.29",
+    "MIC.7.11-12"
+   ],
+   "covers": [
+    "MIC.2.12-13"
    ]
   },
   "ZEP 3:8": {
@@ -458879,7 +462469,8 @@
   },
   "2CH 33:7": {
    "cited": [
-    "2KI.21.3"
+    "2KI.21.3",
+    "HAB.2.18.word.image"
    ]
   },
   "2CH 33:8": {
@@ -458983,6 +462574,7 @@
    "cited": [
     "2KI.22.1",
     "2CH.34.5",
+    "MIC.5.2",
     "LUK.1.13"
    ]
   },
@@ -462387,7 +465979,8 @@
   "HAG 1:5": {
    "cited": [
     "1CH.6.14",
-    "ISA.58.12"
+    "ISA.58.12",
+    "HAB.2.13"
    ]
   },
   "HAG 1:6": {
@@ -464530,7 +468123,8 @@
   },
   "PSA 96:2": {
    "cited": [
-    "1CH.16.7"
+    "1CH.16.7",
+    "NAM.1.2.word.jealous"
    ]
   },
   "PSA 96:6": {
@@ -469586,7 +473180,8 @@
     "2CH.21.11",
     "2CH.25.7",
     "EZK.16.15",
-    "HOS.12.9-11"
+    "HOS.12.9-11",
+    "MIC.1.7"
    ],
    "own": [
     "HOS.4.15"
@@ -470458,13 +474053,21 @@
   },
   "MIC 5:7": {
    "cited": [
-    "2CH.30.6"
+    "2CH.30.6",
+    "MIC.7.11-12"
+   ],
+   "own": [
+    "MIC.5.7-9"
    ]
   },
   "MIC 5:8": {
    "cited": [
     "2CH.30.6",
-    "EZK.19.2-10"
+    "EZK.19.2-10",
+    "MIC.7.11-12"
+   ],
+   "covers": [
+    "MIC.5.7-9"
    ]
   },
   "2CH 30:10": {
@@ -471184,7 +474787,8 @@
     "ISA.41.22",
     "ISA.43.18",
     "ISA.44.6-23",
-    "ISA.44.9-20"
+    "ISA.44.9-20",
+    "HAB.2.18.word.image"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -474463,7 +478067,8 @@
   },
   "PRO 28:13": {
    "cited": [
-    "NEH.1.6.word.confess"
+    "NEH.1.6.word.confess",
+    "MIC.7.19.word.compassion"
    ]
   },
   "ISA 15:5": {
@@ -479039,11 +482644,17 @@
    "cited": [
     "JOB.19.27.word.behold",
     "ISA.2.5.word.light"
+   ],
+   "covers": [
+    "MIC.7.8-9"
    ]
   },
   "MIC 7:10": {
    "cited": [
     "JOB.19.27.word.behold"
+   ],
+   "own": [
+    "MIC.7.10"
    ]
   },
   "JER 1:11": {
@@ -479164,6 +482775,9 @@
   "HAB 2:5": {
    "cited": [
     "JOB.11.8.word.sheol"
+   ],
+   "own": [
+    "HAB.2.5"
    ]
   },
   "LUK 16:19": {
@@ -479551,7 +483165,8 @@
   "JOB 31:13": {
    "cited": [
     "JOB.35.2.word.right",
-    "JOB.22.6-9"
+    "JOB.22.6-9",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -479563,7 +483178,8 @@
   "JOB 31:14": {
    "cited": [
     "JOB.35.2.word.right",
-    "JOB.22.6-9"
+    "JOB.22.6-9",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -479572,7 +483188,8 @@
   "JOB 31:15": {
    "cited": [
     "JOB.35.2.word.right",
-    "JOB.22.6-9"
+    "JOB.22.6-9",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -479582,7 +483199,8 @@
    "cited": [
     "JOB.35.2.word.right",
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -480127,6 +483745,7 @@
     "PSA.14.2-3",
     "PSA.65.2-3",
     "ISA.53.10",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
     "ROM.8.29.word.predestined",
     "1CO.6.20",
     "EPH.1.9.word.purpose",
@@ -480242,7 +483861,8 @@
   },
   "JOB 31:26": {
    "cited": [
-    "JOB.3.8"
+    "JOB.3.8",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -480250,7 +483870,8 @@
   },
   "JOB 31:27": {
    "cited": [
-    "JOB.3.8"
+    "JOB.3.8",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -480261,7 +483882,8 @@
   },
   "JOB 31:28": {
    "cited": [
-    "JOB.3.8"
+    "JOB.3.8",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -481065,6 +484687,9 @@
     "JOB.31.13",
     "PSA.74.22-23",
     "ISA.3.13"
+   ],
+   "own": [
+    "MIC.6.1-2"
    ]
   },
   "JOB 13:20": {
@@ -483240,7 +486865,8 @@
   "JOB 31:17": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483249,7 +486875,8 @@
   "JOB 31:18": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483258,7 +486885,8 @@
   "JOB 31:19": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483267,7 +486895,8 @@
   "JOB 31:20": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483276,7 +486905,8 @@
   "JOB 31:21": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483285,7 +486915,8 @@
   "JOB 31:22": {
    "cited": [
     "JOB.22.6-9",
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483333,7 +486964,8 @@
   },
   "JOB 31:24": {
    "cited": [
-    "JOB.22.24-25"
+    "JOB.22.24-25",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483341,7 +486973,8 @@
   },
   "JOB 31:25": {
    "cited": [
-    "JOB.22.24-25"
+    "JOB.22.24-25",
+    "MIC.6.2.word.complaint"
    ],
    "covers": [
     "JOB.31.1-40"
@@ -483650,7 +487283,8 @@
     "ISA.14.13",
     "LAM.2.15",
     "EZK.28.14",
-    "DAN.2.35"
+    "DAN.2.35",
+    "MIC.1.5"
    ],
    "own": [
     "PSA.48.2-3"
@@ -484171,37 +487805,56 @@
     "JOB.31.1-40"
    ],
    "cited": [
-    "ISA.58.7"
+    "ISA.58.7",
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:29": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:30": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:31": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:32": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:33": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:34": {
    "covers": [
     "JOB.31.1-40"
+   ],
+   "cited": [
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:35": {
@@ -484213,7 +487866,8 @@
    ],
    "cited": [
     "JOB.35.4-8",
-    "JOB.38.2-3"
+    "JOB.38.2-3",
+    "MIC.6.2.word.complaint"
    ]
   },
   "JOB 31:36": {
@@ -485770,6 +489424,7 @@
     "DAN.2.28",
     "DAN.2.35",
     "DAN.10.14",
+    "HAB.2.14",
     "1TH.5.2-11"
    ],
    "covers": [
@@ -487013,19 +490668,22 @@
   "PSA 18:32": {
    "cited": [
     "PSA.18.30.word.shield",
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 18:33": {
    "cited": [
     "PSA.18.30.word.shield",
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 18:35": {
    "cited": [
     "PSA.18.30.word.shield",
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ],
    "own": [
     "PSA.18.35-36"
@@ -487287,7 +490945,8 @@
   "PSA 18:18": {
    "cited": [
     "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
-    "JON.2.2"
+    "JON.2.2",
+    "MIC.1.3"
    ],
    "covers": [
     "PSA.18.16-19"
@@ -487442,7 +491101,8 @@
   },
   "PSA 95:6": {
    "cited": [
-    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa"
+    "PSA.c26.chart.names-and-descriptions-of-god-in-the-psa",
+    "NAM.1.2.word.jealous"
    ],
    "own": [
     "PSA.95.6-7"
@@ -488065,6 +491725,9 @@
   "MIC 7:7": {
    "cited": [
     "PSA.38.15.word.hope"
+   ],
+   "own": [
+    "MIC.7.7"
    ]
   },
   "HEB 10:23": {
@@ -488891,7 +492554,8 @@
     "PSA.28.1-2",
     "PSA.74.1-2",
     "PSA.79.5",
-    "PSA.102.1"
+    "PSA.102.1",
+    "HAB.1.2"
    ],
    "own": [
     "PSA.13.1-2"
@@ -489059,6 +492723,7 @@
    "cited": [
     "PSA.84.11.word.sun",
     "DAN.7.11",
+    "HAB.3.19",
     "MAT.23.37.word.hen",
     "MAT.3.2",
     "LUK.1.78-79"
@@ -489140,7 +492805,8 @@
     "PSA.86.11.word.truth",
     "ISA.1.21-31",
     "HOS.c4.chart.hosea-s-heartbreak-and-god-s-grief",
-    "HOS.6.6"
+    "HOS.6.6",
+    "MIC.6.2.word.complaint"
    ],
    "own": [
     "HOS.4.1"
@@ -491014,6 +494680,7 @@
    ],
    "cited": [
     "PSA.68.29-30",
+    "MIC.6.9",
     "LUK.1.32",
     "LUK.4.43"
    ]
@@ -491025,6 +494692,7 @@
    "cited": [
     "PSA.48.4-7",
     "PSA.68.29-30",
+    "MIC.6.9",
     "LUK.1.32",
     "LUK.4.43"
    ]
@@ -491035,6 +494703,7 @@
    ],
    "cited": [
     "PSA.68.29-30",
+    "MIC.6.9",
     "LUK.1.32",
     "LUK.4.43"
    ]
@@ -491135,7 +494804,8 @@
     "PSA.4.2",
     "PSA.10.1-2",
     "PSA.79.5",
-    "PSA.102.1"
+    "PSA.102.1",
+    "HAB.1.2"
    ],
    "covers": [
     "PSA.13.1-2"
@@ -492329,6 +495999,7 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
     "LUK.12.50"
    ]
   },
@@ -492343,6 +496014,8 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
     "LUK.12.50"
    ]
   },
@@ -492360,6 +496033,8 @@
     "EZK.1.5",
     "EZK.10.20-22",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
     "LUK.12.50"
    ]
   },
@@ -492373,6 +496048,8 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
+    "HAB.3.4",
     "LUK.12.50"
    ]
   },
@@ -492385,6 +496062,7 @@
     "ISA.64.1-2",
     "EZK.1.4",
     "JON.2.2",
+    "MIC.1.3",
     "LUK.12.50"
    ]
   },
@@ -492406,6 +496084,7 @@
    "cited": [
     "PSA.77.19",
     "JON.2.2",
+    "MIC.1.3",
     "LUK.12.50"
    ]
   },
@@ -492414,7 +496093,8 @@
     "PSA.18.16-19"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "MIC.1.3"
    ]
   },
   "PSA 18:19": {
@@ -492422,7 +496102,8 @@
     "PSA.18.16-19"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "MIC.1.3"
    ]
   },
   "PSA 18:20": {
@@ -492478,7 +496159,8 @@
     "PSA.18.35-36"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "EPH 6:19": {
@@ -492510,7 +496192,8 @@
     "PSA.18.37-41"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 18:38": {
@@ -492518,7 +496201,8 @@
     "PSA.18.37-41"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 18:39": {
@@ -492526,7 +496210,8 @@
     "PSA.18.37-41"
    ],
    "cited": [
-    "JON.2.2"
+    "JON.2.2",
+    "HAB.3.19"
    ]
   },
   "PSA 18:40": {
@@ -492567,7 +496252,8 @@
   "PSA 117:1": {
    "cited": [
     "PSA.18.49-50",
-    "PSA.48.2-3"
+    "PSA.48.2-3",
+    "HAB.2.5"
    ],
    "own": [
     "PSA.117.1"
@@ -494353,7 +498039,11 @@
   "MIC 4:6": {
    "cited": [
     "PSA.36.1-4",
-    "JOL.c2.article.the-day-of-the-lord"
+    "JOL.c2.article.the-day-of-the-lord",
+    "MIC.7.11-12"
+   ],
+   "own": [
+    "MIC.4.6-7"
    ]
   },
   "PSA 36:6": {
@@ -495357,6 +499047,9 @@
   "HAB 2:20": {
    "cited": [
     "PSA.46.8-10"
+   ],
+   "own": [
+    "HAB.2.20"
    ]
   },
   "ZEC 2:13": {
@@ -497159,14 +500852,16 @@
   "PRO 30:15": {
    "cited": [
     "PSA.62.11",
-    "PRO.6.16-19"
+    "PRO.6.16-19",
+    "HAB.2.5"
    ]
   },
   "PRO 30:16": {
    "cited": [
     "PSA.62.11",
     "PRO.6.16-19",
-    "LAM.2.5"
+    "LAM.2.5",
+    "HAB.2.5"
    ]
   },
   "PRO 30:17": {
@@ -497844,6 +501539,8 @@
   "MAT 2:2": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.5.2",
     "MAT.c2.chart.the-prophecies-of-jesus-birth",
     "MAT.c3.chart.house-of-herod",
     "MAT.27.11",
@@ -497856,6 +501553,7 @@
   "MAT 2:3": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MAT.21.10",
     "MRK.6.14",
@@ -497865,6 +501563,7 @@
   "MAT 2:4": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497876,6 +501575,7 @@
   "MAT 2:5": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497887,6 +501587,7 @@
   "MAT 2:6": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497895,6 +501596,7 @@
   "MAT 2:7": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497903,6 +501605,7 @@
   "MAT 2:8": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497911,6 +501614,7 @@
   "MAT 2:9": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497919,6 +501623,7 @@
   "MAT 2:10": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497930,6 +501635,7 @@
   "MAT 2:11": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4",
@@ -497942,6 +501648,7 @@
   "MAT 2:12": {
    "cited": [
     "PSA.68.29-30",
+    "MIC.5.2",
     "MAT.c3.chart.house-of-herod",
     "MRK.6.14",
     "REV.12.4"
@@ -497977,7 +501684,8 @@
   "PSA 77:17": {
    "cited": [
     "PSA.68.33-35",
-    "PSA.74.13"
+    "PSA.74.13",
+    "HAB.3.11"
    ],
    "covers": [
     "PSA.77.16-18"
@@ -498710,6 +502418,7 @@
    "cited": [
     "PSA.75.7",
     "EZK.21.22",
+    "HAB.1.6",
     "ACT.17.22-31"
    ],
    "own": [
@@ -499115,6 +502824,7 @@
    "cited": [
     "PSA.79.13",
     "PSA.100.3",
+    "NAM.1.2.word.jealous",
     "HEB.3.7-11"
    ],
    "covers": [
@@ -499326,6 +503036,7 @@
   "PSA 97:7": {
    "cited": [
     "PSA.83.16",
+    "HAB.2.18.word.image",
     "HEB.1.6"
    ],
    "own": [
@@ -499565,6 +503276,7 @@
   "ISA 2:1": {
    "cited": [
     "PSA.87.5",
+    "HAB.2.14",
     "1TH.5.2-11"
    ],
    "own": [
@@ -499581,6 +503293,7 @@
     "ISA.49.11",
     "ISA.56.7",
     "ISA.60.3",
+    "HAB.2.14",
     "1TH.5.2-11"
    ],
    "covers": [
@@ -499600,7 +503313,8 @@
     "ISA.49.11",
     "ISA.56.7",
     "ISA.60.3",
-    "JOL.3.9-10"
+    "JOL.3.9-10",
+    "HAB.2.14"
    ],
    "covers": [
     "ISA.2.1-5"
@@ -501196,6 +504910,9 @@
   "PSA 114:2": {
    "covers": [
     "PSA.114.1-2"
+   ],
+   "cited": [
+    "HAB.3.13"
    ]
   },
   "2CO 6:16": {
@@ -502379,32 +506096,53 @@
   },
   "HAB 1:12": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
+   ],
+   "own": [
+    "HAB.1.12"
    ]
   },
   "HAB 1:13": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
+   ],
+   "own": [
+    "HAB.1.13"
    ]
   },
   "HAB 1:14": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
+   ],
+   "own": [
+    "HAB.1.14"
    ]
   },
   "HAB 1:15": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
    ]
   },
   "HAB 1:16": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
+   ],
+   "own": [
+    "HAB.1.16"
    ]
   },
   "HAB 1:17": {
    "cited": [
-    "PSA.137.9"
+    "PSA.137.9",
+    "HAB.2.1"
+   ],
+   "own": [
+    "HAB.1.17"
    ]
   },
   "PSA 138:4": {
@@ -503649,6 +507387,7 @@
     "LAM.1.2",
     "LAM.3.40-42",
     "LAM.5.21",
+    "MIC.1.7",
     "MAT.1.19",
     "MAT.9.15"
    ],
@@ -507939,7 +511678,8 @@
   },
   "MAT 5:48": {
    "cited": [
-    "PRO.25.21-22"
+    "PRO.25.21-22",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
    ],
    "own": [
     "MAT.5.48"
@@ -510893,6 +514633,9 @@
   "MIC 7:8": {
    "cited": [
     "ISA.2.5.word.light"
+   ],
+   "own": [
+    "MIC.7.8-9"
    ]
   },
   "ISA 51:4": {
@@ -510916,12 +514659,18 @@
    "cited": [
     "ISA.2.5.word.light",
     "ISA.29.6"
+   ],
+   "own": [
+    "HAB.3.3"
    ]
   },
   "HAB 3:4": {
    "cited": [
     "ISA.2.5.word.light",
     "ISA.29.6"
+   ],
+   "own": [
+    "HAB.3.4"
    ]
   },
   "ISA 5:2": {
@@ -511279,7 +515028,8 @@
     "ISA.17.1-2",
     "ISA.22.1",
     "ISA.23.1",
-    "EZK.12.9-10"
+    "EZK.12.9-10",
+    "HAB.1.1"
    ],
    "own": [
     "ISA.13.1-27.13",
@@ -511979,11 +515729,17 @@
     "ISA.44.25.word.diviners",
     "JER.23.16",
     "EZK.13.6-7"
+   ],
+   "covers": [
+    "MIC.3.5-7"
    ]
   },
   "MIC 3:7": {
    "cited": [
     "ISA.44.25.word.diviners"
+   ],
+   "covers": [
+    "MIC.3.5-7"
    ]
   },
   "EZK 13:23": {
@@ -512490,7 +516246,8 @@
     "ISA.c48.article.the-purpose-of-prophecy",
     "ISA.13.3-4",
     "ISA.44.24-45.13",
-    "ISA.47.8"
+    "ISA.47.8",
+    "MIC.5.2"
    ],
    "covers": [
     "ISA.40.1-55.13",
@@ -512706,7 +516463,8 @@
   },
   "ISA 52:7": {
    "cited": [
-    "ISA.c53.article.the-suffering-servant"
+    "ISA.c53.article.the-suffering-servant",
+    "NAM.1.15"
    ],
    "covers": [
     "ISA.40.1-55.13"
@@ -513104,7 +516862,8 @@
   },
   "MRK 15:19": {
    "cited": [
-    "ISA.c53.culture.the-suffering-servant"
+    "ISA.c53.culture.the-suffering-servant",
+    "MIC.5.1"
    ],
    "covers": [
     "MRK.11.1-15.47",
@@ -514100,20 +517859,38 @@
    "cited": [
     "ISA.2.2",
     "DAN.2.28",
-    "DAN.10.14"
+    "DAN.10.14",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.7.11-12",
+    "HAB.2.14"
+   ],
+   "own": [
+    "MIC.4.1"
    ]
   },
   "MIC 4:2": {
    "cited": [
     "ISA.2.2",
-    "DAN.2.28"
+    "DAN.2.28",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.7.11-12",
+    "HAB.2.14"
+   ],
+   "own": [
+    "MIC.4.2"
    ]
   },
   "MIC 4:3": {
    "cited": [
     "ISA.2.2",
     "DAN.2.28",
-    "JOL.3.9-10"
+    "JOL.3.9-10",
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.7.11-12",
+    "HAB.2.14"
+   ],
+   "own": [
+    "MIC.4.3"
    ]
   },
   "HEB 12:22": {
@@ -514633,7 +518410,8 @@
     "ISA.55.3",
     "ISA.60.21",
     "JER.23.5",
-    "JOL.c2.article.the-day-of-the-lord"
+    "JOL.c2.article.the-day-of-the-lord",
+    "NAM.2.2"
    ]
   },
   "ISA 4:3": {
@@ -515050,6 +518828,9 @@
   "MIC 4:13": {
    "cited": [
     "ISA.5.26"
+   ],
+   "own": [
+    "MIC.4.13"
    ]
   },
   "ISA 40:30": {
@@ -518336,7 +522117,8 @@
     "ISA.24.1"
    ],
    "cited": [
-    "ISA.28.22"
+    "ISA.28.22",
+    "HAB.3.6"
    ]
   },
   "ISA 24:2": {
@@ -518349,7 +522131,8 @@
     "ISA.24.2"
    ],
    "cited": [
-    "ISA.28.22"
+    "ISA.28.22",
+    "HAB.3.6"
    ]
   },
   "ISA 24:3": {
@@ -518359,7 +522142,8 @@
     "ISA.24.1-23"
    ],
    "cited": [
-    "ISA.28.22"
+    "ISA.28.22",
+    "HAB.3.6"
    ]
   },
   "ISA 24:4": {
@@ -519039,11 +522823,19 @@
   "NAM 1:1": {
    "cited": [
     "ISA.13.1"
+   ],
+   "own": [
+    "NAM.1.1"
    ]
   },
   "HAB 1:1": {
    "cited": [
-    "ISA.13.1"
+    "ISA.13.1",
+    "NAM.1.1",
+    "HAB.2.2"
+   ],
+   "own": [
+    "HAB.1.1"
    ]
   },
   "1PE 5:13": {
@@ -521383,16 +525175,25 @@
   "HAB 3:5": {
    "cited": [
     "ISA.29.6"
+   ],
+   "own": [
+    "HAB.3.5"
    ]
   },
   "HAB 3:6": {
    "cited": [
     "ISA.29.6"
+   ],
+   "own": [
+    "HAB.3.6"
    ]
   },
   "HAB 3:7": {
    "cited": [
     "ISA.29.6"
+   ],
+   "own": [
+    "HAB.3.7"
    ]
   },
   "REV 5:1": {
@@ -521491,6 +525292,9 @@
   "MIC 2:6": {
    "cited": [
     "ISA.30.10"
+   ],
+   "covers": [
+    "MIC.2.5-6"
    ]
   },
   "1KI 22:27": {
@@ -521797,6 +525601,12 @@
   "NAM 3:8": {
    "cited": [
     "ISA.33.21"
+   ],
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.8"
    ]
   },
   "REV 6:13": {
@@ -522274,7 +526084,11 @@
   },
   "MIC 5:1": {
    "cited": [
-    "ISA.36.8"
+    "ISA.36.8",
+    "MIC.5.3"
+   ],
+   "own": [
+    "MIC.5.1"
    ]
   },
   "EZK 38:4": {
@@ -524148,6 +527962,7 @@
     "ISA.52.1",
     "ISA.52.11",
     "ISA.62.10",
+    "HAB.2.16",
     "MAT.26.39"
    ]
   },
@@ -524155,6 +527970,9 @@
    "covers": [
     "ISA.40.1-55.13",
     "ISA.51.17-23"
+   ],
+   "cited": [
+    "HAB.2.16"
    ]
   },
   "ISA 51:19": {
@@ -524166,6 +527984,7 @@
     "ISA.51.19-20"
    ],
    "cited": [
+    "HAB.2.16",
     "REV.18.6-8"
    ]
   },
@@ -524174,6 +527993,9 @@
     "ISA.40.1-55.13",
     "ISA.51.17-23",
     "ISA.51.19-20"
+   ],
+   "cited": [
+    "HAB.2.16"
    ]
   },
   "ISA 51:21": {
@@ -524185,7 +528007,8 @@
     "ISA.51.21-23"
    ],
    "cited": [
-    "ISA.54.11-12"
+    "ISA.54.11-12",
+    "HAB.2.16"
    ]
   },
   "ISA 51:22": {
@@ -524195,7 +528018,8 @@
     "ISA.51.21-23"
    ],
    "cited": [
-    "JER.25.15.word.cup"
+    "JER.25.15.word.cup",
+    "HAB.2.16"
    ]
   },
   "ISA 51:23": {
@@ -524603,12 +528427,14 @@
   "ZEC 14:1": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
   "ZEC 14:2": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "MAT.24.22",
     "1TH.5.2-11"
    ]
@@ -524616,6 +528442,7 @@
   "ZEC 14:3": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "MAT.24.22",
     "1TH.5.2-11"
    ]
@@ -524623,6 +528450,7 @@
   "ZEC 14:6": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "MAT.24.29",
     "1TH.5.2-11"
    ]
@@ -524630,6 +528458,7 @@
   "ZEC 14:7": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
@@ -524637,6 +528466,7 @@
    "cited": [
     "ISA.40.4",
     "EZK.47.7-12",
+    "MIC.4.1",
     "JHN.7.38",
     "1TH.5.2-11"
    ]
@@ -524644,18 +528474,21 @@
   "ZEC 14:9": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
   "ZEC 14:10": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
   "ZEC 14:11": {
    "cited": [
     "ISA.40.4",
+    "MIC.4.1",
     "1TH.5.2-11"
    ]
   },
@@ -524933,13 +528766,17 @@
    "cited": [
     "ISA.41.15",
     "ISA.57.7",
-    "EZK.1.4"
+    "EZK.1.4",
+    "HAB.3.6"
    ]
   },
   "MIC 1:5": {
    "cited": [
     "ISA.41.15",
     "ISA.57.7"
+   ],
+   "own": [
+    "MIC.1.5"
    ]
   },
   "MAT 11:5": {
@@ -525139,6 +528976,7 @@
     "ISA.42.15",
     "ISA.43.2",
     "ISA.44.27",
+    "HAB.3.8",
     "REV.11.19"
    ]
   },
@@ -525578,7 +529416,8 @@
   },
   "MIC 3:10": {
    "cited": [
-    "ISA.43.27-28"
+    "ISA.43.27-28",
+    "HAB.2.12"
    ]
   },
   "JOL 2:32": {
@@ -526117,7 +529956,11 @@
   "MIC 4:9": {
    "cited": [
     "ISA.50.1",
+    "MIC.5.3",
     "REV.12.2"
+   ],
+   "own": [
+    "MIC.4.9-10"
    ]
   },
   "ISA 66:4": {
@@ -526558,6 +530401,9 @@
   "NAM 1:15": {
    "cited": [
     "ISA.52.1"
+   ],
+   "own": [
+    "NAM.1.15"
    ]
   },
   "REV 21:27": {
@@ -528817,6 +532663,7 @@
     "ISA.57.5",
     "JER.3.2",
     "JER.3.6",
+    "MIC.1.7",
     "JHN.15.1.word.vine"
    ],
    "own": [
@@ -531870,6 +535717,9 @@
   "MIC 3:8": {
    "cited": [
     "JER.37.6.word.prophet"
+   ],
+   "own": [
+    "MIC.3.8"
    ]
   },
   "JER 2:8": {
@@ -532157,6 +536007,9 @@
    "cited": [
     "JER.1.4",
     "JON.1.1"
+   ],
+   "own": [
+    "MIC.1.1"
    ]
   },
   "ZEP 1:1": {
@@ -532287,6 +536140,9 @@
   "JER 2:5": {
    "own": [
     "JER.2.5"
+   ],
+   "cited": [
+    "MIC.6.3"
    ]
   },
   "JER 2:6": {
@@ -532671,7 +536527,8 @@
     "JER.4.24-25"
    ],
    "cited": [
-    "JER.6.26"
+    "JER.6.26",
+    "HAB.3.6"
    ]
   },
   "JER 4:25": {
@@ -532680,7 +536537,8 @@
    ],
    "cited": [
     "JER.6.26",
-    "HOS.7.13"
+    "HOS.7.13",
+    "HAB.3.6"
    ]
   },
   "JER 4:26": {
@@ -532688,7 +536546,8 @@
     "JER.4.26"
    ],
    "cited": [
-    "JER.6.26"
+    "JER.6.26",
+    "HAB.3.6"
    ]
   },
   "JER 4:27": {
@@ -533012,6 +536871,9 @@
    "cited": [
     "JER.6.18-19",
     "EZK.1.4"
+   ],
+   "own": [
+    "MIC.1.2"
    ]
   },
   "JER 6:20": {
@@ -533601,6 +537463,9 @@
   "JER 11:11": {
    "own": [
     "JER.11.11"
+   ],
+   "cited": [
+    "MIC.3.4"
    ]
   },
   "JER 11:12": {
@@ -533651,7 +537516,8 @@
     "JER.12.2",
     "JER.15.20-21",
     "JER.18.18",
-    "JER.29.12-13"
+    "JER.29.12-13",
+    "MIC.6.2.word.complaint"
    ]
   },
   "JER 11:21": {
@@ -534719,7 +538585,8 @@
     "JER.25.31"
    ],
    "cited": [
-    "OBA.1.16"
+    "OBA.1.16",
+    "MIC.6.2.word.complaint"
    ]
   },
   "JER 25:32": {
@@ -534848,7 +538715,8 @@
     "JER.26.17-19"
    ],
    "cited": [
-    "JER.36.5"
+    "JER.36.5",
+    "MIC.3.12"
    ]
   },
   "JER 26:19": {
@@ -534861,7 +538729,11 @@
   },
   "MIC 3:12": {
    "cited": [
-    "JER.26.17-19"
+    "JER.26.17-19",
+    "MIC.6.10-12"
+   ],
+   "own": [
+    "MIC.3.12"
    ]
   },
   "JER 36:11": {
@@ -538099,6 +541971,9 @@
    "cited": [
     "LAM.2.10",
     "EZK.24.16-17"
+   ],
+   "own": [
+    "MIC.1.10"
    ]
   },
   "PSA 109:25": {
@@ -544450,7 +548325,14 @@
   },
   "MIC 3:11": {
    "cited": [
-    "EZK.22.26"
+    "EZK.22.26",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.6.8",
+    "MIC.6.10-12",
+    "MIC.7.3-4"
+   ],
+   "own": [
+    "MIC.3.11"
    ]
   },
   "LUK 11:39": {
@@ -544493,7 +548375,8 @@
   },
   "HOS 12:2": {
    "cited": [
-    "EZK.23.5"
+    "EZK.23.5",
+    "MIC.6.2.word.complaint"
    ],
    "own": [
     "HOS.12.2"
@@ -544566,6 +548449,7 @@
   "REV 14:10": {
    "cited": [
     "EZK.23.32-34",
+    "HAB.2.16",
     "MRK.14.36",
     "REV.16.19",
     "REV.20.10"
@@ -544666,12 +548550,19 @@
   },
   "MIC 1:8": {
    "cited": [
-    "EZK.24.16-17"
+    "EZK.24.16-17",
+    "MIC.7.1-2"
+   ],
+   "own": [
+    "MIC.1.8"
    ]
   },
   "MIC 1:9": {
    "cited": [
     "EZK.24.16-17"
+   ],
+   "own": [
+    "MIC.1.9"
    ]
   },
   "EZK 3:25": {
@@ -547789,22 +551680,37 @@
   },
   "MIC 3:2": {
    "cited": [
-    "EZK.45.7-8"
+    "EZK.45.7-8",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.6.8"
+   ],
+   "own": [
+    "MIC.3.2-3"
    ]
   },
   "MIC 3:3": {
    "cited": [
-    "EZK.45.7-8"
+    "EZK.45.7-8",
+    "MIC.6.8"
+   ],
+   "covers": [
+    "MIC.3.2-3"
    ]
   },
   "MIC 3:4": {
    "cited": [
     "EZK.45.7-8"
+   ],
+   "own": [
+    "MIC.3.4"
    ]
   },
   "MIC 7:3": {
    "cited": [
     "EZK.45.7-8"
+   ],
+   "own": [
+    "MIC.7.3-4"
    ]
   },
   "ZEP 3:3": {
@@ -547815,19 +551721,33 @@
   "MIC 6:10": {
    "cited": [
     "EZK.45.10-11",
+    "MIC.6.2.word.complaint",
     "LUK.16.29"
+   ],
+   "own": [
+    "MIC.6.10-12"
    ]
   },
   "MIC 6:11": {
    "cited": [
     "EZK.45.10-11",
     "HOS.12.7",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.6.2.word.complaint",
     "LUK.16.29"
+   ],
+   "covers": [
+    "MIC.6.10-12"
    ]
   },
   "MIC 6:12": {
    "cited": [
-    "EZK.45.10-11"
+    "EZK.45.10-11",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "MIC.6.2.word.complaint"
+   ],
+   "covers": [
+    "MIC.6.10-12"
    ]
   },
   "LEV 23:44": {
@@ -547909,12 +551829,20 @@
   },
   "MIC 2:1": {
    "cited": [
-    "EZK.46.16-18"
+    "EZK.46.16-18",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "own": [
+    "MIC.2.1-2"
    ]
   },
   "MIC 2:2": {
    "cited": [
-    "EZK.46.16-18"
+    "EZK.46.16-18",
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "covers": [
+    "MIC.2.1-2"
    ]
   },
   "DAN 2:32": {
@@ -548567,7 +552495,8 @@
   },
   "ZEC 8:3": {
    "cited": [
-    "DAN.2.35"
+    "DAN.2.35",
+    "MIC.4.1"
    ]
   },
   "DAN 11:2": {
@@ -550843,6 +554772,9 @@
   "HAB 3:16": {
    "cited": [
     "HOS.5.12"
+   ],
+   "own": [
+    "HAB.3.16"
    ]
   },
   "HOS 5:13": {
@@ -551398,7 +555330,11 @@
   },
   "MIC 4:7": {
    "cited": [
-    "JOL.c2.article.the-day-of-the-lord"
+    "JOL.c2.article.the-day-of-the-lord",
+    "MIC.7.11-12"
+   ],
+   "covers": [
+    "MIC.4.6-7"
    ]
   },
   "JOL 3:17": {
@@ -552409,7 +556345,14 @@
   },
   "NAM 2:6": {
    "cited": [
-    "JON.c3.culture.nineveh"
+    "JON.c3.culture.nineveh",
+    "NAM.1.8"
+   ],
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.6"
    ]
   },
   "JON 1:2": {
@@ -552433,26 +556376,50 @@
   "NAM 2:11": {
    "cited": [
     "JON.1.2"
+   ],
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.11-12"
    ]
   },
   "NAM 2:12": {
    "cited": [
     "JON.1.2"
+   ],
+   "covers": [
+    "NAM.2.3-13",
+    "NAM.2.11-12"
    ]
   },
   "NAM 3:1": {
    "cited": [
     "JON.1.2"
+   ],
+   "own": [
+    "NAM.3.1-19",
+    "NAM.3.1"
    ]
   },
   "NAM 3:2": {
    "cited": [
     "JON.1.2"
+   ],
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.2-3"
    ]
   },
   "NAM 3:3": {
    "cited": [
     "JON.1.2"
+   ],
+   "covers": [
+    "NAM.3.1-19",
+    "NAM.3.2-3"
    ]
   },
   "LAM 1:22": {
@@ -552722,6 +556689,636 @@
   "JON 4:11": {
    "own": [
     "JON.4.11"
+   ]
+  },
+  "MIC 1:7": {
+   "cited": [
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "own": [
+    "MIC.1.7"
+   ]
+  },
+  "MIC 5:13": {
+   "cited": [
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ],
+   "own": [
+    "MIC.5.13-14"
+   ]
+  },
+  "MIC 7:2": {
+   "cited": [
+    "MIC.c2.chart.micah-a-picture-of-the-gospel",
+    "LUK.13.6"
+   ],
+   "covers": [
+    "MIC.7.1-2"
+   ]
+  },
+  "MIC 7:6": {
+   "cited": [
+    "MIC.c2.chart.micah-a-picture-of-the-gospel"
+   ]
+  },
+  "MIC 4:5": {
+   "cited": [
+    "MIC.c5.article.the-king-s-hometown",
+    "MIC.7.11-12",
+    "HAB.2.14"
+   ]
+  },
+  "PRO 17:14": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ]
+  },
+  "PRO 18:6": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ]
+  },
+  "MIC 6:3": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ],
+   "own": [
+    "MIC.6.3"
+   ]
+  },
+  "MIC 6:9": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ],
+   "own": [
+    "MIC.6.9"
+   ]
+  },
+  "MIC 6:13": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ]
+  },
+  "MIC 6:14": {
+   "cited": [
+    "MIC.6.2.word.complaint"
+   ]
+  },
+  "MIC 1:6": {
+   "own": [
+    "MIC.1.6"
+   ]
+  },
+  "MIC 1:11": {
+   "own": [
+    "MIC.1.11"
+   ]
+  },
+  "MIC 1:12": {
+   "own": [
+    "MIC.1.12"
+   ]
+  },
+  "MIC 1:13": {
+   "own": [
+    "MIC.1.13"
+   ]
+  },
+  "MIC 1:14": {
+   "own": [
+    "MIC.1.14"
+   ]
+  },
+  "MIC 1:15": {
+   "own": [
+    "MIC.1.15"
+   ]
+  },
+  "MIC 1:16": {
+   "own": [
+    "MIC.1.16"
+   ]
+  },
+  "MIC 2:3": {
+   "own": [
+    "MIC.2.3"
+   ]
+  },
+  "MIC 2:4": {
+   "own": [
+    "MIC.2.4"
+   ]
+  },
+  "MIC 2:5": {
+   "own": [
+    "MIC.2.5-6"
+   ]
+  },
+  "MIC 2:7": {
+   "own": [
+    "MIC.2.7"
+   ]
+  },
+  "MIC 2:10": {
+   "own": [
+    "MIC.2.10-11"
+   ]
+  },
+  "MIC 2:11": {
+   "covers": [
+    "MIC.2.10-11"
+   ]
+  },
+  "MIC 3:5": {
+   "own": [
+    "MIC.3.5-7"
+   ],
+   "cited": [
+    "HAB.2.7"
+   ]
+  },
+  "1CO 2:13": {
+   "cited": [
+    "MIC.3.8",
+    "JHN.3.3",
+    "JHN.14.17",
+    "JHN.14.25-26",
+    "JHN.16.14",
+    "JHN.16.15"
+   ],
+   "own": [
+    "1CO.2.13"
+   ]
+  },
+  "ZEC 8:1": {
+   "cited": [
+    "MIC.4.1"
+   ]
+  },
+  "ZEC 8:2": {
+   "cited": [
+    "MIC.4.1",
+    "NAM.1.2.word.jealous"
+   ]
+  },
+  "MIC 5:9": {
+   "covers": [
+    "MIC.5.7-9"
+   ]
+  },
+  "MIC 5:10": {
+   "own": [
+    "MIC.5.10"
+   ]
+  },
+  "1KI 16:22": {
+   "cited": [
+    "MIC.6.16"
+   ]
+  },
+  "1KI 16:29": {
+   "cited": [
+    "MIC.6.16"
+   ]
+  },
+  "MIC 7:4": {
+   "covers": [
+    "MIC.7.3-4"
+   ]
+  },
+  "MIC 7:11": {
+   "own": [
+    "MIC.7.11-12"
+   ]
+  },
+  "MIC 7:12": {
+   "covers": [
+    "MIC.7.11-12"
+   ]
+  },
+  "MIC 7:15": {
+   "covers": [
+    "MIC.7.14-15"
+   ]
+  },
+  "MIC 7:16": {
+   "own": [
+    "MIC.7.16-17"
+   ]
+  },
+  "MIC 7:17": {
+   "covers": [
+    "MIC.7.16-17"
+   ]
+  },
+  "NAM 1:2": {
+   "own": [
+    "NAM.1.2.word.jealous",
+    "NAM.1.2"
+   ]
+  },
+  "1KI 19:13": {
+   "cited": [
+    "NAM.1.2.word.jealous",
+    "LUK.13.33"
+   ]
+  },
+  "1KI 19:14": {
+   "cited": [
+    "NAM.1.2.word.jealous",
+    "LUK.13.33"
+   ]
+  },
+  "MAL 1:1": {
+   "cited": [
+    "NAM.1.1"
+   ]
+  },
+  "NAM 1:3": {
+   "own": [
+    "NAM.1.3"
+   ]
+  },
+  "NAM 1:4": {
+   "own": [
+    "NAM.1.4"
+   ],
+   "cited": [
+    "LUK.8.24"
+   ]
+  },
+  "NAM 1:5": {
+   "own": [
+    "NAM.1.5-6"
+   ],
+   "cited": [
+    "HAB.3.6"
+   ]
+  },
+  "NAM 1:6": {
+   "covers": [
+    "NAM.1.5-6"
+   ]
+  },
+  "NAM 1:7": {
+   "own": [
+    "NAM.1.7"
+   ]
+  },
+  "NAM 1:8": {
+   "own": [
+    "NAM.1.8"
+   ]
+  },
+  "NAM 1:9": {
+   "own": [
+    "NAM.1.9-10"
+   ]
+  },
+  "NAM 1:10": {
+   "covers": [
+    "NAM.1.9-10"
+   ]
+  },
+  "NAM 1:12": {
+   "own": [
+    "NAM.1.12-13"
+   ]
+  },
+  "NAM 1:13": {
+   "covers": [
+    "NAM.1.12-13"
+   ]
+  },
+  "NAM 1:14": {
+   "own": [
+    "NAM.1.14"
+   ]
+  },
+  "NAM 3:13": {
+   "cited": [
+    "NAM.1.14"
+   ],
+   "covers": [
+    "NAM.3.1-19"
+   ]
+  },
+  "NAM 3:14": {
+   "cited": [
+    "NAM.1.14"
+   ],
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.14-15"
+   ]
+  },
+  "NAM 3:15": {
+   "cited": [
+    "NAM.1.14"
+   ],
+   "covers": [
+    "NAM.3.1-19",
+    "NAM.3.14-15"
+   ]
+  },
+  "NAM 2:1": {
+   "own": [
+    "NAM.2.1"
+   ]
+  },
+  "NAM 2:2": {
+   "own": [
+    "NAM.2.2"
+   ]
+  },
+  "NAM 2:3": {
+   "own": [
+    "NAM.2.3-13",
+    "NAM.2.3"
+   ]
+  },
+  "NAM 2:4": {
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.4"
+   ]
+  },
+  "NAM 2:5": {
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.5"
+   ]
+  },
+  "NAM 2:7": {
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.7-8"
+   ]
+  },
+  "NAM 2:8": {
+   "covers": [
+    "NAM.2.3-13",
+    "NAM.2.7-8"
+   ]
+  },
+  "NAM 2:9": {
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.9-10"
+   ]
+  },
+  "NAM 2:10": {
+   "covers": [
+    "NAM.2.3-13",
+    "NAM.2.9-10"
+   ]
+  },
+  "NAM 2:13": {
+   "covers": [
+    "NAM.2.3-13"
+   ],
+   "own": [
+    "NAM.2.13"
+   ],
+   "cited": [
+    "NAM.3.5"
+   ]
+  },
+  "NAM 3:5": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.5"
+   ]
+  },
+  "NAM 3:6": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.6-7"
+   ]
+  },
+  "NAM 3:7": {
+   "covers": [
+    "NAM.3.1-19",
+    "NAM.3.6-7"
+   ]
+  },
+  "NAM 3:9": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.9-10"
+   ]
+  },
+  "NAM 3:10": {
+   "covers": [
+    "NAM.3.1-19",
+    "NAM.3.9-10"
+   ]
+  },
+  "NAM 3:11": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.11"
+   ]
+  },
+  "NAM 3:12": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.12"
+   ]
+  },
+  "NAM 3:16": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.16-17"
+   ]
+  },
+  "NAM 3:17": {
+   "covers": [
+    "NAM.3.1-19",
+    "NAM.3.16-17"
+   ]
+  },
+  "NAM 3:18": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.18"
+   ]
+  },
+  "NAM 3:19": {
+   "covers": [
+    "NAM.3.1-19"
+   ],
+   "own": [
+    "NAM.3.19"
+   ]
+  },
+  "HAB 2:18": {
+   "own": [
+    "HAB.2.18.word.image",
+    "HAB.2.18"
+   ]
+  },
+  "HAB 2:19": {
+   "cited": [
+    "HAB.2.18.word.image"
+   ]
+  },
+  "HAB 1:2": {
+   "own": [
+    "HAB.1.2"
+   ]
+  },
+  "HAB 1:3": {
+   "own": [
+    "HAB.1.3"
+   ]
+  },
+  "HAB 1:4": {
+   "own": [
+    "HAB.1.4"
+   ]
+  },
+  "HAB 1:5": {
+   "own": [
+    "HAB.1.5"
+   ],
+   "cited": [
+    "HAB.2.1"
+   ]
+  },
+  "HAB 1:6": {
+   "own": [
+    "HAB.1.6"
+   ]
+  },
+  "HAB 1:7": {
+   "own": [
+    "HAB.1.7"
+   ]
+  },
+  "HAB 1:8": {
+   "own": [
+    "HAB.1.8"
+   ]
+  },
+  "HAB 1:9": {
+   "own": [
+    "HAB.1.9"
+   ]
+  },
+  "HAB 1:10": {
+   "own": [
+    "HAB.1.10"
+   ]
+  },
+  "HAB 2:1": {
+   "own": [
+    "HAB.2.1"
+   ]
+  },
+  "HAB 2:2": {
+   "own": [
+    "HAB.2.2"
+   ]
+  },
+  "HAB 2:3": {
+   "own": [
+    "HAB.2.3"
+   ]
+  },
+  "HAB 2:4": {
+   "own": [
+    "HAB.2.4"
+   ],
+   "cited": [
+    "GAL.3.11-12"
+   ]
+  },
+  "HAB 2:7": {
+   "own": [
+    "HAB.2.7"
+   ]
+  },
+  "HAB 2:9": {
+   "own": [
+    "HAB.2.9"
+   ]
+  },
+  "HAB 2:11": {
+   "own": [
+    "HAB.2.11"
+   ]
+  },
+  "HAB 2:12": {
+   "own": [
+    "HAB.2.12"
+   ]
+  },
+  "HAB 2:13": {
+   "own": [
+    "HAB.2.13"
+   ]
+  },
+  "HAB 2:14": {
+   "own": [
+    "HAB.2.14"
+   ]
+  },
+  "HAB 2:16": {
+   "own": [
+    "HAB.2.16"
+   ]
+  },
+  "REV 16:19": {
+   "cited": [
+    "HAB.2.16",
+    "MAT.24.7-8",
+    "REV.5.8",
+    "REV.17.1-2",
+    "REV.17.18",
+    "REV.18.2"
+   ],
+   "own": [
+    "REV.16.19"
+   ]
+  },
+  "HAB 3:8": {
+   "own": [
+    "HAB.3.8"
+   ]
+  },
+  "HAB 3:13": {
+   "own": [
+    "HAB.3.13"
+   ]
+  },
+  "HAB 3:19": {
+   "own": [
+    "HAB.3.19"
    ]
   },
   "ACT 13:6": {
@@ -561096,18 +565693,6 @@
     "REV.5.8",
     "REV.6.12-13",
     "REV.17.1-2"
-   ]
-  },
-  "REV 16:19": {
-   "cited": [
-    "MAT.24.7-8",
-    "REV.5.8",
-    "REV.17.1-2",
-    "REV.17.18",
-    "REV.18.2"
-   ],
-   "own": [
-    "REV.16.19"
    ]
   },
   "REV 16:20": {
@@ -573345,11 +577930,6 @@
     "LUK.10.41"
    ]
   },
-  "NAM 1:4": {
-   "cited": [
-    "LUK.8.24"
-   ]
-  },
   "LUK 8:25": {
    "own": [
     "LUK.8.25"
@@ -574550,11 +579130,6 @@
     "LUK.20.9"
    ]
   },
-  "MIC 7:2": {
-   "cited": [
-    "LUK.13.6"
-   ]
-  },
   "LUK 13:7": {
    "own": [
     "LUK.13.7"
@@ -574619,16 +579194,6 @@
    ],
    "cited": [
     "LUK.21.22"
-   ]
-  },
-  "1KI 19:13": {
-   "cited": [
-    "LUK.13.33"
-   ]
-  },
-  "1KI 19:14": {
-   "cited": [
-    "LUK.13.33"
    ]
   },
   "LUK 14:27": {
@@ -577488,18 +582053,6 @@
    ],
    "covers": [
     "1CO.2.9-12"
-   ]
-  },
-  "1CO 2:13": {
-   "cited": [
-    "JHN.3.3",
-    "JHN.14.17",
-    "JHN.14.25-26",
-    "JHN.16.14",
-    "JHN.16.15"
-   ],
-   "own": [
-    "1CO.2.13"
    ]
   },
   "1CO 2:14": {
@@ -590454,11 +595007,6 @@
    "cited": [
     "GAL.3.2",
     "1PE.1.23.word.word"
-   ]
-  },
-  "HAB 2:4": {
-   "cited": [
-    "GAL.3.11-12"
    ]
   },
   "GAL 4:1": {

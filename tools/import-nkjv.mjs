@@ -298,6 +298,7 @@ const PLACED = {
   'EZK 1343': 27,   // Tin: full width at the top, over 26:20 and the start of ch. 27; cites 27:12 (Tarshish's tin)
   'HOS 1419': 6,    // The Morning Dew: top of the left column (5:11–13); ch. 6 starts on the right; cites 6:4
   'JON 1463': 3,    // Nineveh: full width at the top, over 2:5–10 and the start of ch. 3 ("Jonah Preaches at Nineveh"); no Jonah verse cited
+  'MIC 1475': 1,    // Nations and Cities In Micah: map atop the page of ch. 6, no verse cited; its towns are those of 1:10–15 (user's choice, topic)
 };
 // Tables set in body-sized type whose fill has the culture notes' olive, so they read as a culture box and their
 // cells run together; the user chose to picture them like a chart: "<BOOK> <pdf page>". The 13 older ones (LEV 219,
