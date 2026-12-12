@@ -299,6 +299,7 @@ const PLACED = {
   'HOS 1419': 6,    // The Morning Dew: top of the left column (5:11–13); ch. 6 starts on the right; cites 6:4
   'JON 1463': 3,    // Nineveh: full width at the top, over 2:5–10 and the start of ch. 3 ("Jonah Preaches at Nineveh"); no Jonah verse cited
   'MIC 1475': 1,    // Nations and Cities In Micah: map atop the page of ch. 6, no verse cited; its towns are those of 1:10–15 (user's choice, topic)
+  'MAL 1525': 1,    // Blemished Sacrifices: full width at the bottom, under 1:12–2:5; no verse cited; the flawed offerings of 1:7–14 (user's choice, topic)
 };
 // Tables set in body-sized type whose fill has the culture notes' olive, so they read as a culture box and their
 // cells run together; the user chose to picture them like a chart: "<BOOK> <pdf page>". The 13 older ones (LEV 219,
@@ -330,11 +331,17 @@ const titleOf = P => {
   return ord && byName.get(ORDINAL[ord[1]] + name) || byName.get(name);
 };
 const bookPages = new Map();       // BOOK -> [pdf page index]
+// Pages printed between two books that belong with the next one, pictured under its chapter 1: the "Harmony of the
+// Gospels" (pdf pages 1534–1540, its own running header) after Malachi goes with Matthew (user's choice).
+const PREFACE = { MAT: [] };
 let current = null;
 for (let pn = 0; pn < doc.countPages(); pn++) {
   const page = doc.loadPage(pn), P = readPage(page);
   page.destroy();
   const t = titleOf(P);
+  if (P.lines.some(l => header(l) && /HARMONY OF THE GOSPELS/.test(l.text))) { PREFACE.MAT.push({ pn, P }); continue; }
+  // The title page of a Testament ("The NEW TESTAMENT", pdf page 1532) belongs to no book.
+  if (!t && P.lines.some(l => l.gotham && l.max > 30 && /TESTAMENT/i.test(l.text))) continue;
   if (t) current = t;
   if (P.lines.some(l => /^\s*CONCORDANCE/.test(l.text) && l.gotham)) break;
   // After Revelation come the articles ("Table of Monies, Weights, and Measures"): the first running header
@@ -699,6 +706,19 @@ for (const [book, pages] of bookPages) {
     const html = [...intro.parts, ...intro.side].map(p => p.h != null ? `<h3>${tidy(p.h)}</h3>` : `<p>${tidy(p.p.reduce(joinLine, ''))}</p>`).filter(s => !/^<(p|h3)><\/\1>$/.test(s)).join('');
     extra.intro = { id: `${book}.intro`, title: intro.title, ...(intro.sub && { sub: intro.sub }), html, ...(intro.figures.length && { figures: intro.figures }) };
     record(`${book}.intro`, { k: 'intro', title: intro.title, pdf: pages[0].pn + 1 });
+  }
+
+  // Pages printed before the book that go with it (PREFACE): each pictured whole, under chapter 1, after its own inserts.
+  for (const { pn, P } of PREFACE[book] || []) {
+    const pg = doc.loadPage(pn);
+    const wide = P.fills.filter(f => f.r[2] - f.r[0] > P.width * 0.5).map(f => f.r);
+    const r = wide.length ? wide.reduce(union) : [20, 40, P.width - 15, P.height - 15];
+    const title = 'Harmony of the Gospels';   // printed on the first page only; the others continue the table
+    const file = `${book}-${String(pn + 1).padStart(4, '0')}-1.jpg`;
+    const id = uid(`${book}.c1.chart.${slug(title)}`);
+    (extra.chapters[1] ||= []).push({ k: 'figure', src: `images/${file}`, ...renderClip(pg, [Math.max(r[0], 20), Math.max(r[1], 40), Math.min(r[2], P.width - 15), Math.min(r[3], P.height - 15)], 2.5, file), title, kind: 'chart', id });
+    pg.destroy();
+    record(id, { k: 'chart', title, chapter: 1, pdf: pn + 1, refs: [], text: '' });
   }
 
   if (!textOnly) {

@@ -24,6 +24,71 @@
   ]
  },
  "chapters": {
+  "1": [
+   {
+    "k": "figure",
+    "src": "images/MAT-1534-1.jpg",
+    "w": 956,
+    "h": 1493,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1535-1.jpg",
+    "w": 956,
+    "h": 1494,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~2"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1536-1.jpg",
+    "w": 956,
+    "h": 1496,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~3"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1537-1.jpg",
+    "w": 956,
+    "h": 1496,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~4"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1538-1.jpg",
+    "w": 956,
+    "h": 1490,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~5"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1539-1.jpg",
+    "w": 956,
+    "h": 1497,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~6"
+   },
+   {
+    "k": "figure",
+    "src": "images/MAT-1540-1.jpg",
+    "w": 956,
+    "h": 1376,
+    "title": "Harmony of the Gospels",
+    "kind": "chart",
+    "id": "MAT.c1.chart.harmony-of-the-gospels~7"
+   }
+  ],
   "2": [
    {
     "k": "box",
