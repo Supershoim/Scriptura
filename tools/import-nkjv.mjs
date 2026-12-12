@@ -297,12 +297,14 @@ const PLACED = {
   'JER 1252': 31,   // The New Covenant: full width at the bottom, under ch. 32:1–3; cites 31:34
   'EZK 1343': 27,   // Tin: full width at the top, over 26:20 and the start of ch. 27; cites 27:12 (Tarshish's tin)
   'HOS 1419': 6,    // The Morning Dew: top of the left column (5:11–13); ch. 6 starts on the right; cites 6:4
+  'JON 1463': 3,    // Nineveh: full width at the top, over 2:5–10 and the start of ch. 3 ("Jonah Preaches at Nineveh"); no Jonah verse cited
 };
 // Tables set in body-sized type whose fill has the culture notes' olive, so they read as a culture box and their
 // cells run together; the user chose to picture them like a chart: "<BOOK> <pdf page>". The 13 older ones (LEV 219,
 // JDG 436, ACT 1797, 2CO 1896…; no "Bible Times & Culture Notes" label either) stay text: they are translated.
 const PICTURED = new Set([
   'EZK 1360',       // The Visions of Ezekiel: Vision | Reference | Significance
+  'AMO 1447',       // Pagan Gods of Bible Times: Pagan God | Description | Reference (cells 7 pt, past the size test)
 ]);
 function insertChapter(start, starts, insert, P) {
   // The column is the one holding the box's centre: a right-column box often starts over the reference column, left of
@@ -463,7 +465,12 @@ for (const [book, pages] of bookPages) {
       // then passes it ("When God establishes a bind-", x 321, over "ing relationship", x 309: Hos., pdf page 1412),
       // and was read with the timeline. Such a line has, right under it, a line 4–20 pt further left.
       const indented = l => free.some(n => n.y > l.y && n.y - l.y < l.size * 1.6 && l.x0 - n.x0 > 4 && l.x0 - n.x0 < 20);
-      const side = free.filter(l => l.x0 > P.width * 0.68 && !indented(l)), main = free.filter(l => !side.includes(l));
+      // The timeline is printed on narrow white cards; where it stands further left (x 290 of 459, under 0.68: Amos,
+      // pdf page 1439) its lines were read into the outline beside it. A line on such a card is timeline wherever it is.
+      const paper = c => c.length === 4 ? c.every(v => v < 0.03) : c.every(v => v > 0.97);
+      const cards = P.fills.filter(f => paper(f.color) && f.r[2] - f.r[0] < P.width * 0.3);
+      const onCard = l => cards.some(f => l.x0 >= f.r[0] - 1 && l.x0 < f.r[2] && l.y > f.r[1] && l.y < f.r[3]);
+      const side = free.filter(l => l.x0 > P.width * 0.68 && !indented(l) || onCard(l)), main = free.filter(l => !side.includes(l));
       const margin = Math.min(...main.map(l => l.x0));
       for (const [list, parts] of [[main, intro.parts], [side, intro.side]]) {
         let prev = null;

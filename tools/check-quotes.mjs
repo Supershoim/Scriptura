@@ -17,11 +17,14 @@ const vdcc = JSON.parse(fs.readFileSync(path.join(root, 'data/translations/vdcc/
 const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const bible = ' ' + norm(Object.values(vdcc).flat(2).filter(Boolean).join(' ')) + ' ';
 const inVdcc = s => bible.includes(' ' + norm(s) + ' ');
+// A book of one chapter (Obadiah, Jude) labels its notes with the verse alone: "16 ", "5, 6 ".
+const book = b.replace(/\.book$/, '');
+const label = vdcc[book]?.length === 1 ? /^\s*\d+(?::\d+)?(?:\s*[–—,-]\s*\d+(?::\d+)?)*\.?\s*/ : /^\s*\d+:\d+(?:\s*[–—,-]\s*\d+(?::\d+)?)*\.?\s*/;
 const HEADINGS = /^(Ilustrare|Aplicație|Autorul|Data)\b/;
 const counts = { B: 0, Q: 0 }, listed = { B: 0, Q: 0 };
 for (const [key, { text }] of Object.entries(memory)) {
   for (const [, run] of text.matchAll(/<strong>(.*?)<\/strong>/g)) {
-    const words = run.replace(/<[^>]+>/g, '').replace(/^\s*\d+:\d+(?:\s*[–—,-]\s*\d+(?::\d+)?)*\.?\s*/, '').replace(/\s*…\s*/g, ' … ').trim();
+    const words = run.replace(/<[^>]+>/g, '').replace(label, '').replace(/\s*…\s*/g, ' … ').trim();
     if (!/\p{L}/u.test(words) || HEADINGS.test(words)) continue;
     counts.B++;
     // "a … b": each part must be VDCC text
