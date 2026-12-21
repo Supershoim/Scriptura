@@ -74,13 +74,20 @@
     "html": "<p>A synagogue service began with the recitation of the <em>Shema</em>, the first Hebrew word in the passage in Deut. 6:4–9. The speaker for the day then led the congregation in prayer as they stood facing Jerusalem with hands extended. At the close of the prayer the people said “Amen.” Before the service the leader of the synagogue took from the Torah ark the scrolls containing the lesson for the day and placed them on the lectern. The chosen speaker stood and read the lesson from the Law of Moses and the interpreter translated it verse by verse into Aramaic. Then the passage from the Prophets was read and translated. For the commentary or sermon, the speaker usually sat down (Luke 4:20). After the sermon, a priest, if one was present, pronounced a benediction and the people said “Amen.” If no priest was present, a closing prayer was offered.</p>"
    },
    {
-    "k": "figure",
-    "src": "images/LUK-1664-1.jpg",
-    "w": 957,
-    "h": 886,
+    "k": "box",
+    "kind": "article",
+    "id": "LUK.c4.article.capernaum-synagogue",
     "title": "Capernaum Synagogue",
-    "kind": "chart",
-    "id": "LUK.c4.chart.capernaum-synagogue"
+    "html": "<p>Capernaum was more than a seaside fishing village in the days of Jesus. It was the place that Jesus chose to be the center of His ministry to the entire region of Galilee, and it possessed ideal characteristics as a point of dissemination for the gospel.</p><p>There were good reasons for this. The town itself was named Kephar Nahum, “village of [perhaps the prophet] Nahum,” and was the centerpiece of a densely populated region having a bicultural flavor. On the one hand, there were numerous synagogues in Galilee (in addition to the one in Capernaum), where the ferment of Jewish religious life was profound. On the other hand, there was Hellenism, a pervasive culture already centuries old and potent in its paganism—a lifestyle that influenced manners, dress, architecture, and political institutions as well.</p><p>Archaeological work at Capernaum has revealed a section of the pavement of a first-century synagogue below the still-existing ruins of the fourth-century one on the site. A private house later made into a church and a place of pilgrimage has yielded some evidence that may link it to the site of Simon Peter’s house (Luke 4:38).</p>",
+    "figures": [
+     {
+      "k": "figure",
+      "src": "images/LUK-1664-1.jpg",
+      "w": 901,
+      "h": 716,
+      "credit": "© 2011 by Zondervan. All rights reserved."
+     }
+    ]
    }
   ],
   "6": [

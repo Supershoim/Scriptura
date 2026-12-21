@@ -89,7 +89,7 @@ function readPage(page) {
   for (const g of groups) lines.push(makeLine(g));
   // A fill is only what its clip lets through: the sea of a vector map is drawn far wider than the map
   // (Acts 21, pdf page 1814; Rev. 2, page 2107) and, unclipped, would cover the notes and verses beside it.
-  const fills = [], clips = [[-Infinity, -Infinity, Infinity, Infinity]];
+  const fills = [], strokes = [], clips = [[-Infinity, -Infinity, Infinity, Infinity]];
   const clip = r => { const c = clips.at(-1); clips.push([Math.max(c[0], r[0]), Math.max(c[1], r[1]), Math.min(c[2], r[2]), Math.min(c[3], r[3])]); };
   const keep = () => clips.push(clips.at(-1));
   // A soft mask is a clip too: what is drawn after endMask shows only inside its area, until the popClip that ends
@@ -103,6 +103,12 @@ function readPage(page) {
       const r = [Math.max(b[0], c[0]), Math.max(b[1], c[1]), Math.min(b[2], c[2]), Math.min(b[3], c[3])];
       if (r[2] > r[0] && r[3] > r[1] && (r[2] - r[0]) * (r[3] - r[1]) > 400) fills.push({ r, color: color.map(v => +v.toFixed(2)) });
     },
+    strokePath(p, stroke, ctm) {
+      if (masks.length) return;
+      const b = pathBounds(p, ctm), c = clips.at(-1);
+      const r = [Math.max(b[0], c[0]), Math.max(b[1], c[1]), Math.min(b[2], c[2]), Math.min(b[3], c[3])];
+      if (r[2] - r[0] > 100 && r[3] - r[1] > 40) strokes.push(r);
+    },
     clipPath(p, evenOdd, ctm) { clip(pathBounds(p, ctm)); },
     clipStrokePath(p, stroke, ctm) { clip(pathBounds(p, ctm)); },
     clipImageMask(image, m) { const xs = [m[4], m[0] + m[4], m[2] + m[4], m[0] + m[2] + m[4]], ys = [m[5], m[1] + m[5], m[3] + m[5], m[1] + m[3] + m[5]]; clip([Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]); },
@@ -112,7 +118,7 @@ function readPage(page) {
     popClip() { if (clips.length > 1) clips.pop(); }
   }), mupdf.Matrix.identity);
   const [, , width, height] = page.getBounds();
-  return { lines: lines.filter(l => l.text.trim()), images, fills, width, height };
+  return { lines: lines.filter(l => l.text.trim()), images, fills, strokes, width, height };
 }
 
 function makeLine(chars) {
@@ -149,17 +155,25 @@ function charsHtml(chars) {
 
 // Joins a line to the text before it. A soft hyphen (U+00AD) at the end joins without a space; a word cut by a
 // real hyphen is put back together unless the hyphenated form is the one printed elsewhere ("Beer-sheba").
+// The line can end in a space after its hyphen ("Jebu- " / "sites", Gen. 15:21; "Obed- " / "Edom", 2 Sam. 6:12): it
+// was joined with a space, in 61 places. A capital after the hyphen keeps it ("Obed-Edom", "Tiglath-Pileser"); a
+// suspended hyphen before a short word keeps its space ("the mid- to late fifteenth century", Ex. 2:8).
 function joinLine(text, next) {
   next = next.trimStart();
   if (!text) return next;
   if (!next) return text;
   if (/\u00AD(<\/\w+>)?$/.test(text)) return text.replace(/\u00AD(<\/\w+>)?$/, '$1') + next;
-  const m = text.match(/([A-Za-z’']+)-(<\/\w+>)?$/);
-  const right = next.replace(/^<\w+>/, '').match(/^[a-z’']+/);
+  const m = text.match(/([A-Za-z’']+)-(<\/\w+>)?\s*$/);
+  const right = next.replace(/^<\w+>/, '').match(/^[A-Za-z’']+/);
   if (m && right) {
     const whole = (m[1] + right[0]).toLowerCase(), hyphened = (m[1] + '-' + right[0]).toLowerCase();
-    const keep = words.has(hyphened) && !words.has(whole);
-    return text.replace(/-(<\/\w+>)?$/, (_, tag) => (keep ? '-' : '') + (tag || '')) + next;
+    const bare = text.replace(/\s+$/, '');
+    if (/^[A-Z]/.test(right[0])) return bare + next;
+    if (/^(to|and|or|through)$/.test(right[0]) && !words.has(whole) && !words.has(hyphened)) return bare + ' ' + next;
+    // with a space after it the hyphen is the word's own unless only the joined word is printed elsewhere
+    // ("thirty- " / "seventh", Jer. 52:31; "fortune- " / "telling", Acts 16:16)
+    const keep = bare !== text ? !(words.has(whole) && !words.has(hyphened)) : words.has(hyphened) && !words.has(whole);
+    return bare.replace(/-(<\/\w+>)?$/, (_, tag) => (keep ? '-' : '') + (tag || '')) + next;
   }
   if (/[–—](<\/\w+>)?$/.test(text)) return text + next;
   return text.replace(/\s+$/, '') + ' ' + next;
@@ -167,8 +181,16 @@ function joinLine(text, next) {
 // The opening quote of a poetry line hangs in the margin, a tab before the word ("\u201C\tEntreat"): no space is kept.
 // Control characters are spacing in the PDF (a backspace before each "Selah" in Psalms, pdf page 873); \u0001\u2013\u0003
 // are this importer's own markers (a reference letter's position, a verse number, a chapter number) and stay.
-const tidy = s => s.replace(/\u00AD/g, '').replace(/[\u0004-\u0008\u000B\u000C\u000E-\u001F]/g, ' ').replace(/([\u201C\u2018(])\s+(?=\p{L})/gu, '$1').replace(/\s+/g, ' ').replace(/([–—])\s+(\d)/g, '$1$2').replace(/\s+([,;:.!?)\]])/g, '$1')
-  .replace(/<(strong|em)>(\s*)<\/\1>/g, '$2').replace(/<\/(strong|em)>(\s*)<\1>/g, '$2').replace(/ {2,}/g, ' ').replace(/ ([,;:.!?)\]])/g, '$1').trim();
+// A hyphen and a space inside one line ("Jebu- sites", Gen. 15:21; "man- drakes", Gen. 30:15; "God- With-Us",
+// Is. 8:8; 17 books): the printed word is the joined one when only it is printed elsewhere, else the hyphened one; a
+// suspended hyphen before a short word stays ("the mid- to late fifteenth century", Ex. 2:8). Figures: "Gen. 22:14- 16".
+const mend = s => s.replace(/(\d)- (?=\d)/g, '$1-').replace(/([A-Za-z’']+)- (?=([A-Za-z’']+))/g, (all, a, b) => {
+  if (/^(to|and|or|nor|through)$/.test(b)) return all;
+  const whole = (a + b).toLowerCase(), hyphened = (a + '-' + b).toLowerCase();
+  return /^[a-z]/.test(b) && words.has(whole) && !words.has(hyphened) ? a : a + '-';
+});
+const tidy = s => mend(s.replace(/\u00AD/g, '').replace(/[\u0004-\u0008\u000B\u000C\u000E-\u001F]/g, ' ').replace(/([\u201C\u2018(])\s+(?=\p{L})/gu, '$1').replace(/\s+/g, ' ').replace(/([–—])\s+(\d)/g, '$1$2').replace(/\s+([,;:.!?)\]])/g, '$1')
+  .replace(/<(strong|em)>(\s*)<\/\1>/g, '$2').replace(/<\/(strong|em)>(\s*)<\1>/g, '$2').replace(/ {2,}/g, ' ').replace(/ ([,;:.!?)\]])/g, '$1').trim());
 const plain = html => html.replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const slug = s => plain(s).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 
@@ -212,26 +234,53 @@ function parseLabel(s, single = false) {
 
 // ---------- Figures ----------
 
-// noText: the text of the page is left out. A cut-out photo in a culture box ("Tin", Ezek. 27, pdf page 1343) has an
-// irregular edge, and its rectangle took in the ends of the box's lines and caption ("used", "than", "fied"); that
-// text is already the box's own HTML and caption. The clips are still passed on, so that popClip stays paired.
+// The rectangles of the lines printed on a page that are not an insert's own: left out of its picture.
+const lineBox = l => [l.x0 - 0.5, l.top - 0.5, l.x1 + 0.5, l.y + 0.5];
+const notOwn = (P, x) => P.lines.filter(l => l.insert !== x).map(lineBox);
+
+// skip: the text of the page left out of the picture. true: all of it. A cut-out photo in a culture box ("Tin",
+// Ezek. 27, pdf page 1343) has an irregular edge, and its rectangle took in the ends of the box's lines and caption
+// ("used", "than", "fied"); that text is already the box's own HTML and caption. A list of rectangles: the glyphs
+// printed in them (the lines that are not the picture's own). A photo in a book introduction stands in the column of
+// its text, and its rectangle took in the ends of the lines beside it (Gen., pdf page 37: "will for them. H",
+// "sinfulness from"); a map keeps its labels. The clips are still passed on, so that popClip stays paired.
 const DEVICE_CALLS = ['fillPath', 'strokePath', 'clipPath', 'clipStrokePath', 'clipText', 'clipStrokeText', 'ignoreText', 'fillShade', 'fillImage', 'fillImageMask',
   'clipImageMask', 'popClip', 'beginMask', 'endMask', 'beginGroup', 'endGroup', 'beginTile', 'endTile', 'beginLayer', 'endLayer'];
-function renderClip(page, rect, scale, file, noText = false) {
+function renderClip(page, rect, scale, file, skip = null) {
   const box = [Math.floor(rect[0] * scale), Math.floor(rect[1] * scale), Math.ceil(rect[2] * scale), Math.ceil(rect[3] * scale)];
   const pix = new mupdf.Pixmap(mupdf.ColorSpace.DeviceRGB, box, false);
   pix.clear(255);
   const draw = new mupdf.DrawDevice(mupdf.Matrix.scale(scale, scale), pix);
-  const dev = noText ? new mupdf.Device(Object.fromEntries(DEVICE_CALLS.map(m => [m, (...a) => draw[m](...a)]))) : draw;
+  skip = Array.isArray(skip) ? skip.filter(r => overlaps(r, rect)) : skip;
+  let dev = draw;
+  if (skip === true || skip?.length) {
+    const calls = Object.fromEntries(DEVICE_CALLS.map(m => [m, (...a) => draw[m](...a)]));
+    if (skip !== true) {
+      // The text without the glyphs whose origin is in a skipped line; null when none is left.
+      const keep = (text, m) => {
+        const out = new mupdf.Text();
+        let all = 0, kept = 0;
+        text.walk({ showGlyph(font, trm, gid, uni, wmode) {
+          all++;
+          const x = m[0] * trm[4] + m[2] * trm[5] + m[4], y = m[1] * trm[4] + m[3] * trm[5] + m[5];
+          if (!skip.some(r => inside(r, x, y, 0.5))) { out.showGlyph(font, trm, gid, uni, wmode); kept++; }
+        } });
+        return kept === all ? text : kept ? out : null;
+      };
+      calls.fillText = (text, m, ...a) => { const t = keep(text, m); if (t) draw.fillText(t, m, ...a); };
+      calls.strokeText = (text, st, m, ...a) => { const t = keep(text, m); if (t) draw.strokeText(t, st, m, ...a); };
+    }
+    dev = new mupdf.Device(calls);
+  }
   page.run(dev, mupdf.Matrix.identity);
   dev.close();
-  if (noText) draw.close();
+  if (dev !== draw) draw.close();
   if (!textOnly) fs.writeFileSync(path.join(imageDir, file), pix.asJPEG(80));
   return { w: box[2] - box[0], h: box[3] - box[1] };
 }
 
 // The inserts of a page: coloured boxes (culture notes, word studies, charts) and images (maps, pictures).
-function inserts(P) {
+function inserts(P, intro = false) {
   const list = [];
   // A tinted block holding only reference-column text is the column itself, run on beside its narrow strip
   // when the page is full (Rom. 1, pdf page 1831), not a chart.
@@ -244,7 +293,8 @@ function inserts(P) {
     // A fill running far off the page is clipped artwork, not a box (Rev. 2, pdf page 2107: x from -162, over vv. 8-10);
     // the articles bleed only a few points past the edge.
     if (f.r[0] < -20 || f.r[2] > P.width + 20) continue;
-    if (w < 100 || h < 40 || area(f.r) > P.width * P.height * 0.7 || f.color.every(v => v < 0.03) || f.color.every(v => v > 0.97) || near(f.color, STRIP) && (w < 120 || h < 60 || refsOnly(f.r))) continue;
+    // An article can fill most of the page ("The Signs of Jesus in the Gospel of John", John 9, pdf page 1741: 76%).
+    if (w < 100 || h < 40 || area(f.r) > P.width * P.height * (near(f.color, ARTICLE) ? 0.9 : 0.7) || f.color.every(v => v < 0.03) || f.color.every(v => v > 0.97) || near(f.color, STRIP) && (w < 120 || h < 60 || refsOnly(f.r))) continue;
     list.push({ kind: near(f.color, CULTURE) ? 'culture' : near(f.color, WORD) ? 'word' : near(f.color, ARTICLE) ? 'article' : 'chart', r: f.r });
   }
   // A chart drawn as stacked bands of one width: the thin ones (a header row, a line of introduction) join the box
@@ -262,15 +312,28 @@ function inserts(P) {
   for (const r of P.images) if ((r[2] - r[0]) * (r[3] - r[1]) > 2500 && r[3] - r[1] > 30) list.push({ kind: 'figure', r: [...r] });
   for (const bar of P.fills.filter(f => near(f.color, BAR, 0.05))) {
     const i = list.findIndex(x => overlaps(x.r, bar.r, 2));
-    if (i >= 0) list[i].r = union(list[i].r, bar.r);
+    if (i < 0) continue;
+    const x = list[i];
+    // An article in a white frame under the bar ("Capernaum Synagogue", Luke 4, pdf page 1664; "Roman Damascus", Acts 9,
+    // page 1790): a picture, then two columns of text (8.2 and 7.3 pt) that the picture's rectangle runs over. Read
+    // as a picture, the text was lost but for the lines cut in the picture. Prose lines, not a map's labels, make it one.
+    const frame = x.kind === 'figure' && P.strokes.find(s => Math.abs(s[0] - bar.r[0]) < 2 && Math.abs(s[2] - bar.r[2]) < 2 && s[1] >= bar.r[1] - 2 && s[1] <= bar.r[3] + 2 && s[3] > x.r[3] + 20);
+    const prose = frame ? P.lines.filter(l => inside(frame, (l.x0 + l.x1) / 2, (l.top + l.y) / 2) && !l.gotham && !l.es && l.size >= 7 && l.size < 8.6 && l.text.trim().length > 25) : [];
+    // (in an introduction the box is pictured whole, its text beside the map: "Corinth in the Time of Paul", pdf page 1862)
+    const top = Math.min(...prose.map(l => l.top));
+    if (!intro && prose.length >= 3 && top > bar.r[3] + 100) {
+      Object.assign(x, { kind: 'article', framed: true, pics: [[x.r[0], bar.r[3], x.r[2], Math.min(x.r[3], top - 2)]], r: union(union(x.r, bar.r), frame) });
+    } else x.r = union(x.r, bar.r);
   }
   // Overlapping inserts become one: a picture inside a box stays a picture of that box.
   for (let merged = true; merged;) {
     merged = false;
     outer: for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
       if (!overlaps(list[i].r, list[j].r, 1)) continue;
-      const [keep, drop] = list[i].kind === 'figure' ? [list[j], list[i]] : [list[i], list[j]];
-      if (drop.kind === 'figure' && keep.kind !== 'figure') keep.pics = [...keep.pics || [], drop.r];
+      // (a framed article takes in the tinted areas of its picture: Luke 4, pdf page 1664)
+      const [keep, drop] = list[j].framed || list[i].kind === 'figure' && !list[i].framed ? [list[j], list[i]] : [list[i], list[j]];
+      // (the pictures laid over a framed article's picture are part of it)
+      if (drop.kind === 'figure' && keep.kind !== 'figure' && !(keep.framed && keep.pics.some(p => overlaps(p, drop.r)))) keep.pics = [...keep.pics || [], drop.r];
       keep.r = union(keep.r, drop.r);
       list.splice(list.indexOf(drop), 1);
       merged = true;
@@ -413,7 +476,7 @@ for (const [book, pages] of bookPages) {
     // the introduction hold the sarcophagus of Ahiram); there each picture is a figure of its own, except the title
     // banner at the top edge of the page.
     const ins = isIntro
-      ? inserts(P).flatMap(x => x.kind === 'figure' ? [x] : (x.pics || [])
+      ? inserts(P, true).flatMap(x => x.kind === 'figure' ? [x] : (x.pics || [])
         // a picture lying inside another is part of it (label plates on the plan of Philippi, pdf page 1938)
         .filter((r, i, all) => r[1] > 60 && !all.some((o, j) => j !== i && o[0] <= r[0] + 2 && o[1] <= r[1] + 2 && o[2] >= r[2] - 2 && o[3] >= r[3] - 2 && (o[2] - o[0]) * (o[3] - o[1]) > (r[2] - r[0]) * (r[3] - r[1])))
         .map(r => ({ kind: 'figure', r: [...r], lines: [], caption: [], credit: [] })))
@@ -553,6 +616,16 @@ for (const [book, pages] of bookPages) {
         for (let i = 0; i < l.chars.length; i++) {
           const ch = l.chars[i];
           if (ch.c === 'C' && /^CHAPTER\s*\d/.test(l.chars.slice(i, i + 10).map(c => c.c).join(''))) { entry = null; i += 6; continue; }
+          // A small capital of an italic gloss ("Lit. hand with which the LORD", Ex. 14:31) is as small and italic as a
+          // letter that opens an entry: after a capital or another small capital it is the word's ("ORD"). Read as
+          // letters, "o", "r", "d" opened empty entries that took the place of the real ones (20 verses) and the gloss
+          // ended in "the L" (44).
+          const before = l.chars[i - 1];
+          if (ch.size < 5 && /[a-z]/.test(ch.c) && before && (before.sc || /[A-Z]/.test(before.c) && before.size >= 5)) {
+            ch.sc = true;
+            if (entry) entry.text += ch.c.toUpperCase();
+            continue;
+          }
           if (ch.size < 5 && ch.italic && /[a-z0-9]/.test(ch.c)) {
             entry = { m: ch.c, text: '' };
             ((entries[pn] ||= {})[ch.c] ||= []).push(entry);
@@ -577,9 +650,23 @@ for (const [book, pages] of bookPages) {
         note?.lines.push([]);
         for (let i = 0; i < l.chars.length; i++) {
           const ch = l.chars[i];
+          // Each psalm's introduction opens with "Psalm 2," in the labels' blue (pdf page 871): a note on the whole psalm.
+          // It was read as the end of the note before it (the last verse of the psalm before), Psalm 1's was lost.
+          const psalmIntro = book === 'PSA' && ch.blue && ch.bold && ch.c === 'P' && !l.chars[i - 1]?.blue && l.chars.slice(i, i + 12).map(c => c.c).join('').match(/^Psalms? (\d+)/);
+          if (psalmIntro) {
+            push();
+            note = { ref: `Psalm ${psalmIntro[1]}`, from: `${psalmIntro[1]}:1`, to: 'psalm', pn, page: printed, lines: [[]] };
+            noteList.push(note);
+            run.push(...l.chars.slice(i, i + psalmIntro[0].length));
+            i += psalmIntro[0].length - 1;
+            continue;
+          }
           if (ch.blue && ch.bold && /\d/.test(ch.c) && !l.chars[i - 1]?.blue) {
             let j = i; while (l.chars[j] && (l.chars[j].blue || l.chars[j].c === ' ' && l.chars[j + 1]?.blue)) j++;
-            const label = parseLabel(l.chars.slice(i, j).map(c => c.c).join(''), ONE_CHAPTER.has(book));
+            // The headword can be blue too ("1 Vision,", Obad. 1, pdf page 1455): the label is its figures.
+            let label = parseLabel(l.chars.slice(i, j).map(c => c.c).join(''), ONE_CHAPTER.has(book));
+            const figures = !label && l.chars.slice(i, j).map(c => c.c).join('').match(/^[\d:,–—\s-]*\d/);
+            if (figures && (label = parseLabel(figures[0], ONE_CHAPTER.has(book)))) j = i + figures[0].length;
             if (label) {
               push();
               note = { ...label, pn, page: printed, lines: [[]] };
@@ -606,7 +693,7 @@ for (const [book, pages] of bookPages) {
       // The picture then takes the title in, as the charts that print it inside their box do.
       if (titleLine && !titleLine.insert) { titleLine.insert = x; x.r = union(x.r, [x.r[0], titleLine.top - 4, x.r[2], x.r[1]]); }
       const label = sorted.find(l => l.gotham && !l.bold && l.white);
-      const body = sorted.filter(l => l !== titleLine && l !== label && !l.gotham && l.size >= 7 && l.size < 8.2);
+      const body = sorted.filter(l => l !== titleLine && l !== label && !l.gotham && l.size >= 7 && l.size < (x.framed ? 8.6 : 8.2) && !(x.framed && (x.pics || []).some(r => inside(r, (l.x0 + l.x1) / 2, (l.top + l.y) / 2))));
       // A title on two lines ("A Chronology of the Second Year" / "of the Exodus", Num. 10): the lines of the same
       // style right under it; not a dating line ("c. a.d. 46–48 (Acts 13:4—14:28)" under a map's title, Acts 14).
       const titleLines = titleLine ? [titleLine] : [];
@@ -619,7 +706,7 @@ for (const [book, pages] of bookPages) {
       const paras = [];
       let prev = null;
       for (const l of body) {
-        if (!paras.length || prev && l.col === prev.col && l.x0 - prev.x0 > 6 && l.x0 - prev.x0 < 20) paras.push('');
+        if (!paras.length || prev && l.col === prev.col && l.x0 - prev.x0 > 6 && l.x0 - prev.x0 < 20 || x.framed && prev && Math.abs(l.size - prev.size) > 0.5) paras.push('');
         paras[paras.length - 1] = joinLine(paras.at(-1), charsHtml(l.chars));
         prev = l;
       }
@@ -628,7 +715,7 @@ for (const [book, pages] of bookPages) {
       const allText = tidy(sorted.map(l => l.text).reduce(joinLine, ''));
       if (isIntro) {
         const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`;
-        intro.figures.push({ k: 'figure', ...(title && { title }), src: `images/${file}`, ...renderClip(page, x.r, 2.5, file), ...(caption && { caption }), ...(credit && { credit }) });
+        intro.figures.push({ k: 'figure', ...(title && { title }), src: `images/${file}`, ...renderClip(page, x.r, 2.5, file, notOwn(P, x)), ...(caption && { caption }), ...(credit && { credit }) });
         continue;
       }
       if (x.kind === 'word' && title) {
@@ -646,7 +733,7 @@ for (const [book, pages] of bookPages) {
       const kind = x.kind === 'word' || table ? 'chart' : x.kind;
       const atc = PLACED[`${book} ${pn + 1}`] ?? insertChapter(startChapter, starts, x, P);
       const id = uid(`${book}.c${atc}.${kind}.${slug(title || caption || 'insert')}`);
-      const clip = (r, more = {}, noText = false) => { const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`; return { k: 'figure', src: `images/${file}`, ...renderClip(page, r, 2.5, file, noText), ...more }; };
+      const clip = (r, more = {}, skip = notOwn(P, x)) => { const file = `${book}-${String(pn + 1).padStart(4, '0')}-${++n}.jpg`; return { k: 'figure', src: `images/${file}`, ...renderClip(page, r, 2.5, file, skip), ...more }; };
       let item;
       if ((kind === 'culture' || kind === 'article') && html) {
         // The text of the box, and its pictures with the captions printed inside the box.
@@ -654,8 +741,10 @@ for (const [book, pages] of bookPages) {
         // The photo credit printed in the box (Esprit 6 pt: "Todd Bolen/www.BiblePlaces.com", 1 Cor. 9, pdf page 1874):
         // the picture is drawn without text, so it goes with the first picture, as a figure's credit does.
         const credit = tidy(sorted.filter(l => l.es && !l.gotham && l.size < 6.6).map(l => l.text).reduce(joinLine, ''));
-        const pics = (x.pics || []).map((r, i) => clip(r, i === 0 ? { ...(inner && { caption: inner }), ...(credit && { credit }) } : {}, true));
-        item = { k: 'box', kind, id, title, ...(label && { label: tidy(label.text) }), html, ...(pics.length && { figures: pics }) };
+        const pics = (x.pics || []).map((r, i) => clip(r, i === 0 ? { ...(inner && { caption: inner }), ...(credit && { credit }) } : {}, x.framed ? body.map(lineBox) : true));
+        // A footnote under the box's text ("1 Walter Ferguson, Living Animals of the Bible …", "Goats", Lev. 15, pdf page 223), 6 pt.
+        const notes = sorted.filter(l => !l.gotham && !l.es && l.size < 6.6 && l.size > 5).reduce((list, l) => { if (/^\s*\d+\s+\p{Lu}/u.test(l.text) || !list.length) list.push(''); list[list.length - 1] = joinLine(list.at(-1), charsHtml(l.chars)); return list; }, []).filter(t => /^\s*\d+\s+\p{Lu}/u.test(plain(t)));
+        item = { k: 'box', kind, id, title, ...(label && { label: tidy(label.text) }), html: html + notes.map(t => `<p>${tidy(t)}</p>`).join(''), ...(pics.length && { figures: pics }) };
       } else item = { ...clip(x.r, { ...(title && { title }), ...(caption && { caption }), ...(credit && { credit }) }), kind, id };
       (extra.chapters[atc] ||= []).push(item);
       record(id, { k: kind, title: title || plain(caption).slice(0, 80), chapter: atc, pdf: pn + 1, page: printed, refs: cites(allText + ' ' + plain(caption), book), text: allText.slice(0, 400) });
@@ -666,6 +755,7 @@ for (const [book, pages] of bookPages) {
   // Notes, now that every verse is known: HTML, headwords found in their verses, the verses they cite.
   const verseText = cv => { const [c, v] = cv.split(':').map(Number); return verses[c - 1]?.[v - 1]; };
   for (const nt of noteList) {
+    if (nt.to === 'psalm') nt.to = `${nt.from.split(':')[0]}:${verses[+nt.from.split(':')[0] - 1]?.length || 1}`;
     const html = `<p>${tidy(nt.lines.map(charsHtml).reduce(joinLine, ''))}</p>`;
     const id = uid(`${book}.${nt.from.replace(':', '.')}${nt.to !== nt.from ? '-' + (nt.to.split(':')[0] === nt.from.split(':')[0] ? nt.to.split(':')[1] : nt.to.replace(':', '.')) : ''}`);
     const lemmas = [...html.matchAll(/<strong>([^<]+?)<\/strong>/g)].map(m => m[1].replace(/^[\d:–—, -]+(?=\D)/, '').replace(/\s+/g, ' ').trim().replace(/[:,;.]$/, ''))

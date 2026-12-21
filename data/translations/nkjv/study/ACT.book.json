@@ -104,13 +104,20 @@
   ],
   "9": [
    {
-    "k": "figure",
-    "src": "images/ACT-1790-1.jpg",
-    "w": 957,
-    "h": 686,
+    "k": "box",
+    "kind": "article",
+    "id": "ACT.c9.article.roman-damascus",
     "title": "Roman Damascus",
-    "kind": "figure",
-    "id": "ACT.c9.figure.roman-damascus"
+    "html": "<p>Damascus represented much more to Saul, the strict Pharisee, than any other stop on his campaign of repression. It was the hub of a vast commercial network with far-flung lines of caravan trade reaching into north Syria, Mesopotamia, Anatolia, Persia, and Arabia. If the new “Way” of Christianity flourished in Damascus, it would quickly reach all these places. From the viewpoint of the Sanhedrin and of Saul, the archpersecutor, it had to be stopped in Damascus.</p><p>The dominant political figure at the time of Paul’s escape from Damascus (2 Cor. 11:32, 33) was Aretas IV, king of the Nabateans (9 b.c.–a.d. 40), though normally the Decapolis cities were attached to the province of Syria and were thus under the influence of Rome.</p><p>The city itself was a veritable oasis, situated in a plain watered by the biblical rivers Abana and Pharpar. Roman architecture overlaid the Hellenistic town plan with a great temple to Jupiter and a mile-long colonnaded street, the “Straight Street” of Acts 9:11. The city gates and a section of the town wall may still be seen today, as well as the lengthy bazaar that runs along the line of the ancient street.</p>",
+    "figures": [
+     {
+      "k": "figure",
+      "src": "images/ACT-1790-1.jpg",
+      "w": 901,
+      "h": 559,
+      "credit": "© 2011 by Zondervan. All rights reserved."
+     }
+    ]
    }
   ],
   "13": [
