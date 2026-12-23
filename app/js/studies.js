@@ -180,6 +180,8 @@ function watchToc() {
   heads.forEach(h => tocObserver.observe(h));
 }
 
+const SVG = 'http://www.w3.org/2000/svg';
+
 function find(term) {
   const doc = $('studyDoc');
   doc.innerHTML = doc.dataset.raw ?? doc.innerHTML;
@@ -192,11 +194,13 @@ function find(term) {
     const text = node.nodeValue, n = norm(text);
     let i = n.indexOf(t);
     if (i < 0 || n.length !== text.length) continue;
+    const svg = node.parentNode.namespaceURI === SVG;   // an HTML <mark> is not drawn inside an SVG text
     const frag = document.createDocumentFragment();
     let last = 0;
     while (i > -1) {
       frag.append(text.slice(last, i));
-      const m = document.createElement('mark');
+      const m = svg ? document.createElementNS(SVG, 'tspan') : document.createElement('mark');
+      if (svg) m.setAttribute('class', 'find-hit');
       m.textContent = text.slice(i, i + t.length);
       frag.append(m);
       count++;
@@ -207,7 +211,7 @@ function find(term) {
     node.replaceWith(frag);
   }
   $('studyFindCount').textContent = count ? plural(count, 'potrivire', 'potriviri') : 'nicio potrivire';
-  doc.querySelector('mark')?.scrollIntoView({ block: 'center' });
+  doc.querySelector('mark, .find-hit')?.scrollIntoView({ block: 'center' });
   watchToc();
 }
 

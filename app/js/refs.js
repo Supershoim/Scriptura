@@ -25,10 +25,16 @@ function bookFor(text) {
 
 const chaptersOf = b => books[bookIndex.get(b)]?.chapters || 0;
 
-function button(ref, text) {
-  const el = document.createElement('button');
-  el.type = 'button';
-  el.className = 'ref-link';
+const SVG = 'http://www.w3.org/2000/svg';
+
+// Inside an SVG text an HTML button is not drawn, so there the trigger is a <tspan>.
+function trigger(ref, text, inSvg) {
+  const el = inSvg ? document.createElementNS(SVG, 'tspan') : document.createElement('button');
+  if (inSvg) {
+    el.setAttribute('role', 'button');
+    el.setAttribute('tabindex', '0');
+  } else el.type = 'button';
+  el.setAttribute('class', 'ref-link');
   el.dataset.ref = ref;
   el.setAttribute('aria-haspopup', 'dialog');
   el.setAttribute('aria-expanded', 'false');
@@ -87,10 +93,11 @@ function linkText(root, skip, find) {
   for (const node of textNodes(root, skip)) {
     const text = node.nodeValue, found = find(text);
     if (!found.length) continue;
+    const inSvg = node.parentNode.namespaceURI === SVG;
     const frag = document.createDocumentFragment();
     let last = 0;
     for (const { start, end, ref } of found) {
-      frag.append(text.slice(last, start), button(ref, text.slice(start, end)));
+      frag.append(text.slice(last, start), trigger(ref, text.slice(start, end), inSvg));
       last = end;
     }
     frag.append(text.slice(last));
@@ -98,8 +105,9 @@ function linkText(root, skip, find) {
   }
 }
 
-const linkReferences = (root, defaultBook) => linkText(root, 'a, code, pre, .ref-link', text => findReferences(text, defaultBook));
-const linkVerses = (root, book, c) => linkText(root, 'a, code, pre, .ref-link, h1, h2, h3', text => findVerses(text, book, c));
+const SKIP = 'a, code, pre, .ref-link, svg title, svg desc';
+const linkReferences = (root, defaultBook) => linkText(root, SKIP, text => findReferences(text, defaultBook));
+const linkVerses = (root, book, c) => linkText(root, SKIP + ', h1, h2, h3', text => findVerses(text, book, c));
 
 export function linkStudy(root, study) {
   linkReferences(root, study.b);
