@@ -321,17 +321,21 @@ button.chc { padding: 0; }
 .doc th, .doc td { overflow-wrap: break-word; }
 .doc th { background: var(--head); font-weight: 600; }
 .doc tr:last-child td { border-bottom: 0; }
-/* Study blocks written as HTML in the .md: chapter intros and key-verse cards (verse | meaning, translations). */
+/* Study blocks written as HTML in the .md: chapter intros and key-verse cards (verse on top; below it meaning, translations, divergence). */
 .doc .intro { margin: .8em 0 1em; padding: 12px 18px; background: var(--card-bg); border-radius: 10px; font: 15px/1.6 var(--sans); }
-.doc .kcard { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin: 1em 0 1.2em; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--paper); }
-.doc .kc-l { padding: 16px 22px; background: var(--card-bg); }
+.doc .kcard { margin: 1em 0 1.2em; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--paper); }
+.doc .kc-l { padding: 14px 20px; background: var(--card-bg); }
 .doc .kc-k { display: block; margin-bottom: 8px; font: 600 12px/1.4 var(--sans); letter-spacing: .06em; text-transform: uppercase; color: var(--card-k); }
 .doc .kc-k .ref-link { text-transform: none; }
 .doc .kc-v b { font: 700 .85em var(--sans); color: var(--vnum); }
 .doc .kcard dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 10px 14px; align-content: start; margin: 0; padding: 16px 20px; font: 14px/1.6 var(--sans); }
 .doc .kcard dt { color: var(--muted); font-weight: 500; }
 .doc .kcard dd { margin: 0; }
-@media (max-width: 640px) { .doc .kcard { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) {
+  .doc .kc-l { padding: 14px 16px; }
+  .doc .kcard dl { display: block; padding: 4px 16px 14px; }
+  .doc .kcard dt { margin-top: 10px; font: 600 12px/1.4 var(--sans); }
+}
 /* Chapter map: a blockquote holding a numbered list with sub-lists (title, italic thesis, questions › points,
    references in `code`). Drawn as a numbered timeline; the study text stays as written. */
 .doc blockquote:has(> ol > li > ul) { padding: 18px 24px 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); }
