@@ -119,6 +119,9 @@ main { min-width: 0; padding: 18px 28px 30px; padding-bottom: max(30px, env(safe
 .vtext.missing { font: italic 12px/1.6 var(--sans); color: var(--muted); padding-top: 2px; }
 .inline-num { font: 10px var(--sans); color: var(--gold); margin-right: 3px; }
 mark { background: var(--highlight); color: inherit; border-radius: 2px; padding: 0 1px; }
+/* Passages taken from sermons carry an inline light blue; the dark theme needs a dark one under its light text. */
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) mark[style*="#e6f3ff"] { background: #1f4259 !important; } }
+:root[data-theme="dark"] mark[style*="#e6f3ff"] { background: #1f4259 !important; }
 .find-hit { fill: var(--ink); paint-order: stroke; stroke: var(--highlight); stroke-width: 5px; stroke-linejoin: round; }
 .note { margin: 0 .15em; font: max(10px, calc(var(--font) * .58))/1.4 var(--sans); color: var(--muted); user-select: none; -webkit-user-select: none; }
 .ref-link { font: inherit; color: var(--green); border: 0; border-radius: 3px; padding: 0 1px; background: transparent; text-decoration: underline dotted; text-underline-offset: 2px; text-align: left; }
