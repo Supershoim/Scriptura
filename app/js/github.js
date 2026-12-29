@@ -17,7 +17,8 @@ export const fromBase64 = s => new TextDecoder().decode(Uint8Array.from(atob(s.r
 
 export async function gh(path, init = {}) {
   const { repo, token } = github();
-  return fetch(`https://api.github.com/repos/${repo}/${path}`, {
+  // No slash after the repository when path is empty: GitHub answers that address without CORS headers ("Failed to fetch").
+  return fetch(`https://api.github.com/repos/${repo}${path && '/' + path}`, {
     cache: 'no-store', ...init,
     headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, 'X-GitHub-Api-Version': '2022-11-28' }
   });
