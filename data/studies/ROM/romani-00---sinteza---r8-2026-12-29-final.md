@@ -1,4 +1,4 @@
-# Romani, sinteza epistolei — „Din El, prin El și pentru El”
+# Romani, sinteza epistolei: Din El, prin El și pentru El
 
 > **Teză:** Evanghelia este vestea bună că Dumnezeu îl iartă și îl declară drept pe oricine se încrede în Isus Hristos (1:16-17). Avem cu toții nevoie de această veste, pentru că suntem vinovați înaintea lui Dumnezeu, oricât de religioși am fi. Hristos a murit în locul nostru, iar cine crede în El începe o viață nouă, în care Duhul Sfânt îl călăuzește și îl păstrează până la capăt. Dumnezeu Își ține promisiunile făcute lui Israel și adună oameni din toate popoarele într-o singură familie. Cine înțelege câtă bunătate i-a arătat Dumnezeu trăiește spre slava Lui și îi primește cu dragoste pe ceilalți credincioși, chiar dacă sunt diferiți de el (12:1; 15:7).
 
