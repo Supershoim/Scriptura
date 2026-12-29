@@ -1,4 +1,4 @@
-# **Romani 11 — „Dumnezeu n-a lepădat pe poporul Său”**
+# **Romani 11 — Dumnezeu n-a lepădat pe poporul Său**
 
 | Teză: Dumnezeu rămâne credincios poporului Său chiar și atunci când Israel respinge Evanghelia (11:1-2). Ca în vremea lui Ilie, și acum El Își păstrează în Israel o rămășiță aleasă prin har, iar prin împietrirea celorlalți, deschide ușa mântuirii pentru neamuri. Împietrirea lui Israel este parțială și temporară: ea durează până va intra numărul deplin al neamurilor, iar apoi „tot Israelul va fi mântuit”, adică Israel ca popor se va întoarce la Hristos. Un plan atât de profund, în care Dumnezeu i-a închis pe toți în neascultare ca să Se îndure de ei (11:32), stârnește uimirea omului care începe să înțeleagă această taină și îl conduce într-o stare de închinare (11:33-36). |
 | :---- |

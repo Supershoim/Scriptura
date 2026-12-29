@@ -1,33 +1,37 @@
-import { $, esc, norm, store, toast, copyText } from './util.js';
+import { $, esc, norm, icon, store, toast, copyText, animate, slideIn } from './util.js';
 import * as data from './data.js';
 import { books, bookIndex, key, parseKey } from './data.js';
 import { parseReference, search, approximate, warmFuzzy } from './search.js';
 import { cellHtml } from './render.js';
 import { setupNotes, hideNote, repositionNote } from './notes.js';
 import { setupTips, hideTip } from './tips.js';
-import { setupStudies, showStudies, focusStudySearch, cardTip, studyHash } from './studies.js';
+import { setupStudies, showStudies, cardTip, studyHash } from './studies.js';
 import { setGo, setupPanel, closePanel } from './vizcore.js';
 import { setupEditor } from './editor.js';
-import { setupLock } from './lock.js';
+import { setupLock, isAuthor, onAuthorChange } from './lock.js';
 import * as catalog from './catalog.js';
 import { linkStudy } from './refs.js';
-import { setupComments } from './comments.js';
+import { setupComments, openComments } from './comments.js';
 import { setupImport, openImport } from './importer.js';
 import { setupFootnotes, markRows } from './footnotes.js';
-import { setupStudyNotes, bookExtras, extrasHtml } from './studynotes.js';
+import { setupStudyNotes, bookExtras } from './studynotes.js';
+import { setupInserts, showInserts, openInsert, closeInsert, insertOpen } from './inserts.js';
+import { setupIntroduction, showIntroduction } from './introduction.js';
 
 const PAGE = 50, FONT_DEFAULT = 19;
 const state = {
   b: 'JHN', c: 3, v: 0, end: 0,
-  view: 'read',               // 'read' | 'search' | 'sumar' | 'info' (the pages of the study Bible)
+  view: 'read',               // 'read' | 'search' | 'sumar' (the introduction of the book)
+  sheet: '',                  // the open sheet of the introduction
   results: null,              // { keys, terms, whole, query, page }
   visible: [],                // translation ids in column order
   layout: store.get('layout', 'auto'),
   font: store.get('font', FONT_DEFAULT),
   theme: store.get('theme', 'auto'),
   tab: 'all',
+  openBook: 'JHN',           // the book whose chapters are open in the list
   mode: 'bible',             // 'bible' | 'studies'
-  footnotes: { studies: true, comments: true, notes: true, ...store.get('footnotes', {}) }   // what follows each verse
+  footnotes: { refs: true, studies: true, comments: true, notes: true, ...store.get('footnotes', {}) }   // printed references in the text, and what follows each verse
 };
 
 const book = id => books[bookIndex.get(id)];
@@ -49,15 +53,20 @@ function setFont(size) {
   repositionNote();
 }
 
-const THEMES = ['auto', 'light', 'dark'], THEME_LABEL = { auto: 'Tema: după sistem', light: 'Tema: luminoasă', dark: 'Tema: întunecată' };
+const THEMES = ['auto', 'light', 'dark'];
 function setTheme(theme) {
   state.theme = THEMES.includes(theme) ? theme : 'auto';
   if (state.theme === 'auto') delete document.documentElement.dataset.theme;
   else document.documentElement.dataset.theme = state.theme;
-  $('theme').title = THEME_LABEL[state.theme];
-  $('theme').setAttribute('aria-label', THEME_LABEL[state.theme] + '. Schimbă tema');
+  document.querySelectorAll('[data-theme-set]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.themeSet === state.theme)));
+  paintBrowserBar();
   store.set('theme', state.theme);
 }
+// The browser's own bar (phones, the installed app) takes the colour of the top bar.
+function paintBrowserBar() {
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim();
+}
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paintBrowserBar);
 
 // ---------- Layout ----------
 
@@ -67,24 +76,45 @@ function applyLayout() {
   const stacked = state.layout === 'stacked' || (state.layout === 'auto' && n > 1 && el.clientWidth / n < 290);
   el.classList.toggle('stacked', stacked);
   el.classList.toggle('single', n === 1);
+  $('bibleView').dataset.n = n;   // the width of the reader
+  document.querySelectorAll('[data-layout-set]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.layoutSet === state.layout)));
 }
 new ResizeObserver(() => applyLayout()).observe($('columns'));
 
 // ---------- Navigation lists ----------
 
+const studied = (b, c) => catalog.studiedChapters(b).has(c);
+const chapterButtons = (b, attrs) => Array.from({ length: b.chapters }, (_, i) => i + 1).map(c => {
+  const here = b.id === state.b && c === state.c, has = studied(b.id, c);
+  return `<button type="button" ${attrs(c)} class="${here ? 'active' : ''}${has ? ' has-study' : ''}"${here ? ' aria-current="page"' : ''} aria-label="${esc(b.name)} ${c}${has ? ', are studiu' : ''}">${c}</button>`;
+}).join('');
+
+// The books; the open one shows its chapters, so any chapter is two clicks away.
 function bookList() {
-  const filter = norm($('bookFilter').value.trim());
+  const filter = norm($('bookFilter').value.trim()), focused = document.activeElement?.closest?.('#booklist [data-book]')?.dataset.book;
   $('booklist').innerHTML = books
     .filter(b => (state.tab === 'all' || b.testament === state.tab) && (!filter || norm(b.name).includes(filter) || b.aliases.some(a => a.startsWith(filter))))
-    .map(b => `<button type="button" data-book="${b.id}" class="${b.id === state.b ? 'active' : ''}"${b.id === state.b ? ' aria-current="page"' : ''}>${esc(b.name)}<span>${b.chapters}</span></button>`)
-    .join('');
+    .map(b => {
+      const open = b.id === state.openBook && b.chapters > 1;
+      return `<button type="button" data-book="${b.id}" class="${b.id === state.b ? 'active' : ''}"${b.chapters > 1 ? ` aria-expanded="${open}"` : ''}>${esc(b.name)}<span>${b.chapters}</span></button>` +
+        (open ? `<div class="chapters" role="group" aria-label="Capitolele din ${esc(b.name)}">${chapterButtons(b, c => `data-chapter="${c}" data-of="${b.id}"`)}</div>` : '');
+    }).join('');
+  if (focused) $('booklist').querySelector(`[data-book="${focused}"]`)?.focus({ preventScroll: true });
+}
+
+// Brings the open book into view, moving only the list (scrollIntoView could also move the page).
+function revealBook() {
+  const side = $('booklist').closest('.sidebar'), el = $('booklist').querySelector(`[data-book="${state.openBook}"]`);
+  if (!el || !side.clientHeight) return;
+  const top = el.getBoundingClientRect().top - side.getBoundingClientRect().top, head = side.querySelector('.sidetop').offsetHeight;
+  if (top < head || top > side.clientHeight - 160) side.scrollTop += top - head - 60;
 }
 
 function pickerBooks() {
   $('pickerTitle').textContent = 'Alege cartea';
   $('pickerBack').hidden = true;
   const group = (t, label) => `<h3>${label}</h3><div class="grid books">` + books.filter(b => b.testament === t)
-    .map(b => `<button type="button" data-pick-book="${b.id}" class="${b.id === state.b ? 'active' : ''}">${esc(b.name)}</button>`).join('') + '</div>';
+    .map(b => `<button type="button" data-pick-book="${b.id}" class="${b.id === state.b ? 'active' : ''}" aria-label="${esc(b.name)}"><span class="long">${esc(b.name)}</span><span class="short">${esc(b.abbr || b.name)}</span></button>`).join('') + '</div>';
   $('pickerBody').innerHTML = group('ot', 'Vechiul Testament') + group('nt', 'Noul Testament');
 }
 
@@ -92,8 +122,8 @@ function pickerChapters(id) {
   const b = book(id);
   $('pickerTitle').textContent = b.name;
   $('pickerBack').hidden = false;
-  $('pickerBody').innerHTML = '<div class="grid chapters">' + Array.from({ length: b.chapters }, (_, i) =>
-    `<button type="button" data-pick-chapter="${i + 1}" data-book-id="${id}" class="${id === state.b && i + 1 === state.c ? 'active' : ''}">${i + 1}</button>`).join('') + '</div>';
+  $('pickerBody').innerHTML = `<div class="grid chapters">${chapterButtons(b, c => `data-pick-chapter="${c}" data-book-id="${id}"`)}</div>` +
+    (catalog.studiedChapters(id).size ? '<p class="study-key">capitolul are studiu</p>' : '');
 }
 
 function openPicker() {
@@ -106,9 +136,9 @@ function openPicker() {
 
 function headHtml() {
   return '<div class="colhead">' + shown().map(t =>
-    `<div class="head" style="--accent:${esc(t.meta.color || '#4f6b3a')}"><span class="badge" aria-hidden="true">${esc(t.meta.abbreviation.slice(0, 1))}</span>` +
+    `<div class="head" style="--accent:${esc(t.meta.color || '')}">` +
     `<div class="head-text"><strong>${esc(t.meta.abbreviation)}</strong><small>${esc(t.meta.description || t.meta.name)}</small></div>` +
-    (state.view === 'read' ? `<button type="button" class="head-copy" data-copy="${t.id}" aria-label="Copiază capitolul în ${esc(t.meta.abbreviation)}">Copiază</button>` : '') +
+    (state.view === 'read' ? `<button type="button" class="head-copy icon" data-copy="${t.id}" title="Copiază capitolul în ${esc(t.meta.abbreviation)}" aria-label="Copiază capitolul în ${esc(t.meta.abbreviation)}">${icon('copy')}</button>` : '') +
     '</div>').join('') + '</div>';
 }
 
@@ -116,7 +146,7 @@ function rowHtml(canon, searchInfo) {
   const { b, c, v } = parseKey(canon);
   const selected = state.view === 'read' && state.v && v >= state.v && v <= (state.end || state.v);
   const score = searchInfo?.approx?.get(canon);
-  const ref = searchInfo ? `<div class="resultref"><button type="button" data-open="${canon}">${esc(book(b).name)} ${c}:${v}</button>${score ? `<span class="match" title="Cât de aproape e versetul de căutare">potrivire ${Math.round(score * 100)}%</span>` : ''}<span>Deschide în capitol ↗</span></div>` : '';
+  const ref = searchInfo ? `<div class="resultref"><button type="button" data-open="${canon}">${esc(book(b).name)} ${c}:${v}</button>${score ? `<span class="match" title="Cât de aproape e versetul de căutare">potrivire ${Math.round(score * 100)}%</span>` : ''}</div>` : '';
   return `<article class="row${selected ? ' selected' : ''}" id="v-${b}-${c}-${v}" data-k="${canon}">${ref}${shown().map(t => cellHtml(t, canon, searchInfo)).join('')}</article>`;
 }
 
@@ -124,7 +154,7 @@ function rowHtml(canon, searchInfo) {
 function studyLinks() {
   const list = [...catalog.forChapter(state.b, state.c), ...catalog.studies.filter(s => s.b === state.b && s.c === 0)];
   $('studyLink').innerHTML = list.map(s =>
-    `<a href="${studyHash(s)}" data-tipcard="${s.id}"><span class="eyebrow">${s.c ? 'Studiu' : 'Privire de ansamblu'}</span>${esc(s.title)}</a>`).join('');
+    `<a href="${studyHash(s)}" data-tipcard="${s.id}">${icon('study')}<span>${s.c ? 'Studiu: ' : ''}${esc(s.title)}</span></a>`).join('');
   $('studyLink').hidden = !list.length;
 }
 
@@ -132,46 +162,80 @@ function setStatus(text) {
   $('meta').textContent = text;
 }
 
-function updateTitle(eyebrow, title, clickable) {
-  $('eyebrow').textContent = eyebrow;
-  $('title').textContent = title + (clickable ? ' ▾' : '');
-  $('title').disabled = !clickable;
+// The heading of the page. In the chapter the number is set apart (rubric red, as in old Bibles).
+function updateTitle(html, chapter = false) {
+  $('title').innerHTML = html;
+  $('reader').classList.toggle('other', !chapter);
+  $('chapterNow').textContent = book(state.b).chapters > 1 ? `${book(state.b).name} ${state.c}` : book(state.b).name;
+}
+
+const toTop = () => scrollTo(0, 0);
+
+// A new chapter comes in from the side it lies on, and the colon of the logo beats.
+let chapterAt = null;
+function turnPage() {
+  const at = bookIndex.get(state.b) * 1000 + state.c, from = chapterAt;
+  chapterAt = at;
+  if (from === null || from === at) return;
+  const side = at > from ? 1 : -1;
+  slideIn($('columns'), 36 * side, 0);
+  slideIn(document.querySelector('.chapnum'), 0, 22 * side, { duration: 420 });
+  document.querySelectorAll('.colon').forEach((dot, i) => animate(dot, [{ scale: 1 }, { scale: 1.6 }, { scale: 1 }], { delay: i % 2 * 110, easing: 'ease-out' }));
 }
 
 function renderRead(scroll = true) {
   const b = book(state.b), translations = shown();
   const rows = data.chapterRows(translations, state.b, state.c);
-  updateTitle((b.testament === 'ot' ? 'Vechiul Testament' : 'Noul Testament') + ' · ' + b.name, `${b.name} ${state.c}`, true);
-  setStatus(`${rows.length} versete · ${translations.map(t => t.meta.abbreviation).join(' · ')}`);
+  updateTitle(`${esc(b.name)} <span class="chapnum">${state.c}</span>`, true);
+  setStatus(`${rows.length} versete`);
   const messages = data.notices(translations, state.b, state.c);
   $('notice').innerHTML = messages.map(esc).join('<br>');
   $('notice').hidden = !messages.length;
   studyLinks();
+  if (!insertOpen(state.b, state.c)) closeInsert(false);
   extrasLinks();
   $('columns').innerHTML = headHtml() + rows.map(v => rowHtml(key(state.b, state.c, v))).join('');
   markRows($('columns'), state.footnotes);
   $('pagination').hidden = true;
   $('back').hidden = true;
-  $('copyAll').hidden = $('share').hidden = $('prev').hidden = $('next').hidden = false;
+  $('copyAll').hidden = $('share').hidden = $('addStudy').hidden = false;
   $('prev').disabled = state.b === books[0].id && state.c === 1;
   $('next').disabled = state.b === books.at(-1).id && state.c === books.at(-1).chapters;
+  chapterEnd();
   applyLayout();
   bookList();
+  revealBook();
+  turnPage();
   if (scroll) {
     const target = state.v && $(`v-${state.b}-${state.c}-${state.v}`);
     if (target) requestAnimationFrame(() => target.scrollIntoView({ block: 'center' }));
-    else document.querySelector('.reader').scrollIntoView({ block: 'start' });
+    else toTop();
   }
+}
+
+// After the last verse: the neighbouring chapters, by name.
+function neighbour(delta) {
+  let i = bookIndex.get(state.b), c = state.c + delta;
+  if (c < 1) c = books[--i]?.chapters;
+  else if (c > books[i].chapters) { i++; c = 1; }
+  return books[i] ? { b: books[i], c } : null;
+}
+function chapterEnd() {
+  const link = (n, delta) => n ? `<button type="button" data-move="${delta}">${delta < 0 ? icon('prev') : ''}${esc(n.b.name)} ${n.c}${delta > 0 ? icon('next') : ''}</button>` : '';
+  $('chapterEnd').innerHTML = link(neighbour(-1), -1) + link(neighbour(1), 1);
+  $('chapterEnd').hidden = false;
 }
 
 function renderResults() {
   const r = state.results, total = r.keys.length, start = r.page * PAGE;
   const slice = r.keys.slice(start, start + PAGE);
-  updateTitle('Căutare · ' + $('searchIn').selectedOptions[0].textContent, `Rezultate pentru „${r.query}”`, false);
+  updateTitle(`Rezultate pentru „${esc(r.query)}”`);
+  const where = `${$('searchIn').selectedOptions[0].textContent}, ${$('scope').selectedOptions[0].textContent}`;
   setStatus(r.approx
-    ? `${r.exact ? `${r.exact.toLocaleString('ro-RO')} potriviri exacte` : 'Nicio potrivire exactă'} · ${total} potriviri apropiate${total ? ` · ${start + 1}–${Math.min(start + PAGE, total)}` : ''} · ${r.ms} ms`
-    : `${total.toLocaleString('ro-RO')} versete găsite${total ? ` · ${start + 1}–${Math.min(start + PAGE, total)}` : ''} · ${r.ms} ms`);
-  $('notice').hidden = $('studyLink').hidden = true;
+    ? `${r.exact ? `${r.exact.toLocaleString('ro-RO')} potriviri exacte` : 'Nicio potrivire exactă'} · ${total} potriviri apropiate${total ? ` (${start + 1}–${Math.min(start + PAGE, total)})` : ''} · ${where}`
+    : `${total.toLocaleString('ro-RO')} versete găsite${total ? ` (${start + 1}–${Math.min(start + PAGE, total)})` : ''} · ${where}`);
+  $('notice').hidden = $('studyLink').hidden = $('bookExtras').hidden = $('inserts').hidden = $('chapterEnd').hidden = true;
+  closeInsert(false);
   // Approximate matches are shown apart, ordered by score; exact results offer them on request.
   const bar = r.approx
     ? `<div class="approx-bar"><strong>Potriviri apropiate</strong> ordonate după cât de aproape sunt de „${esc(r.query)}”: aceleași cuvinte sau rădăcini, altă ordine, o greșeală de tipar.${r.exact ? ' <button type="button" data-exact>Înapoi la potrivirile exacte</button>' : ''}</div>`
@@ -181,55 +245,68 @@ function renderResults() {
     : '<div class="empty"><strong>Niciun verset găsit</strong>Nici potriviri apropiate. Încearcă alte cuvinte sau extinde căutarea la toată Biblia.</div>';
   markRows($('columns'), state.footnotes);
   $('back').hidden = false;
-  $('copyAll').hidden = $('share').hidden = $('prev').hidden = $('next').hidden = true;
+  $('copyAll').hidden = $('share').hidden = $('addStudy').hidden = true;
   const pages = Math.ceil(total / PAGE);
   $('pagination').hidden = pages <= 1;
-  $('pagination').innerHTML = `<button type="button" data-page="-1"${r.page === 0 ? ' disabled' : ''}>← Înapoi</button><span>${r.page + 1} / ${Math.max(1, pages)}</span><button type="button" data-page="1"${r.page + 1 >= pages ? ' disabled' : ''}>Mai departe →</button>`;
+  $('pagination').innerHTML = `<button type="button" data-page="-1"${r.page === 0 ? ' disabled' : ''}>Înapoi</button><span>Pagina ${r.page + 1} din ${Math.max(1, pages)}</span><button type="button" data-page="1"${r.page + 1 >= pages ? ' disabled' : ''}>Mai departe</button>`;
   applyLayout();
 }
 
-// "Sumar" (the book introduction) and "Informații suplimentare" (the inserts of the chapter) from the study
-// Bible, shown under the title when the book or the chapter has them.
+// The introduction of the book ("sumar" in the address) and the inserts of the chapter, from the study Bible, shown under
+// the title when the book or the chapter has them.
+const reading = (b, c) => state.mode === 'bible' && state.view === 'read' && state.b === b && state.c === c;
 async function extrasLinks() {
   const { b, c } = state, list = await bookExtras(b);
-  if (state.b !== b || state.c !== c) return;
-  const summary = list.some(x => x.intro), extra = list.some(x => x.chapters?.[c]?.length);
-  Object.assign($('summaryLink'), { href: `#/${b}/sumar`, hidden: !summary });
-  Object.assign($('extraLink'), { href: `#/${b}/${c}/info`, hidden: !extra });
-  $('bookExtras').hidden = !summary && !extra;
+  if (!reading(b, c)) return;
+  $('bookExtras').hidden = !list.some(x => x.intro);
+  $('summaryLink').href = `#/${b}/sumar`;
+  await showInserts(b, c, () => reading(b, c));
 }
 
-async function renderExtras() {
-  const b = book(state.b), summary = state.view === 'sumar', { c } = state;
-  updateTitle(summary ? 'Sumar · introducerea cărții' : 'Informații suplimentare · articole, hărți, tabele', summary ? b.name : `${b.name} ${c}`, false);
-  $('notice').hidden = $('studyLink').hidden = $('bookExtras').hidden = $('pagination').hidden = true;
-  $('back').hidden = false;
-  $('copyAll').hidden = $('share').hidden = $('prev').hidden = $('next').hidden = true;
-  const list = await bookExtras(state.b);
-  if (state.view !== (summary ? 'sumar' : 'info') || state.c !== c) return;
-  const html = extrasHtml(list, summary ? 0 : c);
-  setStatus(list.map(x => x.meta.name).join(' · ') || 'Biblia de studiu');
-  $('columns').innerHTML = html || `<div class="empty"><strong>Nimic aici</strong>${summary ? 'Cartea nu are încă o introducere importată.' : 'Capitolul nu are articole, hărți sau tabele în Biblia de studiu.'}</div>`;
-  document.querySelector('.reader').scrollIntoView({ block: 'start' });
+async function renderIntroduction() {
+  const { b, c } = state;
+  closeInsert(false);
+  updateTitle(`${esc(book(b).name)}: introducere`);
+  $('reader').classList.add('intro');
+  $('notice').hidden = $('studyLink').hidden = $('bookExtras').hidden = $('inserts').hidden = $('pagination').hidden = $('chapterEnd').hidden = true;
+  $('back').hidden = $('copyAll').hidden = $('share').hidden = $('addStudy').hidden = true;
+  setStatus('');
+  bookList();
+  revealBook();
+  const still = () => state.view === 'sumar' && state.b === b;
+  const onSheet = id => { state.sheet = id; shownHash = `#/${b}/sumar/${id}`; history.replaceState(null, '', shownHash); };
+  if (await showIntroduction($('columns'), { b, c, sheet: state.sheet, onSheet, still })) toTop();
 }
 
 function render(scroll) {
   hideNote();
-  if (state.view === 'sumar' || state.view === 'info') renderExtras();
+  $('reader').classList.remove('intro');
+  if (state.view === 'sumar') renderIntroduction();
   else if (state.view === 'search' && state.results) renderResults(); else renderRead(scroll);
+  verseBar();
 }
 
 // ---------- Routing ----------
 
+// Where each section was left, so that going to a study and back returns to the same line.
+const left = {};
+let shownHash = '', undone = false;   // undone: the step back that closing an insert takes, already on the page
+
 function setMode(mode) {
+  const changed = mode !== state.mode;
+  if (changed) { left[state.mode] = { hash: shownHash, y: scrollY }; scrollTo(0, 0); }
   state.mode = mode;
+  document.body.dataset.section = mode;
+  closeOverlays();
   $('bibleView').hidden = mode !== 'bible';
   $('studiesView').hidden = mode !== 'studies';
   document.querySelectorAll('[data-mode]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+  if (changed) slideIn($(mode === 'bible' ? 'bibleView' : 'studiesView').querySelector('main'), 0, 12);
   store.set('mode', mode);
   hideNote();
   hideTip();
-  if (mode === 'bible') closePanel();
+  if (mode === 'bible') closePanel(); else closeInsert(false);
+  verseBar();
 }
 
 // Pushes a new address (so Back returns here) and shows it.
@@ -238,6 +315,14 @@ function go(hash) {
 }
 
 async function route() {
+  if (undone) { undone = false; shownHash = location.hash; return; }
+  const before = state.mode;
+  await showRoute();
+  shownHash = location.hash;
+  if (state.mode !== before && left[state.mode]?.hash === shownHash) scrollTo(0, left[state.mode].y);
+}
+
+async function showRoute() {
   if (location.hash.startsWith('#/studii')) {
     setMode('studies');
     await showStudies(location.hash.slice('#/studii'.length));
@@ -245,30 +330,45 @@ async function route() {
   }
   const r = readHash();
   if (state.mode !== 'bible') { setMode('bible'); if (!r) { read(state.b, state.c, state.v, state.end); return; } }
-  if (r?.page) showExtras(r.b, r.c, r.page);
+  if (r?.page === 'info') await showInsert(r.b, r.c, r.i);
+  else if (r?.page) showIntro(r.b, r.sheet);
+  // Back from an open insert: the chapter is still there.
+  else if (r && insertOpen(r.b, r.c) && reading(r.b, r.c) && r.v === state.v && r.end === state.end) closeInsert();
   else if (r) read(r.b, r.c, r.v, r.end);
 }
 
-function showExtras(b, c, page) {
-  state.b = b;
-  state.c = Math.max(1, Math.min(book(b).chapters, c));
-  state.v = state.end = 0;
-  state.view = page;
+function showIntro(b, sheet) {
+  if (state.b !== b) Object.assign(state, { b, c: 1 });
+  Object.assign(state, { openBook: b, v: 0, end: 0, view: 'sumar', sheet });
   store.set('last', { b, c: state.c, v: 0 });
   render(true);
+}
+
+// The chapter with its insert i open. from: the picture on the page that is left (a card of the introduction).
+async function showInsert(b, c, i, from = null) {
+  c = Math.max(1, Math.min(book(b).chapters, c));
+  const page = reading(b, c) ? null : () => {
+    Object.assign(state, { b, c, openBook: b, v: 0, end: 0, view: 'read' });
+    store.set('last', { b, c, v: 0 });
+    render(true);
+  };
+  await openInsert(b, c, i, { from, before: page });
 }
 
 function writeHash() {
   const hash = `#/${state.b}/${state.c}${state.v ? '/' + state.v + (state.end > state.v ? '-' + state.end : '') : ''}`;
   if (location.hash !== hash) history.replaceState(null, '', hash);
+  shownHash = hash;
   store.set('last', { b: state.b, c: state.c, v: state.v });
 }
 
 function readHash() {
   let m = location.hash.match(/^#\/([1-3A-Z]{3})\/(\d+)(?:\/(\d+)(?:-(\d+))?)?$/);
   if (m && bookIndex.has(m[1])) return { b: m[1], c: +m[2], v: +m[3] || 0, end: +m[4] || +m[3] || 0 };
-  m = location.hash.match(/^#\/([1-3A-Z]{3})\/(?:(\d+)\/)?(sumar|info)$/);   // the pages of the study Bible
-  if (m && bookIndex.has(m[1])) return { b: m[1], c: +m[2] || 1, page: m[3] };
+  m = location.hash.match(/^#\/([1-3A-Z]{3})\/sumar(?:\/([a-z-]+))?$/);   // the introduction of the book, at a sheet
+  if (m && bookIndex.has(m[1])) return { b: m[1], c: 0, page: 'sumar', sheet: m[2] || '' };
+  m = location.hash.match(/^#\/([1-3A-Z]{3})\/(\d+)\/info(?:\/(\d+))?$/);   // the chapter with an insert open
+  if (m && bookIndex.has(m[1])) return { b: m[1], c: +m[2], page: 'info', i: Math.max(1, +m[3] || 1) - 1 };
   m = location.hash.match(/^#(\d+)\/(\d+)(?:\/(\d+))?$/); // links from the previous app: #43/3/16
   if (m && books[+m[1] - 1]) return { b: books[+m[1] - 1].id, c: +m[2], v: +m[3] || 0, end: +m[3] || 0 };
   return null;
@@ -277,7 +377,7 @@ function readHash() {
 function read(b, c, v = 0, end = v) {
   const target = book(b);
   if (!target) return;
-  state.b = b;
+  state.b = state.openBook = b;
   state.c = Math.max(1, Math.min(target.chapters, c));
   state.v = v;
   state.end = end;
@@ -288,15 +388,77 @@ function read(b, c, v = 0, end = v) {
 }
 
 function move(delta) {
-  let i = bookIndex.get(state.b), c = state.c + delta;
-  if (c < 1) { if (--i < 0) return; c = books[i].chapters; }
-  if (c > books[i].chapters) { if (++i >= books.length) return; c = 1; }
-  read(books[i].id, c);
+  const n = neighbour(delta);
+  if (n) read(n.b.id, n.c);
+}
+
+// ---------- The marked verse ----------
+
+const verseRef = () => `${book(state.b).name} ${state.c}:${state.v}${state.end > state.v ? '-' + state.end : ''}`;
+
+function verseBar() {
+  const on = state.mode === 'bible' && state.view === 'read' && state.v > 0;
+  $('verseBar').hidden = !on;
+  if (!on) return;
+  $('verseRef').textContent = verseRef();
+  $('verseComment').hidden = !isAuthor() || !state.footnotes.comments;
+}
+
+// Marks a verse, or with `extend` (Shift + click) the passage from the marked verse to this one. The same verse again unmarks it.
+function markVerse(v, extend = false) {
+  if (extend && state.v) { const from = state.v; state.v = Math.min(from, v); state.end = Math.max(from, v); }
+  else state.v = state.end = state.v === v && state.end === v ? 0 : v;
+  document.querySelectorAll('#columns .row').forEach(r => { const n = parseKey(r.dataset.k).v; r.classList.toggle('selected', !!state.v && n >= state.v && n <= state.end); });
+  writeHash();
+  verseBar();
+}
+
+// The marked verses in every displayed translation, with the reference: "Căci… (Ioan 3:16, VDCC)".
+function verseText() {
+  return shown().map(t => {
+    const own = [...new Set(data.chapterRows([t], state.b, state.c).filter(v => v >= state.v && v <= state.end).flatMap(v => t.versesAt(key(state.b, state.c, v))))];
+    return own.length ? `${own.map(k => t.verse(k)).join(' ')} (${verseRef()}, ${t.meta.abbreviation})` : '';
+  }).filter(Boolean).join('\n\n');
+}
+
+// ---------- Panels and bars ----------
+
+function showSearch() {
+  $('topbar').classList.add('searching');   // only matters where the search is folded into a button
+  $(state.mode === 'studies' ? 'studyQuery' : 'query').focus({ preventScroll: true });
+}
+function closeSearch() {
+  $('searchPanel').hidden = true;
+  $('topbar').classList.remove('searching');
+}
+function toggleView(open = $('viewPanel').hidden) {
+  $('viewPanel').hidden = !open;
+  $('viewButton').setAttribute('aria-expanded', String(open));
+}
+function closeOverlays() {
+  closeSearch();
+  toggleView(false);
+}
+
+// On a phone the two bars slide away while reading on and come back on the first scroll up, near the top and at
+// the end of the page. Small movements (a resting finger, the bounce of iOS) change nothing.
+function watchScroll() {
+  let last = scrollY, turn = scrollY, down = false;
+  addEventListener('scroll', () => {
+    const y = Math.max(0, scrollY), end = document.documentElement.scrollHeight - innerHeight;
+    if (y > last !== down) { down = y > last; turn = last; }
+    last = y;
+    const bars = document.body.classList;
+    if (y < 80 || y > end - 40 || !$('viewPanel').hidden || $('topbar').classList.contains('searching')) bars.remove('bars-hidden');
+    else if (Math.abs(y - turn) > 24) bars.toggle('bars-hidden', down);
+  }, { passive: true });
 }
 
 // ---------- Search ----------
 
 async function runSearch(approx = false) {
+  closeSearch();
+  $('query').blur();
   const query = $('query').value.trim();
   if (!query) { read(state.b, state.c); return; }
   const reference = parseReference(query);
@@ -328,7 +490,7 @@ async function runSearch(approx = false) {
   }
   state.view = 'search';
   render();
-  document.querySelector('.reader').scrollIntoView({ block: 'start' });
+  toTop();
 }
 
 function fillSearchIn() {
@@ -357,12 +519,12 @@ function translationList() {
   const order = [...state.visible, ...data.available.map(t => t.id).filter(id => !state.visible.includes(id))];
   $('translationList').innerHTML = order.map(id => {
     const t = data.available.find(x => x.id === id), on = state.visible.includes(id), i = state.visible.indexOf(id);
-    return `<li style="--accent:${esc(t.color || '#4f6b3a')}"><label><input type="checkbox" data-toggle="${id}"${on ? ' checked' : ''}${on && state.visible.length === 1 ? ' disabled' : ''}>` +
-      `<span class="badge" aria-hidden="true">${esc(t.abbreviation.slice(0, 1))}</span><span><strong>${esc(t.abbreviation)}</strong><small>${esc(t.name)}</small></span></label>` +
+    return `<li style="--accent:${esc(t.color || '')}"><label><input type="checkbox" data-toggle="${id}"${on ? ' checked' : ''}${on && state.visible.length === 1 ? ' disabled' : ''}>` +
+      `<span><strong>${esc(t.abbreviation)}</strong><small>${esc(t.name)}</small></span></label>` +
       (on ? `<span class="order"><button type="button" class="icon" data-up="${id}" aria-label="Mută ${esc(t.abbreviation)} spre stânga"${i === 0 ? ' disabled' : ''}>↑</button><button type="button" class="icon" data-down="${id}" aria-label="Mută ${esc(t.abbreviation)} spre dreapta"${i === state.visible.length - 1 ? ' disabled' : ''}>↓</button></span>` : '') +
       '</li>';
   }).join('');
-  $('translationsCount').textContent = state.visible.length;
+  document.querySelectorAll('[data-count]').forEach(el => { el.textContent = state.visible.length; });
 }
 
 async function setVisible(ids, rerender = true) {
@@ -385,16 +547,29 @@ function sources() {
 
 // ---------- Events ----------
 
+// Switches read by the styles: printed references, and the long press of the comments.
+function showKinds() {
+  $('columns').classList.toggle('no-refs', !state.footnotes.refs);
+  $('columns').classList.toggle('no-comments', !state.footnotes.comments);
+}
+
 function wire() {
   $('searchForm').addEventListener('submit', e => { e.preventDefault(); runSearch(); });
   $('bookFilter').addEventListener('input', bookList);
-  document.querySelectorAll('[data-tab]').forEach(b => b.addEventListener('click', () => {
+  const tabs = document.querySelectorAll('#bibleView [data-tab]');
+  tabs.forEach(b => b.addEventListener('click', () => {
     state.tab = b.dataset.tab;
-    document.querySelectorAll('[data-tab]').forEach(x => x.classList.toggle('active', x === b));
+    tabs.forEach(x => x.classList.toggle('active', x === b));
     bookList();
   }));
-  $('booklist').addEventListener('click', e => { const b = e.target.closest('[data-book]'); if (b) read(b.dataset.book, 1); });
-  $('title').addEventListener('click', openPicker);
+  $('booklist').addEventListener('click', e => {
+    const c = e.target.closest('[data-chapter]'), b = e.target.closest('[data-book]')?.dataset.book;
+    if (c) read(c.dataset.of, +c.dataset.chapter);
+    else if (b && book(b).chapters === 1) read(b, 1);
+    else if (b) { state.openBook = state.openBook === b ? null : b; bookList(); }
+  });
+  $('chapterButton').addEventListener('click', openPicker);
+  $('chapterEnd').addEventListener('click', e => { const b = e.target.closest('[data-move]'); if (b) move(+b.dataset.move); });
   $('pickerBack').addEventListener('click', pickerBooks);
   $('pickerBody').addEventListener('click', e => {
     const b = e.target.closest('[data-pick-book]');
@@ -404,7 +579,7 @@ function wire() {
   });
   $('prev').addEventListener('click', () => move(-1));
   $('next').addEventListener('click', () => move(1));
-  $('back').addEventListener('click', () => { if (state.view !== 'search') { read(state.b, state.c); return; } state.view = 'read'; render(true); });
+  $('back').addEventListener('click', () => { if (state.view !== 'search') { read(state.b, state.c); return; } state.view = 'read'; $('query').value = ''; render(true); });
   $('home').addEventListener('click', e => { e.preventDefault(); $('query').value = ''; if (state.mode === 'bible') read(state.b, state.c); else go(`#/${state.b}/${state.c}`); });
   $('share').addEventListener('click', () => copyText(location.href));
   $('copyAll').addEventListener('click', () => copyText(chapterText(state.visible)));
@@ -418,12 +593,7 @@ function wire() {
     if (open) { const { b, c, v } = parseKey(open.dataset.open); read(b, c, v); return; }
     const num = e.target.closest('.vnum');
     if (num && state.view === 'read') {
-      const row = num.closest('.row'), { v } = parseKey(row.dataset.k);
-      state.v = state.v === v ? 0 : v;
-      state.end = state.v;
-      document.querySelectorAll('.row.selected').forEach(r => r.classList.remove('selected'));
-      if (state.v) row.classList.add('selected');
-      writeHash();
+      markVerse(parseKey(num.closest('.row').dataset.k).v, e.shiftKey);
     }
   });
   $('pagination').addEventListener('click', e => {
@@ -431,15 +601,31 @@ function wire() {
     if (!b) return;
     state.results.page += +b.dataset.page;
     render();
-    document.querySelector('.reader').scrollIntoView({ block: 'start' });
+    toTop();
   });
   $('fontDown').addEventListener('click', () => setFont(state.font - 1));
   $('fontUp').addEventListener('click', () => setFont(state.font + 1));
   $('fontSize').addEventListener('input', () => setFont($('fontSize').value));
   $('fontReset').addEventListener('click', () => setFont(FONT_DEFAULT));
-  $('theme').addEventListener('click', () => setTheme(THEMES[(THEMES.indexOf(state.theme) + 1) % THEMES.length]));
-  $('help').addEventListener('click', () => $('helpDialog').showModal());
-  $('translationsButton').addEventListener('click', () => { translationList(); $('layout').value = state.layout; $('translationsDialog').showModal(); });
+  document.querySelectorAll('[data-theme-set]').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.themeSet)));
+  document.querySelectorAll('[data-layout-set]').forEach(b => b.addEventListener('click', () => { state.layout = b.dataset.layoutSet; store.set('layout', state.layout); applyLayout(); }));
+  document.querySelectorAll('[data-dialog]').forEach(b => b.addEventListener('click', () => { closeOverlays(); translationList(); $(b.dataset.dialog).showModal(); }));
+  $('viewButton').addEventListener('click', () => { closeSearch(); toggleView(); });
+  $('viewClose').addEventListener('click', () => { toggleView(false); $('viewButton').focus(); });
+  $('searchOpen').addEventListener('click', () => { toggleView(false); showSearch(); });
+  document.querySelectorAll('.search-close').forEach(b => b.addEventListener('click', closeSearch));
+  $('searchForm').addEventListener('focusin', e => { if (!e.target.closest('.search-close')) { toggleView(false); $('searchPanel').hidden = false; } });
+  // Changing an option while the results are shown searches again.
+  for (const id of ['searchIn', 'scope', 'mode', 'whole']) $(id).addEventListener('change', () => { if (state.view === 'search' && $('query').value.trim()) runSearch(); });
+  document.addEventListener('pointerdown', e => {
+    if (!e.target.closest('.search, #searchOpen')) closeSearch();
+    if (!e.target.closest('#viewPanel, #viewButton')) toggleView(false);
+  });
+  $('verseCopy').addEventListener('click', () => copyText(verseText()));
+  $('verseLink').addEventListener('click', () => copyText(location.href));
+  $('verseComment').addEventListener('click', () => openComments(key(state.b, state.c, state.v)));
+  $('verseClear').addEventListener('click', () => markVerse(state.v === state.end ? state.v : (state.end = state.v)));
+  watchScroll();
   $('translationList').addEventListener('change', e => {
     const id = e.target.dataset.toggle;
     if (!id) return;
@@ -453,29 +639,39 @@ function wire() {
     [list[i], list[j]] = [list[j], list[i]];
     setVisible(list).then(() => $('translationList').querySelector(`[data-${up ? 'up' : 'down'}="${id}"]:not(:disabled)`)?.focus());
   });
-  $('layout').addEventListener('change', () => { state.layout = $('layout').value; store.set('layout', state.layout); applyLayout(); });
-  for (const [id, kind] of [['fnStudies', 'studies'], ['fnComments', 'comments'], ['fnNotes', 'notes']]) {
+  for (const [id, kind] of [['fnRefs', 'refs'], ['fnStudies', 'studies'], ['fnComments', 'comments'], ['fnNotes', 'notes']]) {
     $(id).checked = state.footnotes[kind];
     $(id).addEventListener('change', () => {
       state.footnotes[kind] = $(id).checked;
       store.set('footnotes', state.footnotes);
-      $('columns').classList.toggle('no-comments', !state.footnotes.comments);
+      showKinds();
+      verseBar();
       hideNote();
       markRows($('columns'), state.footnotes);
     });
   }
-  $('columns').classList.toggle('no-comments', !state.footnotes.comments);
+  showKinds();
   document.querySelectorAll('dialog').forEach(d => d.addEventListener('click', e => {
     if (e.target.closest('[data-close]')) { d.close(); return; }
     if (e.target === d) { const r = d.getBoundingClientRect(); if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) d.close(); }
   }));
   window.addEventListener('hashchange', route);
-  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () =>
-    go(b.dataset.mode === 'studies' ? store.get('studiesHash', '#/studii') : `#/${state.b}/${state.c}`)));
+  // From the Bible, "Studii" returns to where you were; pressed again there, it goes to the first page of the section.
+  document.querySelectorAll('[data-mode]').forEach(b => b.addEventListener('click', () => {
+    if (b.dataset.mode === 'bible') go(`#/${state.b}/${state.c}`);
+    else if (state.mode === 'studies') { go('#/studii'); scrollTo(0, 0); }
+    else go(store.get('studiesHash', '#/studii'));
+  }));
   document.addEventListener('keydown', e => {
     const typing = ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement?.tagName) || document.querySelector('dialog[open]');
+    if (e.key === 'Escape' && !document.querySelector('dialog[open]')) {
+      const inSearch = document.activeElement?.closest?.('.search'), inView = !$('viewPanel').hidden;
+      closeOverlays();
+      if (inSearch) document.activeElement.blur();
+      else if (inView) $('viewButton').focus();
+    }
     if (typing || e.altKey || e.ctrlKey || e.metaKey) return;
-    if (e.key === '/') { e.preventDefault(); if (state.mode === 'studies') focusStudySearch(); else $('query').focus(); }
+    if (e.key === '/') { e.preventDefault(); showSearch(); }
     else if (state.mode !== 'bible') return;
     else if (state.view === 'read' && e.key === 'ArrowLeft') move(-1);
     else if (state.view === 'read' && e.key === 'ArrowRight') move(1);
@@ -485,9 +681,30 @@ function wire() {
   setGo(go);
   setupPanel();
   setupLock();
+  onAuthorChange(verseBar);
   setupEditor();
   setupFootnotes($('columns'));
   setupStudyNotes();
+  setupIntroduction($('columns'));
+  setupInserts({
+    here: () => [state.b, state.c],
+    rowOf: v => $(`v-${state.b}-${state.c}-${v}`),
+    relayout: applyLayout,
+    // Opening an insert is a step (Back closes it); turning to the next one, or closing, is not.
+    address(i, stay = i === null) {
+      if (i === null) {
+        if (history.state?.insert) { undone = true; history.back(); } else writeHash();
+        return;
+      }
+      shownHash = `#/${state.b}/${state.c}/info/${i + 1}`;
+      if (stay) { history.replaceState(history.state, '', shownHash); return; }
+      // Going back from here only closes the panel, which keeps the place in the text itself.
+      history.scrollRestoration = 'manual';
+      history.pushState({ insert: true }, '', shownHash);
+      history.scrollRestoration = 'auto';
+    },
+    go(b, c, i, card) { shownHash = `#/${b}/${c}/info/${i + 1}`; history.pushState(null, '', shownHash); showInsert(b, c, i, card); }
+  });
   setupImport();
   $('addStudy').addEventListener('click', () => openImport({ b: state.b, c: state.c }));
   setupComments($('columns'), {
@@ -504,7 +721,7 @@ function wire() {
     onChange: () => markRows($('columns'), state.footnotes),
     enabled: () => state.footnotes.comments
   });
-  setupNotes([$('columns'), $('studyDoc'), $('studyVisual'), $('studyBookVisual'), $('vizPanel')], {
+  setupNotes([$('columns'), $('insertBody'), $('studyDoc'), $('studyLead'), $('studyVisual'), $('studyBookVisual'), $('vizPanel')], {
     visible: shown,
     onOpen: canon => { const { b, c, v } = parseKey(canon); if (state.mode === 'bible') read(b, c, v); else go(`#/${b}/${c}/${v}`); }
   });
@@ -553,7 +770,7 @@ async function start() {
       catalog.load().catch(error => console.warn('Studiile nu au putut fi încărcate', error))
     ]);
     if (!location.hash && store.get('mode', 'bible') === 'studies') history.replaceState(null, '', store.get('studiesHash', '#/studii'));
-    if (location.hash.startsWith('#/studii')) { renderRead(false); await route(); }
+    if (location.hash.startsWith('#/studii') || initial?.page) { renderRead(false); await route(); }
     else read(state.b, state.c, state.v, state.end);
     $('footInfo').textContent = `${books.length} cărți · ${data.available.length} traduceri disponibile · căutarea rămâne pe dispozitivul tău`;
     offlineSetup();

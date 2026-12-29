@@ -1,4 +1,4 @@
-# Romani 9 — „Cuvântul lui Dumnezeu nu a rămas fără putere”
+# Romani 9 — Cuvântul lui Dumnezeu nu a rămas fără putere
 
 > **Teză:** Dacă nimic nu-i poate despărți pe cei aleși de dragostea lui Dumnezeu (8:38-39), de ce a respins tocmai Israel, poporul ales, pe Mesia? Nu înseamnă aceasta că promisiunile lui Dumnezeu pot rămâne neîmplinite? Pavel răspunde că promisiunea nu a fost dată niciodată tuturor urmașilor lui Avraam după trup, ci copiilor făgăduinței, pe care Dumnezeu îi alege prin har, nu pe temeiul faptelor. Dumnezeu are milă de cine vrea și judecă drept, dar aceasta nu-l scutește pe om de răspundere, pentru că Israel s-a poticnit tocmai când a căutat neprihănirea prin fapte, în loc să o primească prin credință.
 

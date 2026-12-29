@@ -1,15 +1,21 @@
 // Static server for previewing dist/, plus the editing API used by the app's "Editează" and "Regenerează".
 // Usage: node tools/serve.mjs [port]
 //
-// API (answers only requests from this computer):
-//   GET  /api/status                 { edit: true }
+// API (answers only requests from this computer; everything but the first three also needs the author's password, as the
+// session given by unlock or password in the header X-Scriptura-Editor):
+//   GET  /api/status                 { edit: true, password: is one set?, open: is this session valid? }
+//   POST /api/unlock {password}      { session }
+//   POST /api/password {password}    sets the password the first time, or changes it (with a session): { session }
 //   GET  /api/file?path=data/...     the file's text
 //   PUT  /api/file?path=data/...     saves it, rebuilds; if the build fails the old file is put back
+//   POST /api/files {files: [{ path, text }]}   the same for several files at once: all are saved, or none
 //   POST /api/regenerate {id, note}  adds a study ("DAN-5") or book ("DAN") to data/studies/regenerate.json
+// The password is kept only as a scrypt hash, in .editor.json (outside git). Forgotten: delete that file and set another.
 // Editable: data/studies/<BOOK>/*.md and *.json, data/atlas/{people,places,events,images}.json, data/comments/<BOOK>.json.
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { addToQueue } from './visuals.mjs';
 
@@ -36,29 +42,68 @@ function editablePath(rel) {
   const file = path.join(projectRoot, rel);
   return file.startsWith(path.join(projectRoot, 'data')) ? file : null;
 }
+// ---------- The author's password ----------
+
+const LOCK = path.join(projectRoot, '.editor.json'), MIN_PASSWORD = 8;
+const readLock = () => { try { return JSON.parse(fs.readFileSync(LOCK, 'utf8')); } catch { return null; } };
+const hash = (password, salt) => crypto.scryptSync(password, Buffer.from(salt, 'hex'), 32).toString('hex');
+const same = (a, b) => a.length === b.length && crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b));
+// The session follows from the stored hash and a secret: it survives a restart and ends when the password changes.
+const sessionOf = lock => crypto.createHmac('sha256', lock.secret).update(lock.hash).digest('hex');
+const isOpen = (req, lock) => !!lock && same(String(req.headers['x-scriptura-editor'] || ''), sessionOf(lock));
+
+async function password(req, res, url, lock) {
+  let given;
+  try { given = JSON.parse(await readBody(req)).password; } catch { return send(res, 400, { error: 'JSON invalid' }); }
+  if (typeof given !== 'string') return send(res, 400, { error: 'Lipsește parola.' });
+  if (url.pathname === '/api/unlock') {
+    if (!lock) return send(res, 409, { error: 'Nu este setată nicio parolă.' });
+    if (same(hash(given, lock.salt), lock.hash)) return send(res, 200, { session: sessionOf(lock) });
+    await new Promise(ok => setTimeout(ok, 700));   // slows down guessing
+    return send(res, 403, { error: 'Parola nu este corectă.' });
+  }
+  if (lock && !isOpen(req, lock)) return send(res, 403, { error: 'Parola se schimbă numai după deblocare.' });
+  if (given.length < MIN_PASSWORD) return send(res, 400, { error: `Parola are cel puțin ${MIN_PASSWORD} caractere.` });
+  const salt = crypto.randomBytes(16).toString('hex'), next = { salt, hash: hash(given, salt), secret: crypto.randomBytes(32).toString('hex') };
+  fs.writeFileSync(LOCK, JSON.stringify(next) + '\n', { mode: 0o600 });
+  return send(res, 200, { session: sessionOf(next) });
+}
+
+// Saves the files, rebuilds, and puts everything back if the build finds a problem.
+function saveAll(files, res) {
+  const paths = files.map(f => editablePath(f.path));
+  if (!files.length || paths.includes(null)) return send(res, 400, { error: 'Fișierul nu poate fi editat: ' + (files.find((f, i) => !paths[i])?.path ?? '') });
+  for (const f of files) if (f.path.endsWith('.json')) { try { JSON.parse(f.text); } catch (e) { return send(res, 200, { ok: false, error: 'JSON invalid: ' + e.message }); } }
+  const before = paths.map(p => fs.existsSync(p) ? fs.readFileSync(p) : null);
+  paths.forEach((p, i) => { fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, files[i].text); });
+  const out = build();
+  if (out.status !== 0) {
+    paths.forEach((p, i) => { if (before[i] === null) fs.unlinkSync(p); else fs.writeFileSync(p, before[i]); });
+    build();
+    return send(res, 200, { ok: false, problems: (out.stderr || out.stdout).trim() });
+  }
+  return send(res, 200, { ok: true, stale: /s-a schimbat după ce a fost făcută vizualizarea/.test(out.stderr) && files.some(f => f.path.endsWith('.md')), output: out.stdout.trim() });
+}
+
 const build = () => spawnSync(process.execPath, [path.join(projectRoot, 'tools/build.mjs')], { cwd: projectRoot, encoding: 'utf8' });
 
 async function api(req, res, url) {
   if (!local(req)) return send(res, 403, { error: 'Editarea este permisă doar de pe acest calculator.' });
-  if (url.pathname === '/api/status') return send(res, 200, { edit: true });
+  const lock = readLock();
+  if (url.pathname === '/api/status') return send(res, 200, { edit: true, password: !!lock, open: isOpen(req, lock) });
+  if (req.method === 'POST' && (url.pathname === '/api/unlock' || url.pathname === '/api/password')) return password(req, res, url, lock);
+  if (!isOpen(req, lock)) return send(res, 401, { error: 'Editarea cere parola.' });
+  if (url.pathname === '/api/files' && req.method === 'POST') {
+    let body;
+    try { body = JSON.parse(await readBody(req)); } catch { return send(res, 400, { error: 'JSON invalid' }); }
+    if (!Array.isArray(body.files) || body.files.some(f => typeof f?.path !== 'string' || typeof f?.text !== 'string')) return send(res, 400, { error: 'files invalid' });
+    return saveAll(body.files, res);
+  }
   if (url.pathname === '/api/file') {
     const rel = url.searchParams.get('path'), file = editablePath(rel);
     if (!file) return send(res, 400, { error: 'Fișierul nu poate fi editat: ' + rel });
     if (req.method === 'GET') return fs.existsSync(file) ? send(res, 200, fs.readFileSync(file, 'utf8'), 'text/plain; charset=utf-8') : send(res, 404, { error: 'Nu există: ' + rel });
-    if (req.method === 'PUT') {
-      const text = await readBody(req);
-      if (rel.endsWith('.json')) { try { JSON.parse(text); } catch (e) { return send(res, 200, { ok: false, error: 'JSON invalid: ' + e.message }); } }
-      const before = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null;
-      fs.mkdirSync(path.dirname(file), { recursive: true });
-      fs.writeFileSync(file, text);
-      const out = build();
-      if (out.status !== 0) {
-        if (before === null) fs.unlinkSync(file); else fs.writeFileSync(file, before);
-        build();
-        return send(res, 200, { ok: false, problems: (out.stderr || out.stdout).trim() });
-      }
-      return send(res, 200, { ok: true, stale: /s-a schimbat după ce a fost făcută vizualizarea/.test(out.stderr) && rel.endsWith('.md'), output: out.stdout.trim() });
-    }
+    if (req.method === 'PUT') return saveAll([{ path: rel, text: await readBody(req) }], res);
   }
   if (url.pathname === '/api/regenerate' && req.method === 'POST') {
     let body;

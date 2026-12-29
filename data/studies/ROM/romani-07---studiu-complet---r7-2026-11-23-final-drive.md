@@ -1,4 +1,4 @@
-# Romani 7 — „Cine mă va izbăvi?”
+# Romani 7 — Cine mă va izbăvi?
 
 > **Teză:** Legea este sfântă, și are un rol clar în planul lui Dumnezeu. Ea descoperă păcatul însă nu ne poate elibera prin ea însăși. Eliberarea vine doar prin moartea omului vechi împreună cu Hristos și prin slujirea lui Dumnezeu în puterea Duhului cel nou.
 

@@ -1,4 +1,4 @@
-# Neemia Capitolul 2 — "De la Rugăciune la Acțiune"
+# Neemia Capitolul 2 — De la Rugăciune la Acțiune
 
 **Context rapid:** Patru luni au trecut de la Neemia 1 (Chislev → Nisan, cca. nov. 445 – martie/aprilie 444 î.Hr.). Rugăciunea tăcută devine acum cerere concretă, planificare tactică și primul conflict deschis cu opoziția.
 

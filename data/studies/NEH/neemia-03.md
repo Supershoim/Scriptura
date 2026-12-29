@@ -1,4 +1,4 @@
-# Neemia Capitolul 3 — "Fiecare la Locul Lui"
+# Neemia Capitolul 3 — Fiecare la Locul Lui
 
 **Context tehnic:** Acesta e un capitol de "logistică" pură — o listă de 40+ echipe de lucru, fiecare cu sectorul ei de zid sau poartă. Dar sub aparența de tabel administrativ stă unul dintre cele mai bogate capitole teologice din carte.
 

@@ -1,4 +1,4 @@
-# Neemia Capitolul 12 — "Bucuria Ierusalimului se Auzea Până Departe"
+# Neemia Capitolul 12 — Bucuria Ierusalimului se Auzea Până Departe
 
 **Context tehnic:** Acesta e capitolul de "punere în funcțiune" (commissioning) — ceremonia oficială de dedicare a zidului, la finalul unui proces care a durat de la sosirea lui Neemia (cap. 2) prin construcție (cap. 3-6), reformă spirituală (cap. 8-10) și repopulare (cap. 11).
 

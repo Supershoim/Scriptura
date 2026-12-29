@@ -1,6 +1,6 @@
 // The study notes printed with a translation (the NKJV Study Bible): for each verse the notes and the word
-// studies, opened from the label after the verse (footnotes.js) in the pop-up; the book introduction and the
-// inserts of each chapter on their own pages ("Sumar", "Informații suplimentare"). Files:
+// studies, opened from the label after the verse (footnotes.js) in the pop-up; the book introduction
+// (introduction.js) and the inserts of each chapter (inserts.js). Files:
 // data/translations/<id>/study/<BOOK>.json and <BOOK>.book.json, in English, and <BOOK>.<lang>.json and
 // <BOOK>.book.<lang>.json, translated (tools/study-notes.mjs, tools/translate-notes.mjs).
 // Pictures open in a viewer that fits them to the window; a click there shows them at full size.
@@ -46,7 +46,7 @@ export function summary(items) {
   return [...part(n('intro'), 'introducere', 'introduceri'), ...part(n('note'), 'notă', 'note'), ...part(n('box'), 'articol', 'articole'), ...part(pics, 'imagine', 'imagini')].join(' · ');
 }
 
-function figureHtml(meta, f) {
+export function figureHtml(meta, f) {
   const src = imageUrl(`data/translations/${meta.id}/study/${f.src}`);
   const label = f.title || (f.caption || '').replace(/<[^>]+>/g, '') || 'Imagine';
   return `<figure class="sn-fig">
@@ -74,18 +74,8 @@ export async function bookExtras(b) {
   }));
 }
 
-// The introduction of the book (page "Sumar") or the inserts of chapter c (page "Informații suplimentare").
-export function extrasHtml(list, c) {
-  return list.map(({ meta, lang, intro, chapters }) => {
-    const source = `<p class="sn-about">${esc(meta.description)} · ${lang ? 'traducere de lucru în română; citatele biblice sunt textul VDCC' : 'în engleză'} · ${esc(meta.copyright)}</p>`;
-    // An item not yet translated (or changed since) keeps its English.
-    const own = (item, html) => lang && item.untranslated ? `<div lang="en"><span class="sn-pending">netradus încă, în engleză</span>${html}</div>` : html;
-    const open = `<div class="sn sn-page" lang="${esc(lang || meta.language || 'en')}">`;
-    if (!c) return intro ? open + own(intro, `${intro.sub ? `<p class="eyebrow">${esc(intro.sub)}</p>` : ''}${intro.html}${(intro.figures || []).map(f => figureHtml(meta, f)).join('')}`) + source + '</div>' : '';
-    const items = chapters?.[c] || [];
-    return items.length ? open + items.map(i => own(i, i.k === 'box' ? boxHtml(meta, i) : figureHtml(meta, i))).join('') + source + '</div>' : '';
-  }).join('');
-}
+// Where the text comes from, under an introduction (introduction.js) or an insert (inserts.js).
+export const sourceHtml = ({ meta, lang }) => `<p class="sn-about">${esc(meta.description)} · ${lang ? 'traducere de lucru în română; citatele biblice sunt textul VDCC' : 'în engleză'} · ${esc(meta.copyright)}</p>`;
 
 // The HTML comes from the import (only <p>, <strong>, <em>, checked by the build) and is shown as is. In a
 // translation, the Bible words a note comments on are the VDCC text; items not yet translated stay in English.
@@ -116,7 +106,7 @@ function openViewer(button) {
 }
 
 export function setupStudyNotes() {
-  for (const id of ['noteText', 'columns']) $(id).addEventListener('click', e => {
+  for (const id of ['noteText', 'columns', 'insertBody']) $(id).addEventListener('click', e => {
     const zoom = e.target.closest('.sn-zoom');
     if (zoom) openViewer(zoom);
   });

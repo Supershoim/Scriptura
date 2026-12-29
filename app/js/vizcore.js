@@ -227,6 +227,12 @@ export function zoomable(svg, { max = 8 } = {}) {
   svg.addEventListener('click', e => { if (moved) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
 }
 
+// On a small screen every figure is shrunk to fit, so every figure can be enlarged.
+export function zoomFigures(root) {
+  if (!matchMedia('(max-width: 760px)').matches) return;
+  root.querySelectorAll('.visbox > svg').forEach(svg => { if (!svg.parentElement.querySelector('.zoomctl')) zoomable(svg); });
+}
+
 // ---------- Events ----------
 
 export function setupPanel() {

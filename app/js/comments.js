@@ -1,4 +1,5 @@
-// Comments on verses: right click on a verse, or a long press on a touch screen, opens them.
+// Comments on verses: right click on a verse, or a long press on a touch screen, opens them for writing. That is the
+// author's (lock.js); everyone else reads them in the footnotes (footnotes.js).
 //
 // They live in data/comments/<BOOK>.json ({ "c:v": [{ date, text, t? }] }, canonical rows; see tools/comments.mjs).
 // Without "t" a comment applies to all translations (shown after the leftmost column); with "t", to that one only.
@@ -9,8 +10,7 @@
 // While unlocked, comments are also read from GitHub, so a device sees the latest ones before the site is rebuilt.
 import { $, esc } from './util.js';
 import { parseKey, fetchJson, embeddedComments } from './data.js';
-import { hasServer } from './editor.js';
-import { github, requireUnlock, openLock, onLockChange } from './lock.js';
+import { github, requireUnlock, openLock, onLockChange, hasServer, api, isAuthor, onAuthorChange } from './lock.js';
 import { readFile, writeFile } from './github.js';
 
 const MAX = 4000, PRESS_MS = 550;
@@ -64,10 +64,10 @@ async function change(canon, edit, message) {
   };
   let saved, where;
   if (await hasServer()) {
-    const url = 'api/file?path=' + encodeURIComponent(fileOf(b));
-    const r = await fetch(url);
+    const url = 'file?path=' + encodeURIComponent(fileOf(b));
+    const r = await api(url);
     saved = apply(r.ok ? JSON.parse(await r.text()) : {});
-    const res = await (await fetch(url, { method: 'PUT', headers: { 'Content-Type': 'text/plain; charset=utf-8' }, body: json(saved) })).json();
+    const res = await (await api(url, { method: 'PUT', headers: { 'Content-Type': 'text/plain; charset=utf-8' }, body: json(saved) })).json();
     if (!res.ok) throw new Error(res.problems || res.error || 'build-ul a refuzat fișierul');
     where = 'local';
   } else if (await requireUnlock()) {
@@ -120,7 +120,7 @@ function syncHint() {
 }
 
 export async function openComments(canon) {
-  const verse = options.verse(canon);
+  const verse = isAuthor() && options.verse(canon);
   if (!verse) return;
   current = { canon, editing: -1 };
   $('commentTitle').textContent = verse.title;
@@ -182,7 +182,7 @@ function gestures(container) {
   const cancel = () => { clearTimeout(timer); start = null; };
   container.addEventListener('pointerdown', e => {
     pressed = false;
-    if (e.pointerType !== 'touch' || !options.enabled() || !rowOf(e.target) || e.target.closest('button, a')) return;
+    if (e.pointerType !== 'touch' || !isAuthor() || !options.enabled() || !rowOf(e.target) || e.target.closest('button, a')) return;
     start = { x: e.clientX, y: e.clientY, row: rowOf(e.target) };
     timer = setTimeout(() => {
       pressed = true;
@@ -198,7 +198,7 @@ function gestures(container) {
   container.addEventListener('click', e => { if (pressed) { pressed = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true);
   container.addEventListener('contextmenu', e => {
     const row = rowOf(e.target);
-    if (!row || !options.enabled()) return;
+    if (!row || !isAuthor() || !options.enabled()) return;
     // Touch: the long press above handles it; the browser's own menu would compete with it.
     if (start || pressed) { e.preventDefault(); return; }
     // With text selected in the verse, the browser's menu stays (to copy it).
@@ -220,7 +220,7 @@ export function setupComments(container, opts) {
     if (ed) { const i = +ed.dataset.cedit, c = (await forVerse(current.canon))[i]; setEditing(i, c?.text || '', c?.t || ''); $('commentText').focus(); }
     if (del) remove(+del.dataset.cdel);
   });
-  $('commentLock').addEventListener('click', openLock);
+  $('commentLock').addEventListener('click', () => openLock());
   // Unlocking switches reading to GitHub (fresher than the build); locking back to the build.
   onLockChange(() => { cache.clear(); if ($('commentDialog').open) { syncHint(); renderList(); } options.onChange(); });
   $('commentDialog').addEventListener('cancel', e => {

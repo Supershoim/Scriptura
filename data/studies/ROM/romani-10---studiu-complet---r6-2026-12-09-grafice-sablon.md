@@ -1,4 +1,4 @@
-# Romani 10 — „Cuvântul este aproape de tine”
+# Romani 10 — Cuvântul este aproape de tine
 
 > **Teză:** Dacă Dumnezeu are milă de cine vrea (9:16, 18), de ce se mai roagă Pavel pentru mântuirea lui Israel și de ce îl socotește vinovat pentru necredința lui? Israel a avut râvnă pentru Dumnezeu însă a căutat să-și pună înainte o neprihănire proprie, interpretată pe temelia Legii, respingând neprihănirea pe care o dă Dumnezeu în Hristos (10:2-4) și care este aproape de oricine: cine Îl mărturisește pe Isus ca Domn și crede că Dumnezeu L-a înviat din morți va fi mântuit, fie iudeu, fie grec (10:9-13). De aceea Evanghelia trebuie vestită (10:14-17), iar cei care au auzit-o rămân răspunzători înaintea unui Dumnezeu care Își întinde mâinile spre ei neîncetat (10:18-21).
 

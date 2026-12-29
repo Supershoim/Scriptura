@@ -17,9 +17,13 @@
 // translated book as study/<BOOK>.<lang>.json, the English kept (and the item marked "untranslated") wherever a
 // segment is missing or its English changed since it was translated. The book file likewise: memory
 // study/<lang>/<BOOK>.book.json, output study/<BOOK>.book.<lang>.json, listed in "studyBookLanguages".
+// There the introduction is taken apart for the sheets of the app: "parts" (tools/intro-parts.mjs) in place of "html", and
+// "facts" from study/facts.json: { "DAN": { author, date, what, from } }, short values written by hand, each resting on
+// the fragments of the translated introduction in "from", which the build looks for.
 import fs from 'node:fs';
 import path from 'node:path';
 import { segmentsOf, hash, readMemory, check, localRefs } from './translate-notes.mjs';
+import { introParts, partsProblems } from './intro-parts.mjs';
 
 const KINDS = new Set(['intro', 'note', 'box', 'figure']);
 const ALLOWED = /<(?!\/?(?:p|strong|em)>)[^>]*>/, INTRO_ALLOWED = /<(?!\/?(?:p|h3|strong|em)>)[^>]*>/;
@@ -27,7 +31,8 @@ const ALLOWED = /<(?!\/?(?:p|strong|em)>)[^>]*>/, INTRO_ALLOWED = /<(?!\/?(?:p|h
 // Returns { files: { "data/translations/kjv/study/GEN.json": json }, images: [relative paths], problems }.
 export function loadStudyNotes(dataDir, translation) {
   const { meta, text } = translation, files = {}, images = new Set(), problems = [];
-  const dir = path.join(dataDir, 'translations', meta.id, 'study');
+  const dir = path.join(dataDir, 'translations', meta.id, 'study'), factsFile = path.join(dir, 'facts.json');
+  const facts = fs.existsSync(factsFile) ? JSON.parse(fs.readFileSync(factsFile, 'utf8')) : {};
   for (const b of meta.study || []) {
     const rel = `translations/${meta.id}/study/${b}.json`, at = `[${meta.id}] study/${b}.json`;
     if (!fs.existsSync(path.join(dataDir, rel))) { problems.push(`${at}: missing (listed in "study" of translation.json)`); continue; }
@@ -84,6 +89,18 @@ export function loadStudyNotes(dataDir, translation) {
   }
   return { files, images: [...images].map(src => `data/translations/${meta.id}/study/${src}`), problems };
 
+  function takeApart(b, intro, at) {
+    const parts = introParts(intro.html, text[b].map(c => c.length)), words = intro.html.replace(/<\/p>/g, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ');
+    problems.push(...partsProblems(intro.html, parts).map(p => `${at}: ${p}`));
+    if (facts[b]) {
+      const { from, ...shown } = facts[b];
+      for (const quote of from) if (!words.includes(quote)) problems.push(`${at}: facts.json rests on "${quote}", which is not in the introduction`);
+      intro.facts = shown;
+    }
+    intro.parts = parts;
+    delete intro.html;
+  }
+
   // Puts the translation memories of b (or "b.book") over a copy of data; the item of a missing or stale
   // segment keeps its English and is marked "untranslated".
   function translate(name, data, at, list) {
@@ -105,6 +122,7 @@ export function loadStudyNotes(dataDir, translation) {
           else copy[v][+i].untranslated = true;
         }
       }
+      if (copy.intro && !copy.intro.untranslated) takeApart(b, copy.intro, `${at} (${lang}) intro`);
       const keys = new Set(segmentsOf(name, data).map(x => x.key));
       for (const key of Object.keys(memory)) if (!keys.has(key)) problems.push(`${at} (${lang}): "${key}" is no longer a segment of the notes`);
       files[`data/translations/${meta.id}/study/${name}.${lang}.json`] = JSON.stringify(copy);

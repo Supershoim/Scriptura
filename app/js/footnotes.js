@@ -100,7 +100,7 @@ async function showComments(button, canon) {
     title: verseTitle(canon),
     source: `${plural(list.length, 'comentariu', 'comentarii')} · ${scopeLabel(t)}`,
     html: list.map(c => `<div class="fn-item"><div class="fn-meta">${esc(c.date)}</div><div class="comment-text">${esc(c.text)}</div></div>`).join('') +
-      '<button type="button" class="popup-open" data-fn-edit>Adaugă sau editează ↗</button>'
+      '<button type="button" class="popup-open author-only" data-fn-edit>Adaugă sau editează ↗</button>'
   });
 }
 

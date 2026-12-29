@@ -1,4 +1,4 @@
-# Neemia Capitolul 10 — "Un Legământ Sigur, Scris și Pecetluit"
+# Neemia Capitolul 10 — Un Legământ Sigur, Scris și Pecetluit
 
 **Context tehnic:** Acesta e capitolul de "implementare" — momentul în care mărturisirea emoțională și teologică din cap. 9 se transformă în document juridic obligatoriu, cu semnături și clauze specifice. De la intenție la contract.
 

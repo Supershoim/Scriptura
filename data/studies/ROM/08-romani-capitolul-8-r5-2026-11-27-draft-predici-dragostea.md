@@ -1,4 +1,4 @@
-# Romani 8 — „Nici o osândire, nici o despărțire”
+# Romani 8 — Nici o osândire, nici o despărțire
 
 > **Teză:** Romani 8 este răspunsul lui Dumnezeu la strigătul din Romani 7. Prin Duhul Sfânt, credinciosul este eliberat de osândă și de stăpânirea păcatului și devine copil și moștenitor al lui Dumnezeu. Același Duh îl poartă prin suferințele de acum spre slava viitoare, după un plan pe care nimic nu-l poate zădărnici. Capitolul începe cu „nici o osândire” (8:1) și se încheie cu „nici o despărțire” (8:39).
 

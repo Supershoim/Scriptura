@@ -1,4 +1,4 @@
-# Romani 13 — „Dragostea este împlinirea Legii”
+# Romani 13 — Dragostea este împlinirea Legii
 
 > **Teză:** Viața adusă ca jertfă vie (12:1) se vede și în felul în care credinciosul trăiește în cetate. El se supune stăpânirilor din îndemnul cugetului, nu doar de frică, pentru că Dumnezeu le-a rânduit ca să pedepsească răul și să ocrotească binele (13:1-5). Dregătorilor le dă ce li se cuvine, însă față de aproapele îi rămâne o datorie pe care nu o poate achita niciodată: dragostea, prin care se împlinește Legea. Cine știe că ziua revenirii lui Hristos este aproape se trezește din somn, se dezbracă de faptele întunericului și se îmbracă în Domnul Isus Hristos (13:14).
 

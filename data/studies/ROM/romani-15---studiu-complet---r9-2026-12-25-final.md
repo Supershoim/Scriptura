@@ -1,4 +1,4 @@
-# Romani 15 — „Cum v-a primit și pe voi Hristos”
+# Romani 15 — Cum v-a primit și pe voi Hristos
 
 > **Teză:** Cei tari poartă slăbiciunile celor slabi, pentru că nici Hristos „nu Și-a plăcut Lui însuși” (15:1-3). El i-a primit pe iudei, întărind făgăduințele date părinților, și i-a primit pe cei dintre neamuri, din îndurare, de aceea toți se primesc unii pe alții și Îl slăvesc împreună pe Dumnezeu. Aceeași îndurare îl trimite pe Pavel să vestească Evanghelia acolo unde Hristos nu este cunoscut și unește bisericile îndepărtate prin dărnicie și rugăciune. Biserica primită astfel de Hristos privește înainte cu bucurie și pace, căci Dumnezeul nădejdii o face tare în nădejde prin puterea Duhului Sfânt (15:13).
 

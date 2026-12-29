@@ -77,9 +77,12 @@ function loadVisual(folder, file, ctx, texts, problems, warnings, used) {
   return { file, spec, source, stale };
 }
 
-// The texts a book visual depends on: the list of studies and every study file of the book.
+// The texts a book visual depends on: the list of studies and every study file of the book. The summary pages say
+// nothing new, so adding one does not make the visual out of date.
+const SUMAR = /^[\w.-]+-sumar\.md$/;   // the file name of a summary page ("sumar" in studies.json)
 export function bookTexts(folder) {
-  return fs.readdirSync(folder).filter(f => f === 'studies.json' || f.endsWith('.md')).sort().map(f => fs.readFileSync(path.join(folder, f), 'utf8'));
+  return fs.readdirSync(folder).filter(f => f === 'studies.json' || (f.endsWith('.md') && !SUMAR.test(f))).sort()
+    .map(f => fs.readFileSync(path.join(folder, f), 'utf8').replace(f === 'studies.json' ? /,\s*"sumar":\s*"[^"]*"/g : /$^/, ''));
 }
 
 // Reads every book folder. Returns { studies, bookVisuals, problems, warnings }; studies are in canonical order.
@@ -112,8 +115,10 @@ export function loadStudies(dir, books, ctx) {
       if (!DATE.test(s.date || '')) problems.push(`${at}: "date" must look like 2026-10-24`);
       if (!Array.isArray(s.themes) || s.themes.some(t => typeof t !== 'string' || !t.trim())) problems.push(`${at}: "themes" must be a list of words`);
       if (!Array.isArray(s.parts) || !s.parts.length) { problems.push(`${at}: "parts" must list at least one file`); return; }
+      // The summary page is optional: { "sumar": "romani-15-sumar.md" }. It is written like a part, and opens from "Sumar".
       const parts = [];
-      for (const p of s.parts) {
+      if (s.sumar !== undefined && !SUMAR.test(s.sumar)) problems.push(`${at}: "sumar" must be a file named <name>-sumar.md`);
+      for (const p of s.sumar !== undefined && SUMAR.test(s.sumar) ? [...s.parts, { label: 'Sumar', file: s.sumar, sumar: true }] : s.parts) {
         if (!p?.label || !/^[\w.-]+\.md$/.test(p?.file || '')) { problems.push(`${at}: each part needs "label" and a .md "file"`); continue; }
         const file = path.join(dir, folder, p.file);
         if (!fs.existsSync(file)) { problems.push(`${at}: file ${folder}/${p.file} not found`); continue; }
@@ -121,9 +126,9 @@ export function loadStudies(dir, books, ctx) {
         const md = fs.readFileSync(file, 'utf8');
         for (const [, href] of md.matchAll(MD_LINK))
           if (!studyRoute(href, books)) problems.push(`${folder}/${p.file}: link "${decodeURIComponent(href)}" must name a study as "<Carte> capitolul N.md" or "<Carte> privire de ansamblu.md"`);
-        parts.push({ label: p.label, file: p.file, md });
+        parts.push({ label: p.label, file: p.file, md, sumar: p.sumar });
       }
-      if (parts.length) studies.push({ b: book.id, ...s, parts, visual: null, bookWords });
+      if (parts.length) studies.push({ b: book.id, ...s, parts: parts.filter(p => !p.sumar), sumar: parts.find(p => p.sumar) || null, visual: null, bookWords });
     });
     // Visuals are checked once every study of the book is known (a book map needs to know which chapters have one).
     const studied = new Set(chapters.keys());
@@ -165,6 +170,12 @@ export function buildStudies(studies, bookVisuals, books, ctx) {
       if (/întrebări/i.test(p.label)) part.questions = (p.md.match(/^> Întrebare/gm) || []).length;
       return part;
     });
+    const shipPage = p => {
+      const { html } = renderPart(p.md, books), out = `data/studies/${s.b}/${p.file.replace(/\.md$/, '.html')}`;
+      files[out] = html;
+      return { path: out, src: `data/studies/${s.b}/${p.file}`, words: plain(html).split(' ').length };
+    };
+    const sumar = s.sumar && shipPage(s.sumar);
     const visual = s.visual && shipVisual(s.visual, `${s.b}-${s.chapter}`, s.b);
     const count = text.trim().split(' ').length;
     for (const t of new Set(tokens(norm(`${s.title} ${s.summary} ${s.themes.join(' ')} ${text}`)))) {
@@ -174,7 +185,7 @@ export function buildStudies(studies, bookVisuals, books, ctx) {
     const entry = { id: `${s.b}-${s.chapter}`, b: s.b, c: s.chapter };
     if (s.covers) entry.covers = s.covers;
     rendered.push({ ...entry, parts: parts.map(p => ({ html: files[p.path] })) });
-    return { ...entry, date: s.date, title: s.title, summary: s.summary, themes: s.themes, words: count, parts, ...visual && { visual } };
+    return { ...entry, date: s.date, title: s.title, summary: s.summary, themes: s.themes, words: count, parts, ...sumar && { sumar }, ...visual && { visual } };
   });
   const bookIndex = {};
   for (const [b, v] of Object.entries(bookVisuals)) if (v) bookIndex[b] = { visual: shipVisual(v, b, b) };

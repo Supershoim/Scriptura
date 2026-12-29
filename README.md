@@ -103,7 +103,11 @@ Unelte:
 
 ### Editare și regenerare
 
-Fiecare parte a unui studiu și fiecare vizualizare are butonul **Editează**. La un studiu, deasupra textului apar titlul, rezumatul și eticheta părții (din `studies.json`). Salvarea merge:
+Editarea este numai a autorului: butoanele **Editează**, **Regenerează**, **Importă un studiu** și scrierea comentariilor apar după parolă. Intrarea este „Acces autor”, la sfârșitul ferestrei „Ajutor” (sau Ctrl+Shift+E); cât timp editarea e deschisă, sus apare un creion, de unde se închide sau se schimbă parola.
+
+**Parola pe calculator.** La prima intrare o alegi (cel puțin 8 caractere). Serverul local o păstrează doar ca hash (scrypt), în `.editor.json`, care nu intră în git, și fără ea nu citește și nu scrie niciun fișier al proiectului. Dacă ai uitat-o, șterge `.editor.json` și alegi alta. După o versiune nouă a lui `serve.mjs`, serverul trebuie repornit.
+
+Editorul arată textul ca în studiu, cu o bară de formatare: stilul paragrafului, font, mărime, aldin, cursiv, subliniat, tăiat, exponent, culoare, evidențiere, liste, legături. Un paragraf neatins se scrie înapoi identic; figurile se editează în „Sursă” (un clic pe ele). Deasupra textului sunt titlul, rezumatul, temele și eticheta părții (din `studies.json`). Ce nu s-a salvat rămâne ca ciornă pe dispozitiv. Salvarea merge:
 
 - local, cu `node tools/serve.mjs`: fișierul se scrie în `data/`, aplicația se reconstruiește, iar dacă build-ul găsește o problemă fișierul revine la forma dinainte și problema este afișată;
 - de oriunde, pe GitHub, după deblocare cu parola (`app/js/lock.js`): un singur commit cu fișierele schimbate; editorul urmărește build-ul GitHub Pages până la publicare (cu *Actions: Read* pe token) sau spune dacă a eșuat. Dacă fișierul a fost schimbat de pe alt dispozitiv după deschidere, salvarea se oprește în loc să-l suprascrie.
@@ -111,6 +115,10 @@ Fiecare parte a unui studiu și fiecare vizualizare are butonul **Editează**. L
 **Blocarea.** Tokenul GitHub (*fine-grained*, doar acest depozit, *Contents: Read and write*, opțional *Actions: Read*) se introduce o dată pe dispozitiv și se păstrează doar criptat: PBKDF2 (600.000 de runde) face din parolă o cheie AES-GCM. Parola nu se salvează. Pe un *dispozitiv de încredere* cheia rămâne în IndexedDB ca cheie nedetașabilă (pagina o poate folosi, dar nu o poate citi), deci deblocarea se păstrează după repornire; altfel, tokenul decriptat stă doar în memorie, până la închiderea sau reîncărcarea paginii. „Blochează acum” scoate dispozitivul din încredere; „Uită acest dispozitiv” șterge tokenul criptat. Aceeași blocare servește comentariile și importul de studii.
 
 Fiecare vizualizare reține amprenta textului din care a fost făcută. Când textul studiului se schimbă, vizualizarea apare ca **neactualizată**. Părțile calculate (trasee, trimiteri, numărători) se refac singure; ideea principală, legăturile și rezumatele se refac cu **Regenerează**, care pune studiul în coada `data/studies/regenerate.json`, iar apoi în Claude Code cu comanda `/regenerate-visuals`.
+
+### Sumarul unui studiu
+
+Fiecare studiu are fila **Sumar** (`#/studii/ROM/15/sumar`). Textul ei este un fișier `<nume>-sumar.md`, lângă studiu, trecut în `studies.json`: `"sumar": "romani-15-sumar.md"`. Se poate scrie și din aplicație, cu „Scrie sumarul”. Cât timp lipsește, fila spune că sumarul e în lucru.
 
 ### Adăugarea unui studiu
 
@@ -126,7 +134,8 @@ Build-ul transformă textele în HTML, scrie catalogul (`data/studies/index.json
 
 - `text.json`: versetele NKJV; `notes.json`: trimiterile din coloana centrală (litere) și notele de traducere (cifre), puse după cuvântul marcat, ca trimiterile VDCC.
 - `study/<COD>.json`: pe verset, notele de studiu (o notă pe un interval e la primul verset, cu `to`) și studiile de cuvinte (`kind: "word"`).
-- `study/<COD>.book.json`: introducerea cărții (pagina **Sumar**) și, pe capitol, inserțiile care nu țin de un verset: Bible Times & Culture Notes, articolele, tabelele, hărțile, imaginile (pagina **Informații suplimentare**).
+- `study/facts.json`: autorul și data fiecărei cărți, pe scurt, cu fragmentele din introducere pe care se sprijină (`from`); build-ul le caută în text.
+- `study/<COD>.book.json`: introducerea cărții (`#/DAN/sumar`, pe fișe: Pe scurt, Despre carte, Schița, Cronologia, Articole și hărți; `tools/intro-parts.mjs` o desparte la build) și, pe capitol, inserțiile care nu țin de un verset: Bible Times & Culture Notes, articolele, tabelele, hărțile, imaginile (titlurile de deasupra capitolului; se deschid lângă text, `#/ROM/1/info/2`).
 - `study/index.json`: **indexul notelor și inserțiilor**, pentru alte unelte și aplicații. `items`: fiecare notă sau inserție după un id stabil (`GEN.12.6`, `GEN.12.1-9`, `GEN.1.1.word.heavens`, `GEN.c11.culture.ur`, `GEN.intro`), cu felul ei, versetele (`from`, `to`) sau capitolul, pagina din PDF (`pdf`) și cea tipărită (`page`), cuvintele-titlu găsite în verset (`lemmas`, cu poziția) și trimiterile din text (`refs`). `verses`: pentru fiecare verset, `own` (notele lui), `covers` (notele pe un interval care îl cuprinde) și `cited` (notele și inserțiile care îl citează). Textul unei intrări se ia din fișierul cărții după id. Build-ul îl copiază în `dist/` neschimbat.
 
 Formatele sunt descrise la începutul lui `tools/study-notes.mjs`, care le verifică la build. Importul sortează textul paginii după font (versete Esprit, trimiteri Myriad 6 pt, note Myriad 7 pt cu eticheta albastră, antet Gotham), iar inserțiile după umplerile colorate și imagini. MuPDF nu este o dependență a proiectului; se instalează separat:

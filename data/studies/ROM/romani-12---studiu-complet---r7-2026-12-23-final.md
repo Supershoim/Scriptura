@@ -1,4 +1,4 @@
-# Romani 12 — „O jertfă vie”
+# Romani 12 — O jertfă vie
 
 > **Teză:** De dragul îndurării lui Dumnezeu, descrisă în capitolele 1–11, credincioșii trebuie să-și aducă trupurile ca o jertfă vie și să se lase transformați prin înnoirea minții, ca să discearnă voia lui Dumnezeu (12:1-2). Această jertfă se vede întâi în biserică, unde fiecare, cu smerenie, își folosește darul primit prin har pentru a funcționa ca mădular al trupului lui Hristos. Ea se vede apoi în dragostea fără prefăcătorie, care îi leagă pe frați între ei și are puterea să binecuvânteze chiar și pe prigonitori. Omul care a înțeles îndurarea nu mai răspunde răului cu rău, ci biruie răul prin bine (12:21).
 

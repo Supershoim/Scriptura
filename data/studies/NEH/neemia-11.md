@@ -1,4 +1,4 @@
-# Neemia Capitolul 11 — "Cine Va Locui în Cetatea Sfântă?"
+# Neemia Capitolul 11 — Cine Va Locui în Cetatea Sfântă?
 
 **Context tehnic:** Zidul e gata (cap. 6), legământul e semnat (cap. 10) — dar un oraș cu ziduri și fără oameni e doar o carcasă goală. Cap. 11 rezolvă o problemă strategică reală: Ierusalimul, după 70 de ani de pustiire, rămăsese slab populat, chiar și cu zidurile reconstruite.
 

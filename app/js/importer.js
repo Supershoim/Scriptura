@@ -3,7 +3,7 @@
 // The visual and the atlas entries are made later, on the computer (/regenerate-visuals).
 import { $, esc } from './util.js';
 import { books } from './data.js';
-import { github, requireUnlock, onLockChange } from './lock.js';
+import { github, requireUnlock, onLockChange, api } from './lock.js';
 import { commitFiles, readFile } from './github.js';
 import * as catalog from './catalog.js';
 
@@ -13,7 +13,7 @@ let files = [];   // [{ name, text, label }]
 
 // Adds the new study to the book's list. Returns the new list, or throws an Error whose message is shown.
 // list: the current studies.json ([] for a book without studies); entry: { chapter, date, title, summary, themes, parts }.
-// replace: the study of the same chapter is swapped for the new one (its visual and covers are kept). Without it,
+// replace: the study of the same chapter is swapped for the new one (its visual, covers and summary page are kept). Without it,
 // anything that would replace an existing study or file is refused. Returns { list, removed }: removed are the old
 // part files the new study does not reuse (the build refuses .md files studies.json does not list; git keeps them).
 function mergeEntry(list, entry, replace) {
@@ -25,7 +25,7 @@ function mergeEntry(list, entry, replace) {
   const removed = taken ? taken.parts.map(p => p.file).filter(f => !entry.parts.some(p => p.file === f)) : [];
   if (taken) {
     list = list.filter(s => s !== taken);
-    entry = { ...entry, ...taken.visual && { visual: taken.visual }, ...taken.covers && { covers: taken.covers } };
+    entry = { ...entry, ...taken.visual && { visual: taken.visual }, ...taken.covers && { covers: taken.covers }, ...taken.sumar && { sumar: taken.sumar } };
   }
   const used = new Set(list.flatMap(s => s.parts.map(p => p.file)));
   const clash = entry.parts.find(p => used.has(p.file));
@@ -72,7 +72,7 @@ function studiesOf(b) {
       chapter: s.c, date: s.date, title: s.title, summary: s.summary, themes: s.themes,
       parts: s.parts.map(p => ({ label: p.label, file: p.src.split('/').pop() }))
     }));
-    const local = () => fetch(`/api/file?path=${encodeURIComponent(path)}`, { cache: 'no-store' })
+    const local = () => api('file?path=' + encodeURIComponent(path))
       .then(r => r.ok ? r.json() : fromCatalog()).catch(fromCatalog);
     const list = github() ? readFile(path).then(f => f ? JSON.parse(f.text) : []).catch(local) : local();
     lists.set(b, list);
@@ -100,7 +100,7 @@ async function prefill() {
     $('importDate').value = s.date || today();
   }
   $('importPrevious').innerHTML = s
-    ? `Capitolul are deja studiul ${/^[„"]/.test(s.title) ? esc(s.title) : `„${esc(s.title)}”`} (${s.parts.map(p => `<code>${esc(p.file)}</code>`).join(', ')}). Câmpurile sunt cele ale lui; alege fișierul nou și trimite.`
+    ? `Capitolul are deja studiul „${esc(s.title)}” (${s.parts.map(p => `<code>${esc(p.file)}</code>`).join(', ')}). Câmpurile sunt cele ale lui; alege fișierul nou și trimite.`
     : '';
   $('importPrevious').hidden = !s;
   files.forEach((f, i) => { f.label = labelFor(f.name, i); });
@@ -144,10 +144,13 @@ async function pick(e) {
   renderFiles();
 }
 
+// A title has no quotation marks, even when it is a verse.
+const bare = title => title.replace(/["„”“«»]/g, '').trim();
+
 async function submit() {
   const b = $('importBook').value, chapter = +$('importChapter').value;
   const entry = {
-    chapter, date: $('importDate').value, title: $('importTitle').value.trim(), summary: $('importSummary').value.trim(),
+    chapter, date: $('importDate').value, title: bare($('importTitle').value), summary: $('importSummary').value.trim(),
     themes: $('importThemes').value.split(',').map(t => t.trim()).filter(Boolean),
     parts: files.map(f => ({ label: f.label.trim() || f.name, file: f.name }))
   };

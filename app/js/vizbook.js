@@ -3,7 +3,7 @@
 import { esc } from './util.js';
 import { books, bookIndex } from './data.js';
 import { forChapter } from './catalog.js';
-import { entity, chips, openPanel, svgLines, wrap, select, entityPanel, onAction } from './vizcore.js';
+import { entity, chips, openPanel, svgLines, wrap, select, entityPanel, onAction, zoomFigures } from './vizcore.js';
 
 const bookOf = id => books[bookIndex.get(id)];
 
@@ -272,6 +272,7 @@ export function timeline(block) {
           current = +v.dataset.view;
           el.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.view === current)));
           morph(el.querySelector('.visbox'), timelineSvg(d, views[current]));
+          zoomFigures(el);
           return;
         }
         const ev = e.target.closest('[data-ev]');

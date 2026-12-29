@@ -1,4 +1,4 @@
-# Neemia Capitolul 8 — "Bucuria Domnului va fi Tăria Voastră"
+# Neemia Capitolul 8 — Bucuria Domnului va fi Tăria Voastră
 
 **Context tehnic:** Sărim de la faza de construcție (cap. 1-7, zidul terminat în 52 de zile) la faza de "deployment" spiritual — activarea Legii în viața poporului. Structura fizică e gata; acum urmează configurarea internă a comunității.
 

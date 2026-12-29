@@ -60,7 +60,8 @@ export function findReferences(text, defaultBook) {
   let m, lastBook = null, lastEnd = -1;
   REF.lastIndex = 0;
   while ((m = REF.exec(text))) {
-    let start = m.index, book = m[1] ? bookFor(m[1]) : null;
+    // "în 9:25" is the preposition, not Ioan ("In 9:25").
+    let start = m.index, book = m[1] && !/^[iî]n\s/.test(m[1]) ? bookFor(m[1]) : null;
     if (m[1] && !book) start += m[1].length;
     // "Rom 8:28; 9:5" -> the second reference keeps the book named before it.
     if (!book) book = lastBook && /^[\s,;și]*$/.test(text.slice(lastEnd, start)) ? lastBook : defaultBook;
@@ -108,6 +109,9 @@ function linkText(root, skip, find) {
 const SKIP = 'a, code, pre, .ref-link, svg title, svg desc';
 const linkReferences = (root, defaultBook) => linkText(root, SKIP, text => findReferences(text, defaultBook));
 const linkVerses = (root, book, c) => linkText(root, SKIP + ', h1, h2, h3', text => findVerses(text, book, c));
+
+// The introduction and the inserts of the study Bible: references without a book are to the book itself.
+export const linkBook = linkReferences;
 
 export function linkStudy(root, study) {
   linkReferences(root, study.b);

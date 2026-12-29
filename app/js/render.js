@@ -42,7 +42,7 @@ export function verseHtml(translation, own, search) {
 // One translation's cell on a canonical row.
 export function cellHtml(translation, canon, search) {
   const owns = translation.versesAt(canon);
-  const head = `<span class="cell-label" aria-hidden="true">${esc(translation.meta.abbreviation)}</span>`;
+  const head = `<span class="cell-label" aria-hidden="true" style="--accent:${esc(translation.meta.color || '')}">${esc(translation.meta.abbreviation)}</span>`;
   if (!owns.length)
     return `<div class="cell" data-t="${translation.id}">${head}<span class="vnum">—</span><div class="vtext missing">${esc(translation.gapNote(canon))}</div></div>`;
   const c = parseKey(canon);

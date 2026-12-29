@@ -7,7 +7,7 @@
 // The other block types live in vizbook.js, vizchapter.js and vizmap.js; this module dispatches all of them.
 import { esc } from './util.js';
 import { studies, bookOf, json } from './catalog.js';
-import { loadAtlas, getAtlas, openPanel } from './vizcore.js';
+import { loadAtlas, getAtlas, openPanel, zoomFigures } from './vizcore.js';
 import { bookMap, timeline } from './vizbook.js';
 import { chapterMap, network, history } from './vizchapter.js';
 import { map, smoothPath, loadLand } from './vizmap.js';
@@ -307,6 +307,7 @@ function draw() {
   root.innerHTML = view.banner + nav + sections.join('');
   for (const [i, mount] of mounts) mount?.(root.querySelector(`[data-block="${i}"]`));
   spec.blocks.forEach((b, i) => { if (b.type === 'causal') causalSelect(i, view.causal[i] || null); });
+  zoomFigures(root);
 }
 
 // study: a catalog entry, or { b } for a book page. visual: { path, src, stale }. banner: HTML above (e.g. "out of date").
@@ -338,6 +339,7 @@ export function visualClick(e) {
     const [i, k] = jr.dataset.jr.split(':');
     view.journey[i] = k;
     view.root.querySelector(`[data-journeys="${i}"]`).innerHTML = journeysBody(view.spec.blocks[i].data, view.study, +i);
+    zoomFigures(view.root);
     return true;
   }
   const cz = e.target.closest('[data-cz]');

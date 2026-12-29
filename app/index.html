@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#173f3b">
+<meta name="theme-color" content="#ffffff">
 <meta name="description" content="Citește traduceri ale Bibliei în paralel, verset cu verset, cu trimiteri și căutare. Funcționează și offline.">
 <title>Scriptura</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -14,93 +14,164 @@
 <meta name="apple-mobile-web-app-title" content="Scriptura">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header class="topbar">
+<body data-section="bible">
+<svg hidden aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 4.7 4.7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9.5 6 6 6-6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M20 12H5m6-6.5L4.5 12l6.5 6.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5"/><path d="M15.5 8.5V6.2A2.2 2.2 0 0 0 13.3 4H6.2A2.2 2.2 0 0 0 4 6.2v7.1a2.2 2.2 0 0 0 2.2 2.2h2.3"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3.3-3.3A4 4 0 0 0 13.3 5l-1.2 1.2M14 10a4 4 0 0 0-5.7 0L5 13.3A4 4 0 0 0 10.7 19l1.2-1.2"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-4.5L16.5 4 20 7.5 8.5 19zM14 6.5 17.5 10"/></symbol>
+  <symbol id="i-study" viewBox="0 0 24 24"><path d="M6 3.5h8.5L19 8v12.5H6zM14 3.5V8.5h5M9 12.5h7M9 16h7"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9.5 4.3 6.5 4 3.5 4.5v14c3-.5 6-.2 8.5 1.5 2.5-1.7 5.5-2 8.5-1.5v-14C17.5 4 14.5 4.3 12 6zm0 0v14"/></symbol>
+  <symbol id="i-comment" viewBox="0 0 24 24"><path d="M4 5.5h16v11h-8.5L7 20.5v-4H4z"/></symbol>
+</svg>
+
+<header class="topbar" id="topbar">
   <a class="brand" href="#" id="home" aria-label="Scriptura, pagina de start">
-    <span class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 5C8 2 3 3 2 4v15c3-2 7-1 10 1 3-2 7-3 10-1V4c-1-1-6-2-10 1Zm0 0v15M5 7c2-.5 3 0 4 .6M15 7.6c1-.6 2-1.1 4-.6M5 10c2-.5 3 0 4 .6M15 10.6c1-.6 2-1.1 4-.6"/></svg></span>
-    <span><span class="brand-name">Scriptura</span><span class="eyebrow">Studiu și text</span></span>
+    <svg class="logo" viewBox="3 -80 417 104" aria-hidden="true"><path d="M4-13.72 17.29-20.65C18.78-17.63 20.74-15.4 23.17-13.96 25.59-12.53 28.26-11.82 31.15-11.82 34.7-11.82 37.34-12.49 39.06-13.84 40.79-15.19 41.65-17.06 41.65-19.43 41.65-21.87 40.71-23.8 38.84-25.2 36.97-26.6 34.02-27.67 29.98-28.42 22.23-29.92 16.54-32.32 12.92-35.62 9.29-38.92 7.47-43.49 7.47-49.32 7.47-55.96 9.81-61.26 14.5-65.23 19.19-69.21 25.37-71.19 33.06-71.19 38.3-71.19 42.89-70.13 46.83-68.02 50.76-65.9 53.86-62.87 56.1-58.94L43.12-52.25C41.81-54.46 40.33-56.06 38.67-57.06 37.01-58.05 34.86-58.54 32.23-58.54 29.17-58.54 26.81-57.88 25.17-56.54 23.53-55.21 22.71-53.53 22.71-51.51 22.71-49.46 23.52-47.81 25.15-46.56 26.77-45.3 29.82-44.29 34.28-43.51 41.7-42.17 47.31-39.71 51.1-36.11 54.89-32.51 56.79-27.64 56.79-21.48 56.79-14.52 54.56-8.99 50.1-4.91 45.64-.82 39.27 1.22 31.01 1.22 25.02 1.22 19.62-.09 14.82-2.71 10.02-5.33 6.41-9 4-13.72ZM105.79-11.57C103.54-7.37 100.49-4.19 96.64-2.03 92.78 .14 88.36 1.22 83.38 1.22 75.37 1.22 69.11-1.08 64.6-5.69 60.1-10.29 57.84-16.32 57.84-23.78 57.84-32.28 60.33-38.96 65.31-43.85 70.29-48.73 76.77-51.17 84.75-51.17 89.66-51.17 93.99-50.02 97.73-47.73 101.48-45.43 104-42.09 105.3-37.7L92.8-33.06C91.83-35.17 90.65-36.73 89.26-37.72 87.88-38.71 86.18-39.21 84.16-39.21 81.13-39.21 78.6-38.05 76.57-35.72 74.53-33.39 73.52-29.75 73.52-24.8 73.52-20.12 74.48-16.68 76.4-14.5 78.32-12.32 80.76-11.23 83.72-11.23 85.97-11.23 87.86-11.71 89.41-12.67 90.96-13.63 92.38-15.17 93.68-17.29L105.79-11.57ZM141.95-36.52C140.88-36.88 139.82-37.15 138.78-37.33 137.74-37.51 136.71-37.6 135.7-37.6 132.64-37.6 130.15-36.37 128.23-33.91 126.31-31.45 125.35-28.11 125.35-23.88V0H109.92V-50H125.35V-41.11H125.55C126.75-44.37 128.46-46.81 130.67-48.44 132.89-50.07 135.54-50.88 138.63-50.88 139.84-50.88 140.98-50.79 142.08-50.61 143.17-50.43 144.25-50.13 145.32-49.71L141.95-36.52ZM154.04-56.54C151.37-56.54 149.19-57.36 147.5-59.01 145.81-60.65 144.96-62.7 144.96-65.14 144.96-67.68 145.81-69.74 147.5-71.34 149.19-72.93 151.37-73.73 154.04-73.73 156.74-73.73 158.93-72.93 160.61-71.34 162.29-69.74 163.12-67.68 163.12-65.14 163.12-62.6 162.29-60.53 160.61-58.94 158.93-57.34 156.74-56.54 154.04-56.54ZM161.76 0H146.33V-50H161.76V0ZM184.59-4.25H184.39V23H168.96V-50H184.39V-43.51H184.59C186.51-46.08 188.87-48.01 191.67-49.29 194.47-50.58 197.59-51.22 201.04-51.22 207.56-51.22 212.63-49.06 216.28-44.73 219.93-40.4 221.75-34.29 221.75-26.42 221.75-18.08 219.63-11.39 215.4-6.35 211.17-1.3 205.65 1.22 198.85 1.22 195.82 1.22 193.09 .76 190.64-.15 188.2-1.06 186.18-2.43 184.59-4.25ZM184.15-26.9V-21.73C184.15-18.51 185.14-15.89 187.13-13.87 189.11-11.85 191.62-10.84 194.65-10.84 198.1-10.84 200.84-12.17 202.88-14.84 204.91-17.51 205.93-21.31 205.93-26.22 205.93-30.55 205.02-33.8 203.22-35.96 201.41-38.13 198.83-39.21 195.48-39.21 192.26-39.21 189.56-38.09 187.4-35.84 185.23-33.59 184.15-30.62 184.15-26.9ZM259.28-3.56C257.75-2.16 255.86-1.02 253.61-.12 251.37 .77 248.93 1.22 246.29 1.22 240.56 1.22 236.31-.1 233.54-2.73 230.78-5.37 229.39-9.31 229.39-14.55V-38.62H221.29V-50H229.39V-62.74L244.78-65.48V-50H256.79V-38.62H244.78V-14.65C244.78-13.12 245.11-11.96 245.78-11.18 246.44-10.4 247.38-10.01 248.58-10.01 249.3-10.01 250.02-10.13 250.76-10.38 251.49-10.62 252.26-11.12 253.08-11.87L259.28-3.56ZM309.5-.05H294.07V-6.4H293.88C292.31-4.12 290.13-2.29 287.31-.9 284.49 .48 281.67 1.17 278.84 1.17 273.04 1.17 268.66-.59 265.68-4.1 262.7-7.62 261.21-12.58 261.21-18.99V-50.05H276.59V-21.34C276.59-18.15 277.28-15.6 278.64-13.7 280.01-11.79 282.04-10.84 284.75-10.84 287.45-10.84 289.68-11.85 291.44-13.87 293.19-15.89 294.07-18.44 294.07-21.53V-50.05H309.5V-.05ZM348.54-36.52C347.47-36.88 346.41-37.15 345.37-37.33 344.33-37.51 343.3-37.6 342.29-37.6 339.24-37.6 336.74-36.37 334.82-33.91 332.9-31.45 331.94-28.11 331.94-23.88V0H316.51V-50H331.94V-41.11H332.14C333.34-44.37 335.05-46.81 337.27-48.44 339.48-50.07 342.13-50.88 345.22-50.88 346.43-50.88 347.58-50.79 348.67-50.61 349.76-50.43 350.84-50.13 351.91-49.71L348.54-36.52ZM394.72 0H380.12V-5.62H379.92C378.07-3.34 375.89-1.63 373.4-.49 370.91 .65 368.12 1.22 365.03 1.22 360.8 1.22 357.14-.09 354.04-2.71 350.95-5.33 349.4-8.94 349.4-13.53 349.4-17.99 350.89-21.72 353.85-24.73 356.81-27.74 361.17-29.56 366.93-30.18L380.21-31.59V-33.11C380.21-35.55 379.44-37.39 377.9-38.62 376.35-39.86 374.42-40.48 372.11-40.48 369.8-40.48 367.76-39.94 366.01-38.87 364.25-37.79 362.65-36.2 361.22-34.08L350.92-40.23C352.71-43.1 355.57-45.65 359.51-47.88 363.45-50.11 368.11-51.22 373.48-51.22 380.38-51.22 385.64-49.45 389.27-45.9 392.9-42.35 394.72-37.01 394.72-29.88V0ZM380.21-20.31V-22.22L370.25-21.24C367.94-20.98 366.26-20.34 365.2-19.31 364.14-18.29 363.61-16.89 363.61-15.14 363.61-13.57 364.2-12.28 365.37-11.25 366.54-10.23 368.02-9.72 369.81-9.72 372.87-9.72 375.37-10.72 377.31-12.72 379.25-14.72 380.21-17.25 380.21-20.31Z"/><circle class="colon" cx="412" cy="-42" r="8"/><circle class="colon" cx="412" cy="-8" r="8"/></svg>
+    <svg class="logo short" viewBox="3 -80 77 104" aria-hidden="true"><path d="M4-13.72 17.29-20.65C18.78-17.63 20.74-15.4 23.17-13.96 25.59-12.53 28.26-11.82 31.15-11.82 34.7-11.82 37.34-12.49 39.06-13.84 40.79-15.19 41.65-17.06 41.65-19.43 41.65-21.87 40.71-23.8 38.84-25.2 36.97-26.6 34.02-27.67 29.98-28.42 22.23-29.92 16.54-32.32 12.92-35.62 9.29-38.92 7.47-43.49 7.47-49.32 7.47-55.96 9.81-61.26 14.5-65.23 19.19-69.21 25.37-71.19 33.06-71.19 38.3-71.19 42.89-70.13 46.83-68.02 50.76-65.9 53.86-62.87 56.1-58.94L43.12-52.25C41.81-54.46 40.33-56.06 38.67-57.06 37.01-58.05 34.86-58.54 32.23-58.54 29.17-58.54 26.81-57.88 25.17-56.54 23.53-55.21 22.71-53.53 22.71-51.51 22.71-49.46 23.52-47.81 25.15-46.56 26.77-45.3 29.82-44.29 34.28-43.51 41.7-42.17 47.31-39.71 51.1-36.11 54.89-32.51 56.79-27.64 56.79-21.48 56.79-14.52 54.56-8.99 50.1-4.91 45.64-.82 39.27 1.22 31.01 1.22 25.02 1.22 19.62-.09 14.82-2.71 10.02-5.33 6.41-9 4-13.72Z"/><circle class="colon" cx="72" cy="-42" r="8"/><circle class="colon" cx="72" cy="-8" r="8"/></svg>
   </a>
   <nav class="modes" aria-label="Secțiune">
     <button type="button" data-mode="bible" aria-pressed="true">Biblia</button>
     <button type="button" data-mode="studies" aria-pressed="false">Studii</button>
   </nav>
-  <div class="headtools">
-    <span id="status" class="status" hidden><span class="dot"></span><span id="statusText"></span></span>
-    <button type="button" id="translationsButton" class="ghost" aria-haspopup="dialog">Traduceri <span id="translationsCount" class="pill"></span></button>
-    <button type="button" id="fontDown" class="ghost icon" title="Micșorează textul" aria-label="Micșorează textul">A−</button>
-    <button type="button" id="fontUp" class="ghost icon" title="Mărește textul" aria-label="Mărește textul">A+</button>
-    <button type="button" id="theme" class="ghost icon" title="Tema" aria-label="Schimbă tema">◐</button>
-    <button type="button" id="help" class="ghost icon" title="Ajutor și surse" aria-label="Ajutor și surse">?</button>
-  </div>
-</header>
+  <nav class="chapnav" id="bibleNav" aria-label="Capitolul">
+    <button type="button" id="prev" class="icon" title="Capitolul anterior (←)" aria-label="Capitolul anterior"><svg class="i"><use href="#i-prev"/></svg></button>
+    <button type="button" id="chapterButton" class="chapnow" aria-haspopup="dialog" title="Alege cartea și capitolul"><span id="chapterNow"></span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
+    <button type="button" id="next" class="icon" title="Capitolul următor (→)" aria-label="Capitolul următor"><svg class="i"><use href="#i-next"/></svg></button>
+  </nav>
+  <nav class="chapnav" id="studyNav" aria-label="Studiul" hidden>
+    <button type="button" id="studyBack" class="back"><svg class="i" aria-hidden="true"><use href="#i-back"/></svg>Înapoi</button>
+    <button type="button" id="studyPrev" class="icon" aria-label="Studiul anterior"><svg class="i"><use href="#i-prev"/></svg></button>
+    <button type="button" id="studyContents" class="chapnow" aria-controls="studySide" aria-expanded="false" title="Cuprinsul studiului"><span id="studyNow"></span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></button>
+    <button type="button" id="studyNext" class="icon" aria-label="Studiul următor"><svg class="i"><use href="#i-next"/></svg></button>
+  </nav>
 
-<div class="layout" id="bibleView">
-  <aside class="sidebar" aria-label="Cărțile Bibliei">
-    <input id="bookFilter" class="bookfind" type="search" placeholder="Găsește o carte…" aria-label="Filtrează lista cărților">
-    <div class="tabs" role="group" aria-label="Testament">
-      <button type="button" data-tab="all" class="active">Toate</button>
-      <button type="button" data-tab="ot">Vechiul</button>
-      <button type="button" data-tab="nt">Noul</button>
+  <form id="searchForm" role="search" class="search">
+    <div class="searchbox">
+      <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+      <label for="query" class="sr">Text sau referință biblică</label>
+      <input id="query" type="search" autocomplete="off" enterkeyhint="search" placeholder="Caută: Ioan 3:16 sau un cuvânt" aria-describedby="searchHint">
+      <kbd aria-hidden="true">/</kbd>
+      <button type="button" class="ghost small search-close">Închide</button>
     </div>
-    <nav id="booklist" class="booklist"></nav>
-  </aside>
-
-  <main>
-    <form id="searchForm" role="search" class="search">
-      <div class="searchbox">
-        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 4.7 4.7"/></svg>
-        <label for="query" class="sr">Text sau referință biblică</label>
-        <input id="query" type="search" autocomplete="off" enterkeyhint="search" placeholder="Cuvânt, expresie sau referință: Ioan 3:16">
-        <button type="submit" class="primary">Caută</button>
-      </div>
-      <div class="searchoptions">
-        <select id="searchIn" aria-label="Traducerea în care cauți"></select>
-        <select id="scope" aria-label="Zona în care cauți">
+    <div id="searchPanel" class="searchpanel" hidden>
+      <p id="searchHint" class="hint">O referință (<strong>Rom 8:28-30</strong>) deschide pasajul. Cuvintele caută în text, cu sau fără diacritice.</p>
+      <div class="searchfields">
+        <label class="field">Traducerea <select id="searchIn"></select></label>
+        <label class="field">Zona <select id="scope">
           <option value="all">Toată Biblia</option>
           <option value="ot">Vechiul Testament</option>
           <option value="nt">Noul Testament</option>
           <option value="book">Cartea curentă</option>
-        </select>
-        <select id="mode" aria-label="Modul de potrivire">
+        </select></label>
+        <label class="field">Potrivirea <select id="mode">
           <option value="all">Toate cuvintele</option>
           <option value="phrase">Expresie exactă</option>
           <option value="any">Oricare cuvânt</option>
-        </select>
-        <label class="check"><input id="whole" type="checkbox">Cuvinte întregi</label>
+        </select></label>
       </div>
-    </form>
+      <div class="searchfoot">
+        <label class="check"><input id="whole" type="checkbox">Doar cuvinte întregi</label>
+        <button type="submit" class="primary">Caută</button>
+      </div>
+    </div>
+  </form>
+  <form id="studySearchForm" role="search" class="search">
+    <div class="searchbox">
+      <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
+      <label for="studyQuery" class="sr">Caută în studii</label>
+      <input id="studyQuery" type="search" autocomplete="off" enterkeyhint="search" placeholder="Caută în studii: Rom 2:13, har, legământ">
+      <kbd aria-hidden="true">/</kbd>
+      <button type="button" class="ghost small search-close">Închide</button>
+    </div>
+  </form>
 
-    <section class="reader" aria-labelledby="title">
-      <div class="readerbar">
-        <div class="readerhead">
-          <div id="eyebrow" class="eyebrow"></div>
-          <h1 id="titleWrap"><button type="button" id="title" class="title" aria-haspopup="dialog"></button></h1>
+  <div class="headtools">
+    <span id="status" class="status" hidden><span class="dot"></span><span id="statusText"></span></span>
+    <button type="button" id="searchOpen" class="ghost icon" aria-label="Caută"><svg class="i"><use href="#i-search"/></svg></button>
+    <button type="button" id="translationsButton" class="ghost" data-dialog="translationsDialog" aria-haspopup="dialog">Traduceri <span class="pill" data-count></span></button>
+    <button type="button" id="viewButton" class="ghost icon" title="Mărimea textului, tema, afișarea" aria-label="Afișare: mărimea textului, tema" aria-expanded="false" aria-controls="viewPanel"><span class="aa" aria-hidden="true"><small>A</small>A</span></button>
+    <button type="button" id="authorButton" class="ghost icon author-only" title="Editarea este deschisă" aria-label="Editarea este deschisă: parola și închiderea"><svg class="i"><use href="#i-pen"/></svg></button>
+    <button type="button" id="help" class="ghost icon" data-dialog="helpDialog" title="Ajutor și surse" aria-label="Ajutor și surse">?</button>
+  </div>
+</header>
+
+<section id="viewPanel" class="viewpanel" aria-labelledby="viewTitle" hidden>
+  <div class="viewpanel-head"><h2 id="viewTitle">Afișare</h2><button type="button" id="viewClose" class="ghost icon" aria-label="Închide">×</button></div>
+  <div class="size-head"><h3><label for="fontSize">Mărimea textului</label></h3><output id="fontValue" for="fontSize">19 px</output><button type="button" id="fontReset" class="ghost small" title="Revino la 19 px">Implicit</button></div>
+  <div class="text-size">
+    <button type="button" id="fontDown" class="icon" aria-label="Micșorează textul">A</button>
+    <input id="fontSize" type="range" min="14" max="30" step="1" value="19">
+    <button type="button" id="fontUp" class="icon" aria-label="Mărește textul">A</button>
+  </div>
+  <h3 id="themeLabel">Tema</h3>
+  <div class="seg" role="group" aria-labelledby="themeLabel">
+    <button type="button" data-theme-set="auto">Ca sistemul</button>
+    <button type="button" data-theme-set="light">Luminoasă</button>
+    <button type="button" data-theme-set="dark">Întunecată</button>
+  </div>
+  <div class="bible-only">
+    <h3 id="layoutLabel">Traducerile</h3>
+    <div class="seg" role="group" aria-labelledby="layoutLabel">
+      <button type="button" data-layout-set="auto" title="Coloane când e loc">Automat</button>
+      <button type="button" data-layout-set="columns">Alăturate</button>
+      <button type="button" data-layout-set="stacked">Una sub alta</button>
+    </div>
+    <h3>În text și după verset</h3>
+    <label class="check"><input id="fnRefs" type="checkbox">Trimiteri și note tipărite în text</label>
+    <label class="check"><input id="fnNotes" type="checkbox">Note din Biblia de studiu</label>
+    <label class="check"><input id="fnStudies" type="checkbox">Studii care menționează versetul</label>
+    <label class="check"><input id="fnComments" type="checkbox">Comentariile mele</label>
+  </div>
+  <div class="viewpanel-more">
+    <button type="button" class="ghost" data-dialog="translationsDialog">Traduceri afișate <span class="pill" data-count></span></button>
+    <button type="button" class="ghost" data-dialog="helpDialog">Ajutor și surse</button>
+  </div>
+</section>
+
+<div class="layout" id="bibleView">
+  <aside class="sidebar" aria-label="Cărțile Bibliei">
+    <div class="sidetop">
+      <input id="bookFilter" class="bookfind" type="search" placeholder="Găsește o carte" aria-label="Filtrează lista cărților">
+      <div class="tabs" role="group" aria-label="Testament">
+        <button type="button" data-tab="all" class="active">Toate</button>
+        <button type="button" data-tab="ot">Vechiul</button>
+        <button type="button" data-tab="nt">Noul</button>
+      </div>
+    </div>
+    <nav id="booklist" class="booklist" aria-label="Cărți și capitole"></nav>
+  </aside>
+
+  <main>
+    <section class="reader" id="reader" aria-labelledby="title">
+      <div class="readerhead">
+        <div>
+          <h1 id="title"></h1>
           <div id="meta" class="meta" role="status" aria-live="polite">Se încarcă…</div>
-          <nav id="bookExtras" class="bookextras" aria-label="Din Biblia de studiu" hidden>
-            <a id="summaryLink" hidden>Sumar</a><a id="extraLink" hidden>Informații suplimentare</a>
-          </nav>
         </div>
         <div class="readerbuttons">
-          <button type="button" id="back" hidden>← Înapoi la lectură</button>
-          <button type="button" id="addStudy" title="Adaugă sau înlocuiește studiul acestui capitol">Adaugă studiu</button>
-          <button type="button" id="share" title="Copiază linkul către acest loc">Link</button>
-          <button type="button" id="copyAll" title="Copiază capitolul în toate traducerile afișate">Copiază capitolul</button>
-          <button type="button" id="prev" class="icon" title="Capitolul anterior" aria-label="Capitolul anterior">←</button>
-          <button type="button" id="next" class="icon" title="Capitolul următor" aria-label="Capitolul următor">→</button>
+          <button type="button" id="back" hidden><svg class="i" aria-hidden="true"><use href="#i-back"/></svg>Înapoi la lectură</button>
+          <button type="button" id="copyAll" title="Copiază capitolul în toate traducerile afișate"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copiază capitolul</span></button>
+          <button type="button" id="share" title="Copiază linkul către acest loc"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span>Copiază linkul</span></button>
+          <button type="button" id="addStudy" class="author-only" title="Adaugă sau înlocuiește studiul acestui capitol"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg><span>Adaugă studiu</span></button>
         </div>
       </div>
-
-      <div class="text-size" role="group" aria-label="Dimensiunea textului">
-        <label for="fontSize">Dimensiune text</label>
-        <input id="fontSize" type="range" min="14" max="30" step="1" value="19">
-        <output id="fontValue" for="fontSize">19 px</output>
-        <button type="button" id="fontReset" title="Revino la 19 px">Implicit</button>
+      <div class="resources">
+        <nav id="studyLink" class="studylink" aria-label="Studii pentru acest capitol" hidden></nav>
+        <nav id="bookExtras" class="bookextras" aria-label="Din Biblia de studiu" hidden>
+          <a id="summaryLink"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg><span>Introducerea cărții</span></a>
+        </nav>
       </div>
-
-      <nav id="studyLink" class="studylink" aria-label="Studii pentru acest capitol" hidden></nav>
+      <nav id="inserts" class="inserts" aria-label="Informații suplimentare la acest capitol" hidden></nav>
       <div id="notice" class="notice" hidden></div>
       <div id="columns" class="columns"><div class="loading">Se încarcă textele biblice…</div></div>
       <div id="pagination" class="pagination" hidden></div>
+      <nav id="chapterEnd" class="chapterend" aria-label="Continuă lectura" hidden></nav>
     </section>
 
     <footer class="footer">
@@ -108,68 +179,84 @@
       <a id="offlineFile" href="Scriptura.html" download hidden>Descarcă fișierul offline (HTML)</a>
     </footer>
   </main>
+
+  <div id="insertScrim" class="insert-scrim"></div>
+  <aside id="insertPanel" class="insert-panel" aria-label="Informații suplimentare" tabindex="-1" inert>
+    <div class="ip-top" id="insertTop">
+      <span id="insertCount" aria-live="polite"></span>
+      <button type="button" class="icon" id="insertPrev" aria-label="Articolul anterior"><svg class="i" aria-hidden="true"><use href="#i-prev"/></svg></button>
+      <button type="button" class="icon" id="insertNext" aria-label="Articolul următor"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button>
+      <button type="button" class="icon" id="insertClose" aria-label="Închide"><span aria-hidden="true">×</span></button>
+    </div>
+    <div class="ip-scroll" id="insertScroll"><div class="ip-body" id="insertBody"></div></div>
+  </aside>
 </div>
 
-<div class="layout" id="studiesView" hidden>
-  <aside class="sidebar" aria-label="Studii pe cărți">
-    <div id="studyProgress" class="progress"></div>
-    <input id="studyBookFilter" class="bookfind" type="search" placeholder="Găsește o carte…" aria-label="Filtrează lista cărților">
-    <div class="tabs" role="group" aria-label="Testament">
-      <button type="button" data-study-tab="all" class="active">Toate</button>
-      <button type="button" data-study-tab="ot">Vechiul</button>
-      <button type="button" data-study-tab="nt">Noul</button>
-    </div>
-    <nav id="studyBooks" class="booklist studybooks"></nav>
-  </aside>
-
+<div id="studiesView" hidden>
   <main>
-    <section id="studyCatalog" aria-label="Catalogul studiilor">
-      <form id="studySearchForm" role="search" class="search">
-        <div class="searchbox">
-          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.7" cy="10.7" r="6.8"/><path d="m16 16 4.7 4.7"/></svg>
-          <label for="studyQuery" class="sr">Caută în studii</label>
-          <input id="studyQuery" type="search" autocomplete="off" enterkeyhint="search" placeholder="Caută în studii: Rom 2:13, Fapte 13, har, legământ…">
+    <section id="studyCatalog" aria-labelledby="catalogTitle">
+      <div class="cataloghead">
+        <div>
+          <h1 id="catalogTitle">Studii</h1>
+          <div id="catalogMeta" class="meta"></div>
         </div>
-        <div class="searchoptions">
+        <div class="filters">
           <select id="studyBook" class="mobile-only" aria-label="Cartea"></select>
           <select id="studyTheme" aria-label="Tema"></select>
-          <button type="button" id="studyReset" class="ghost small">Resetează</button>
-          <button type="button" id="importOpen" class="ghost small">Importă studiu</button>
+          <button type="button" id="studyReset" class="ghost">Scoate filtrele</button>
+          <button type="button" id="importOpen" class="ghost author-only"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg>Importă un studiu</button>
         </div>
-      </form>
-      <div id="studyBookPanel" class="bookpanel" hidden></div>
+      </div>
+      <div id="studyShelf" class="shelves" role="group" aria-label="Cărțile Bibliei"></div>
+      <div id="studySpread" class="spread"></div>
       <div id="studyBookVisual" class="visual" hidden></div>
       <div id="studyResults" class="studyresults" aria-live="polite"></div>
     </section>
 
     <section id="studyReader" class="studyreader" hidden aria-labelledby="studyTitle">
-      <div class="readerbar">
-        <div class="readerhead">
-          <div id="studyEyebrow" class="eyebrow"></div>
-          <h1 id="studyTitle"></h1>
-          <div id="studyMeta" class="meta"></div>
+      <header id="studyOpening" class="opening">
+        <div class="op-in">
+          <nav id="studyCrumbs" class="crumbs" aria-label="Unde ești în Studii" hidden></nav>
+          <div class="op-grid">
+            <div id="studyNumber" class="op-n" aria-hidden="true"></div>
+            <div class="op-main">
+              <h1 id="studyTitle"></h1>
+              <div id="studyLead" class="op-lead"></div>
+              <div id="studyThemes" class="op-themes" role="group" aria-label="Teme"></div>
+              <div class="op-acts">
+                <button type="button" id="studyResume" class="op-main-act" hidden></button>
+                <button type="button" id="studyBible"></button>
+                <button type="button" id="studyEdit" class="author-only" data-edit="">Editează</button>
+                <span id="studyMeta"></span>
+              </div>
+            </div>
+          </div>
+          <div id="studyParts" class="parts" role="tablist" aria-label="Părțile studiului"></div>
         </div>
-        <div class="readerbuttons">
-          <button type="button" id="studyBack">← Catalog</button>
-          <button type="button" id="studyBible" title="Deschide capitolul în Biblie"></button>
-          <button type="button" id="studyPrev" class="icon" aria-label="Studiul anterior">←</button>
-          <button type="button" id="studyNext" class="icon" aria-label="Studiul următor">→</button>
-        </div>
-      </div>
-      <div class="studytools">
-        <div id="studyParts" class="parts" role="tablist" aria-label="Părțile studiului"></div>
-        <label for="studyFind" class="sr">Caută în această parte</label>
-        <input id="studyFind" type="search" placeholder="Caută în pagină" autocomplete="off">
-        <span id="studyFindCount" class="meta"></span>
-        <button type="button" id="studyEdit" class="ghost small" data-edit="">Editează</button>
-      </div>
+      </header>
       <div class="studygrid">
-        <nav id="studyToc" class="toc" aria-label="Cuprins"></nav>
+        <aside id="studySide" class="studyside" aria-label="Cuprins și căutare">
+          <div class="findbox">
+            <label for="studyFind" class="sr">Caută în această parte (Enter: următoarea potrivire)</label>
+            <input id="studyFind" type="search" placeholder="Caută în pagină" autocomplete="off" enterkeyhint="next">
+            <span id="studyFindCount" class="meta" role="status"></span>
+          </div>
+          <nav id="studyToc" class="toc" aria-label="Cuprins"></nav>
+        </aside>
         <article id="studyDoc" class="doc"></article>
       </div>
       <div id="studyVisual" class="visual" hidden></div>
+      <nav id="studyEnd" class="studyend" aria-label="Alte studii"></nav>
     </section>
   </main>
+</div>
+
+<div id="verseBar" class="versebar" role="toolbar" aria-label="Versetul marcat" hidden>
+  <strong id="verseRef"></strong>
+  <button type="button" id="verseCopy" title="Copiază versetul în traducerile afișate"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copiază</span></button>
+  <button type="button" id="verseLink" title="Copiază linkul către verset"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span>Link</span></button>
+  <button type="button" id="verseComment" title="Comentariile versetului"><svg class="i" aria-hidden="true"><use href="#i-comment"/></svg><span>Comentarii</span></button>
+  <button type="button" id="verseClear" class="icon" aria-label="Scoate marcajul">×</button>
 </div>
 
 <p id="buildInfo" class="buildinfo">Versiunea __BUILD__</p>
@@ -182,25 +269,37 @@
   <div id="vizPanelBody" class="vizpanel-body"></div>
 </aside>
 
-<dialog id="editDialog" class="sheet wide editor" aria-labelledby="editTitle">
-  <div class="sheet-head">
-    <h2 id="editTitle">Editează</h2>
-    <button type="button" class="ghost close" data-close>Închide</button>
+<dialog id="editDialog" class="editor" aria-labelledby="editTitle">
+  <header class="ed-top">
+    <div class="ed-name"><h2 id="editTitle">Editează</h2><p><code id="editPath"></code> <span id="editWhere"></span></p></div>
+    <span id="editState" class="ed-state" role="status"></span>
+    <div id="editTabs" class="seg" role="group" aria-label="Cum vezi textul"><button type="button" data-view="rich" aria-pressed="true">Vizual</button><button type="button" data-view="source" aria-pressed="false">Sursă</button></div>
+    <button type="button" id="editClose" class="ghost">Închide</button>
+    <button type="button" id="editSave" class="primary" title="Ctrl+S">Salvează</button>
+  </header>
+  <div id="editBar" class="ed-bar" role="toolbar" aria-label="Formatare" hidden>
+    <span class="ed-set"><button type="button" data-cmd="undo" title="Anulează (Ctrl+Z)" aria-label="Anulează"><svg class="i" viewBox="0 0 24 24"><path d="M8 5 3.5 9.5 8 14M4 9.5h9.5a5.5 5.5 0 0 1 0 11H9"/></svg></button><button type="button" data-cmd="redo" title="Refă (Ctrl+Y)" aria-label="Refă"><svg class="i" viewBox="0 0 24 24"><path d="M16 5l4.5 4.5L16 14M20 9.5h-9.5a5.5 5.5 0 0 0 0 11H15"/></svg></button></span>
+    <span class="ed-set"><select id="editBlock" aria-label="Stilul paragrafului"><option value="p">Text</option><option value="h2">Titlu de secțiune</option><option value="h3">Subtitlu</option><option value="h4">Titlu mic</option><option value="blockquote">Citat</option><option value="h1" hidden>Titlul studiului</option></select>
+      <select id="editFont" aria-label="Fontul"></select><select id="editSize" aria-label="Mărimea"></select></span>
+    <span class="ed-set"><button type="button" data-cmd="bold" title="Aldin (Ctrl+B)" aria-label="Aldin"><b>B</b></button><button type="button" data-cmd="italic" title="Cursiv (Ctrl+I)" aria-label="Cursiv"><i>I</i></button><button type="button" data-cmd="underline" title="Subliniat (Ctrl+U)" aria-label="Subliniat"><u>U</u></button><button type="button" data-cmd="strikeThrough" title="Tăiat" aria-label="Tăiat"><s>S</s></button><button type="button" data-cmd="superscript" title="Exponent" aria-label="Exponent"><span>x<sup>2</sup></span></button></span>
+    <span class="ed-set"><details name="ed-pick"><summary title="Culoarea textului" aria-label="Culoarea textului"><span class="ed-ink">A</span></summary><div id="editColors" class="ed-dots" role="group" aria-label="Culoarea textului"></div></details><details name="ed-pick"><summary title="Evidențiere" aria-label="Evidențiere"><span class="ed-mark">ab</span></summary><div id="editMarks" class="ed-dots" role="group" aria-label="Evidențiere"></div></details></span>
+    <span class="ed-set"><button type="button" data-cmd="insertUnorderedList" title="Listă cu puncte" aria-label="Listă cu puncte"><svg class="i" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></button><button type="button" data-cmd="insertOrderedList" title="Listă numerotată" aria-label="Listă numerotată"><svg class="i" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 4.5 5.5 4v4M4 14.5c0-1.8 2.5-1.8 2.5-.3C6.5 15.5 4 17 4 18.5h2.7"/></svg></button><button type="button" data-cmd="outdent" title="Un nivel mai sus (Shift+Tab)" aria-label="Micșorează nivelul"><svg class="i" viewBox="0 0 24 24"><path d="M20 5H4M20 12h-8M20 19H4M7.5 9 4.5 12l3 3"/></svg></button><button type="button" data-cmd="indent" title="Un nivel mai jos (Tab)" aria-label="Mărește nivelul"><svg class="i" viewBox="0 0 24 24"><path d="M20 5H4M20 12h-8M20 19H4M4.5 9l3 3-3 3"/></svg></button></span>
+    <span class="ed-set"><button type="button" data-cmd="link" title="Legătură (Ctrl+K)" aria-label="Legătură"><svg class="i"><use href="#i-link"/></svg></button><button type="button" data-cmd="clear" title="Scoate formatarea" aria-label="Scoate formatarea"><svg class="i" viewBox="0 0 24 24"><path d="M6 5h12M12 5l-2.5 14M7 19h5M15 14l5 5M20 14l-5 5"/></svg></button></span>
   </div>
-  <p class="hint"><code id="editPath"></code> · <span id="editWhere"></span></p>
-  <div id="editMeta" class="edit-meta" hidden>
-    <label class="field">Titlul studiului <input id="editStudyTitle" type="text" autocomplete="off"></label>
-    <label class="field">Rezumatul <textarea id="editSummary" rows="2"></textarea></label>
-    <label class="field">Eticheta acestei părți <input id="editLabel" type="text" autocomplete="off"></label>
+  <div class="ed-main">
+    <details id="editMeta" class="edit-meta" hidden>
+      <summary>Titlu, rezumat și teme</summary>
+      <label class="field">Titlul studiului <input id="editStudyTitle" type="text" autocomplete="off"></label>
+      <label class="field">Rezumatul <textarea id="editSummary" rows="4"></textarea></label>
+      <label class="field">Temele, separate prin virgulă <input id="editThemes" type="text" autocomplete="off"></label>
+      <label class="field" id="editLabelRow">Numele acestei părți <input id="editLabel" type="text" autocomplete="off"></label>
+    </details>
+    <div id="editRich" class="doc ed-page" role="textbox" aria-multiline="true" aria-label="Textul studiului" spellcheck="false" hidden></div>
+    <label for="editText" class="sr">Sursa textului</label>
+    <textarea id="editText" spellcheck="false"></textarea>
   </div>
-  <div id="editTabs" class="seg" role="group" aria-label="Mod"><button type="button" data-tab="text" aria-pressed="true">Text</button><button type="button" data-tab="preview" aria-pressed="false">Previzualizare</button></div>
-  <label for="editText" class="sr">Conținutul fișierului</label>
-  <textarea id="editText" spellcheck="false"></textarea>
-  <div id="editPreview" class="doc preview" hidden></div>
-  <div id="editStatus" class="edit-status"></div>
-  <div class="panel-actions"><button type="button" id="editSave" class="primary">Salvează (Ctrl+S)</button><button type="button" class="ghost" data-close>Renunță</button><span class="spacer"></span><button type="button" id="editLock" class="ghost small">Parola și dispozitivul</button></div>
+  <footer class="ed-foot"><div id="editStatus" class="edit-status" role="status"></div><button type="button" id="editLock" class="ghost small">Parola</button></footer>
 </dialog>
-
 <dialog id="commentDialog" class="sheet comments" aria-labelledby="commentTitle">
   <div class="sheet-head">
     <h2 id="commentTitle">Comentarii</h2>
@@ -248,11 +347,11 @@
     <label class="field">Depozit <input id="lockRepo" type="text" autocomplete="off" spellcheck="false"></label>
     <label class="field">Token <input id="lockToken" type="password" autocomplete="off" spellcheck="false"></label>
   </div>
-  <p id="lockUnlock">Scrie parola ca să deblochezi salvarea pe GitHub.</p>
+  <p id="lockUnlock"></p>
   <p id="lockOpen"><strong id="lockState"></strong></p>
   <label class="field" id="lockPasswordRow">Parola <input id="lockPassword" type="password" autocomplete="current-password"></label>
   <label class="field" id="lockConfirmRow">Parola, încă o dată <input id="lockConfirm" type="password" autocomplete="new-password"></label>
-  <label class="check" id="lockTrustedRow"><input id="lockTrusted" type="checkbox"> Dispozitiv de încredere: rămân deblocat și după închiderea browserului</label>
+  <label class="check" id="lockTrustedRow"><input id="lockTrusted" type="checkbox"> <span id="lockTrustedText"></span></label>
   <div id="lockStatus" class="edit-status" role="status"></div>
   <div class="panel-actions"><button type="button" id="lockGo" class="primary">Deblochează</button><button type="button" id="lockNow" class="ghost">Blochează acum</button><button type="button" id="lockForget" class="ghost">Uită acest dispozitiv</button></div>
 </dialog>
@@ -266,12 +365,12 @@
   <div id="noteSource" class="popup-source"></div>
   <div id="noteTabs" class="popup-tabs" role="group" aria-label="Afișează în traducerea"></div>
   <div id="noteText" class="popup-text"></div>
-  <button type="button" id="noteOpen" class="popup-open">Deschide în capitol ↗</button>
+  <button type="button" id="noteOpen" class="popup-open">Deschide în capitol</button>
 </div>
 
 <dialog id="pickerDialog" class="sheet" aria-labelledby="pickerTitle">
   <div class="sheet-head">
-    <button type="button" id="pickerBack" class="ghost" hidden>← Cărți</button>
+    <button type="button" id="pickerBack" class="ghost small" hidden>Toate cărțile</button>
     <h2 id="pickerTitle">Alege cartea</h2>
     <button type="button" class="ghost close" data-close>Închide</button>
   </div>
@@ -285,19 +384,6 @@
   </div>
   <p class="hint">Bifează traducerile pe care vrei să le vezi alăturat. Ordinea din listă este ordinea coloanelor.</p>
   <ul id="translationList" class="translation-list"></ul>
-  <label class="field">Așezare
-    <select id="layout">
-      <option value="auto">Automat (coloane când e loc)</option>
-      <option value="columns">Mereu coloane alăturate</option>
-      <option value="stacked">Versetele una sub alta</option>
-    </select>
-  </label>
-  <fieldset class="toggles">
-    <legend>După fiecare verset</legend>
-    <label class="check"><input id="fnNotes" type="checkbox">Notele de studiu KJV (King James Study Bible): note, articole, hărți și imagini; în engleză după textul KJV, în română după VDCC</label>
-    <label class="check"><input id="fnStudies" type="checkbox">Trimiteri spre studiile care menționează versetul</label>
-    <label class="check"><input id="fnComments" type="checkbox">Comentarii (și deschiderea lor cu clic dreapta sau apăsare lungă)</label>
-  </fieldset>
 </dialog>
 
 <dialog id="imageViewer" class="viewer" aria-label="Imagine">
@@ -312,19 +398,21 @@
     <button type="button" class="ghost close" data-close>Închide</button>
   </div>
   <h3>Lectură</h3>
-  <p>Alege cartea și capitolul din listă sau apăsând pe titlul capitolului. Săgețile ← → (și tastele săgeți) trec la capitolul anterior sau următor. Atinge numărul unui verset pentru a-l marca; „Link” copiază adresa locului, pe care o poți deschide pe alt dispozitiv.</p>
+  <p>Alege cartea și capitolul din listă sau apăsând pe numele capitolului: sus pe calculator, jos pe telefon. Săgețile de lângă el (și tastele ← →) trec la capitolul anterior sau următor. Atinge numărul unui verset pentru a-l marca; din bara care apare îl copiezi sau îi copiezi linkul. Cu Shift și clic pe alt număr marchezi un pasaj.</p>
+  <p>Butonul „Aa” schimbă mărimea textului și tema, așază traducerile alăturat sau una sub alta și ascunde trimiterile din text.</p>
   <h3>Traduceri</h3>
   <p>Din „Traduceri” alegi ce versiuni apar alăturat și în ce ordine. Pe ecrane înguste versetele se așază una sub alta, cu numele traducerii lângă fiecare. Rândurile sunt aliniate pe conținut acolo unde traducerile numerotează diferit.</p>
   <h3>Căutare</h3>
-  <p>Scrie un cuvânt, o expresie sau o referință: <code>Ioan 3:16</code>, <code>Rom 8:28-30</code>, <code>1 Cor 13</code>, <code>Ps 23</code>. Căutarea ignoră diacriticele și literele mari. Pentru o expresie exactă folosește ghilimele. Tasta <code>/</code> duce în câmpul de căutare.</p>
+  <p>Scrie un cuvânt, o expresie sau o referință: <code>Ioan 3:16</code>, <code>Rom 8:28-30</code>, <code>1 Cor 13</code>, <code>Ps 23</code>. Căutarea ignoră diacriticele și literele mari. Pentru o expresie exactă folosește ghilimele. Tasta <code>/</code> duce în câmpul de căutare; opțiunile (traducerea, zona, potrivirea) apar sub el.</p>
   <h3>Trimiteri</h3>
   <p>Trimiterile tipărite apar în text între paranteze drepte. Treci cu mouse-ul, atinge sau focalizează cu Tab o trimitere pentru a citi versetul într-o fereastră mică; acolo poți alege traducerea în care îl citești. Escape închide fereastra.</p>
   <h3>Comentarii și studii</h3>
-  <p>Clic dreapta pe un verset (pe telefon: apasă lung) deschide comentariile lui: adaugi, editezi sau ștergi. Un verset cu comentarii are după text un mic balon; versetele menționate în studii au, cu litere mici, studiul sau numărul de studii. Atinge-le pentru a le deschide; din fereastră ajungi în studiu, la locul unde apare versetul. Le poți opri pe fiecare din „Traduceri”.</p>
+  <p>Un verset cu comentarii are după text un mic balon; versetele menționate în studii au, cu litere mici, studiul sau numărul de studii. Atinge-le pentru a le deschide; din fereastră ajungi în studiu, la locul unde apare versetul. Le poți opri pe fiecare din „Aa”.</p>
   <h3>Pe toate dispozitivele</h3>
   <p>Deschisă de pe site, aplicația se poate instala (în meniul browserului: „Instalează aplicația” sau „Adaugă pe ecranul principal”) și funcționează apoi fără internet. Preferințele se păstrează pe fiecare dispozitiv.</p>
   <h3>Sursele textelor</h3>
   <div id="sources"></div>
+  <p class="author-door"><button type="button" id="authorEnter" class="ghost small">Acces autor</button></p>
 </dialog>
 
 <script type="module" src="js/app.js"></script>

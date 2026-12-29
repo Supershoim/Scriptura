@@ -1,4 +1,4 @@
-# Romani 14 — „Noi suntem ai Domnului”
+# Romani 14 — Noi suntem ai Domnului
 
 > **Teză:** Credincioșii se acceptă unii pe alții în ciuda unor diferențe de opinie pe subiecte secundare, pentru că Dumnezeu deja i-a primit pe toți așa cum sunt (14:1-3). Fiecare trăiește și moare pentru Domnul, de aceea va da socoteală înaintea Lui, nu înaintea fraților săi. Cel tare își cunoaște libertatea, dar o pune în slujba fratelui pentru care a murit Hristos, iar cel slab lucrează numai din încredințare, cu un cuget curat. Biserica în care libertatea este subordonată dragostei gustă încă de pe acum Împărăția lui Dumnezeu, care este „neprihănire, pace și bucurie în Duhul Sfânt” (14:17).
 

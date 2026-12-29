@@ -1,4 +1,4 @@
-# Neemia Capitolul 13 — "Adu-Ți Aminte de Mine, Dumnezeule" — Finalul Onest al Reformei
+# Neemia Capitolul 13 — Adu-Ți Aminte de Mine, Dumnezeule — Finalul Onest al Reformei
 
 **Context tehnic:** Acesta e capitolul cel mai neconfortabil al cărții — și, tocmai de aceea, unul dintre cele mai valoroase teologic. Nu se termină cu un "happily ever after". Se termină cu Neemia luptând, la propriu, împotriva recidivei morale a propriului popor, la doar 10-12 ani după legământul solemn din cap. 10.
 
