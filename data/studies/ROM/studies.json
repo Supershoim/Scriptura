@@ -1,24 +1,14 @@
 [
   {
     "chapter": 0,
-    "date": "2026-10-13",
-    "title": "Romani: privire de ansamblu",
-    "summary": "Autor, dată și loc (Corint, 56–57 d.Hr.), biserica din Roma, scopul și tema (1:16-17), structura în 7 blocuri, dispute majore și planul pe capitole.",
-    "themes": [
-      "context istoric",
-      "structura cărții",
-      "justificare prin credință",
-      "perspectiva nouă asupra lui Pavel",
-      "alegere și predestinare",
-      "Israel",
-      "autoritatea statului",
-      "traduceri VDC/EDCR/NTR",
-      "istoria receptării"
-    ],
+    "date": "2026-12-29",
+    "title": "Romani, sinteza epistolei: Din El, prin El și pentru El",
+    "summary": "Evanghelia este vestea bună că Dumnezeu îl iartă și îl declară drept pe oricine se încrede în Isus Hristos (1:16-17). Avem cu toții nevoie de această veste, pentru că suntem vinovați înaintea lui Dumnezeu, oricât de religioși am fi. Hristos a murit în locul nostru, iar cine crede în El începe o viață nouă, în care Duhul Sfânt îl călăuzește și îl păstrează până la capăt. Dumnezeu Își ține promisiunile făcute lui Israel și adună oameni din toate popoarele într-o singură familie. Cine înțelege câtă bunătate i-a arătat Dumnezeu trăiește spre slava Lui și îi primește cu dragoste pe ceilalți credincioși, chiar dacă sunt diferiți de el (12:1; 15:7).",
+    "themes": [],
     "parts": [
       {
         "label": "Studiu complet",
-        "file": "romani-00.md"
+        "file": "romani-00---sinteza---r8-2026-12-29-final.md"
       }
     ]
   },
