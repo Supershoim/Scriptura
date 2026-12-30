@@ -1,8 +1,9 @@
 // How a comment is shown, in the pop-up of a verse (footnotes.js) and in the dialog where it is written (comments.js): its text,
-// then "Alte referințe", the verses that go with it, folded under a button. A verse there opens in a pop-up, as in the reader.
+// then "Alte referințe", a text of its own (verses, and how each goes with the comment), folded under a button. The verses named
+// in both open in a pop-up, as in the reader.
 //
-// A comment is { date, text, format?, refs?, t? }: "format": "md" when the text has formatting (Markdown, as the studies keep it),
-// "refs": ["ISA 29:14", "1CO 3:19-20"]. The verses named in the text follow them by themselves.
+// A comment is { date, text, format?, references?, t? }: "format": "md" when the text has formatting (Markdown, as the studies
+// keep it); "references" is always Markdown.
 import { $, esc, icon, slideIn } from './util.js';
 import { books, bookIndex, get, parseKey, key } from './data.js';
 import { linkStudy, findReferences, findVerses } from './refs.js';
@@ -48,15 +49,15 @@ function safe(html) {
   return d.body.innerHTML;
 }
 
-async function body(canon, c) {
+// html: made by the build; missing in a comment saved after it.
+async function body(canon, text, formatted, html) {
   const el = document.createElement('div'), { b, c: chapter } = parseKey(canon);
   el.className = 'comment-text';
-  if (c.format === 'md') {
-    let html = c.html;   // made by the build
-    if (html === undefined) html = await loadMarked().then(() => window.marked.parse(c.text), () => null);
+  if (formatted) {
+    html ??= await loadMarked().then(() => window.marked.parse(text), () => null);
     if (html !== null) { el.innerHTML = safe(html); el.classList.add('formatted'); }
   }
-  if (!el.innerHTML) el.textContent = c.text;
+  if (!el.innerHTML) el.textContent = text;
   linkStudy(el, { b, c: chapter });
   el.querySelectorAll('.ref-link').forEach(a => { a.dataset.source = 'Trimitere din comentariu'; });
   return el;
@@ -70,19 +71,15 @@ export function refsIn(text, canon) {
 
 // ---------- "Alte referințe" ----------
 
-function refsHtml(refs) {
-  if (!refs.length) return '';
-  const line = r => { const t = refText(r); return `<li><button type="button" class="ref-verse" data-ref="${esc(r)}" data-source="Din „Alte referințe”" aria-haspopup="dialog" aria-expanded="false"><b>${esc(refName(r))}</b><span>${esc(t.length > 150 ? t.slice(0, 150).replace(/\s\S*$/, '') + '…' : t)}</span></button></li>`; };
-  return `<div class="cr"><button type="button" class="cr-toggle" aria-expanded="false">${icon('link')}<span>Alte referințe</span><b>${refs.length}</b>${icon('down')}</button>` +
-    `<div class="cr-fold" inert><ul class="cr-list">${refs.map(line).join('')}</ul></div></div>`;
-}
-
 export async function commentHtml(canon, c) {
-  const el = await body(canon, c);
-  return el.outerHTML + refsHtml([...new Set([...c.refs || [], ...refsIn(el.textContent, canon)])]);
+  const text = await body(canon, c.text, c.format === 'md', c.html);
+  if (!c.references) return text.outerHTML;
+  const more = await body(canon, c.references, true, c.referencesHtml), n = refsIn(more.textContent, canon).length;
+  return text.outerHTML + `<div class="cr"><button type="button" class="cr-toggle" aria-expanded="false">${icon('link')}<span>Alte referințe</span>${n ? `<b>${n}</b>` : ''}${icon('down')}</button>` +
+    `<div class="cr-fold" inert><div class="cr-text">${more.outerHTML}</div></div></div>`;
 }
 
-// The button unfolds the list; its lines come in one after the other.
+// The button unfolds the text; its lines come in one after the other.
 export function setupCommentView() {
   document.addEventListener('click', e => {
     const b = e.target.closest?.('.cr-toggle');
@@ -91,6 +88,6 @@ export function setupCommentView() {
     b.setAttribute('aria-expanded', String(open));
     b.parentElement.classList.toggle('open', open);
     fold.inert = !open;
-    if (open) [...fold.querySelectorAll('li')].slice(0, 12).forEach((li, i) => slideIn(li, 0, -10, { delay: 60 + i * 45, duration: 380 }));
+    if (open) [...fold.querySelectorAll('.comment-text > *')].slice(0, 12).forEach((li, i) => slideIn(li, 0, -10, { delay: 60 + i * 45, duration: 380 }));
   });
 }

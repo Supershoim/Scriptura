@@ -1,7 +1,7 @@
 // Comments on verses: right click on a verse, or a long press on a touch screen, opens them for writing. That is the
 // author's (lock.js); everyone else reads them in the footnotes (footnotes.js).
 //
-// They live in data/comments/<BOOK>.json ({ "c:v": [{ date, text, format?, refs?, t? }] }, canonical rows; see tools/comments.mjs).
+// They live in data/comments/<BOOK>.json ({ "c:v": [{ date, text, format?, references?, t? }] }, canonical rows; see tools/comments.mjs).
 // Without "t" a comment applies to all translations (shown after the leftmost column); with "t", to that one only.
 // Saving goes, in this order:
 //  1. through the local server (node tools/serve.mjs): the file is written into data/ and the app rebuilt;
@@ -10,7 +10,6 @@
 // While unlocked, comments are also read from GitHub, so a device sees the latest ones before the site is rebuilt.
 import { $, esc, store, toast, animate } from './util.js';
 import { parseKey, key, get, fetchJson, embeddedComments } from './data.js';
-import { parseReferences } from './refs.js';
 import { mount, fromPlain, loadMarked } from './richtext.js';
 import { richBar } from './richbar.js';
 import { commentHtml, refName, refText, refsIn } from './commentview.js';
@@ -87,11 +86,14 @@ async function change(canon, edit, message) {
 // ---------- Dialog ----------
 
 // The text is edited as it looks (richtext.js) and kept as Markdown; a comment written before there was any formatting stays
-// plain until it is changed. Under the text, "Alte referințe": the verses that go with it, typed or taken from the suggestions.
-let rich = null, bar = null, was = null, refs = [], draftTimer = 0;
+// plain until it is changed. Under it, on the same page and with the same bar, "Alte referințe": a verse and a few words on how it
+// goes with the comment, line by line.
+let rich = null, more = null, bar = null, was = null, draftTimer = 0;
 const textNow = () => rich ? rich.value().trim() : '';
+// A verse taken from the suggestions and left without words keeps no dash after it.
+const moreNow = () => more ? more.value().replace(/[ \t\u00a0]+[–-][ \t\u00a0]*$/gm, '').trim() : '';
 const untouched = () => !!was && textNow() === was.source;
-const dirty = () => was ? !untouched() || refs.join() !== was.refs.join() || $('commentScope').value !== was.t : !!textNow() || !!refs.length;
+const dirty = () => was ? !untouched() || moreNow() !== was.references || $('commentScope').value !== was.t : !!textNow() || !!moreNow();
 
 function status(html, kind = '') {
   $('commentStatus').innerHTML = html;
@@ -117,34 +119,32 @@ function fillScope(t = '') {
   $('commentScope').value = t;
 }
 
-// i: the comment being edited, or -1 for a new one; draft: { source, refs, t } left unsaved earlier.
+// i: the comment being edited, or -1 for a new one; draft: { source, references, t } left unsaved earlier.
 function setEditing(i, c = null, draft = null) {
   current.editing = i;
-  was = c && { c, source: (c.format === 'md' ? c.text : fromPlain(c.text)).trim(), refs: c.refs || [], t: c.t || '' };
+  was = c && { c, source: (c.format === 'md' ? c.text : fromPlain(c.text)).trim(), references: (c.references || '').trim(), t: c.t || '' };
   rich?.stop();
+  more?.stop();
   rich = mount($('commentRich'), draft?.source ?? was?.source ?? '', changed);
+  more = mount($('commentMore'), draft?.references ?? was?.references ?? '', changed);
   bar.forget();
-  refs = [...(draft?.refs || was?.refs || [])];
   fillScope(draft?.t ?? was?.t ?? '');
   $('commentLabel').textContent = i < 0 ? 'Comentariu nou' : 'Editezi comentariul din ' + c.date;
   $('commentSave').textContent = i < 0 ? 'Adaugă' : 'Salvează';
   $('commentCancel').hidden = i < 0;
-  $('commentRefInput').value = '';
-  $('commentRefNote').textContent = '';
-  drawRefs();
   suggest();
   renderList();
 }
 
-// What is being written is kept on the device until it is saved or given up: { "ROM 8:28": { source, refs, t, of } }.
+// What is being written is kept on the device until it is saved or given up: { "ROM 8:28": { source, references, t, of } }.
 function changed() {
-  $('commentRich').toggleAttribute('data-empty', !$('commentRich').textContent.trim() && !$('commentRich').querySelector('li'));
+  for (const page of [$('commentRich'), $('commentMore')]) page.toggleAttribute('data-empty', !page.textContent.trim() && !page.querySelector('li'));
   clearTimeout(draftTimer);
   draftTimer = setTimeout(() => { if ($('commentDialog').open && current) { keepDraft(); suggest(); } }, 700);
 }
 function keepDraft() {
   const all = store.get('commentDrafts', {});
-  if (dirty()) all[current.canon] = { source: textNow(), refs, t: $('commentScope').value, ...was && { of: { date: was.c.date, text: was.c.text } } };
+  if (dirty()) all[current.canon] = { source: textNow(), references: moreNow(), t: $('commentScope').value, ...was && { of: { date: was.c.date, text: was.c.text } } };
   else delete all[current.canon];
   store.set('commentDrafts', all);
 }
@@ -181,8 +181,8 @@ export async function openComments(canon) {
   if (matchMedia('(pointer: fine)').matches) toEnd();
 }
 
-function toEnd() {
-  const page = $('commentRich'), r = document.createRange();
+function toEnd(page = $('commentRich')) {
+  const r = document.createRange();
   page.focus({ preventScroll: true });
   r.selectNodeContents(page);
   while (r.endContainer.lastChild?.nodeType === 1 && r.endContainer.lastChild.tagName !== 'BR') r.selectNodeContents(r.endContainer.lastChild);
@@ -195,13 +195,12 @@ const same = (x, y) => x.date === y.date && x.text === y.text;
 
 async function save() {
   if (!rich || $('commentSave').disabled) return;
-  if ($('commentRefInput').value.trim() && !addTyped()) return;   // references typed but not added yet
-  const text = untouched() ? was.c.text : textNow();
+  const references = moreNow(), text = untouched() ? was.c.text : textNow();
   if (!text.trim()) { status('Scrie comentariul înainte de a-l salva.', 'error'); return; }
-  if (text.length > MAX) { status(`Comentariul are ${text.length} de caractere, cu tot cu formatare; cel mult ${MAX}.`, 'error'); return; }
-  if (!untouched() && rich.lossy() && !confirm('O parte din formatare nu se poate scrie exact în text. Salvezi oricum?')) return;
+  for (const [name, s] of [['Comentariul are', text], ['„Alte referințe” are', references]]) if (s.length > MAX) { status(`${name} ${s.length} de caractere, cu tot cu formatare; cel mult ${MAX}.`, 'error'); return; }
+  if (((!untouched() && rich.lossy()) || more.lossy()) && !confirm('O parte din formatare nu se poate scrie exact în text. Salvezi oricum?')) return;
   const old = was?.c, verse = options.verse(current.canon), t = $('commentScope').value;
-  const made = { date: old?.date || today(), text, ...(untouched() ? old.format && { format: old.format } : { format: 'md' }), ...refs.length && { refs: [...refs] }, ...t && { t } };
+  const made = { date: old?.date || today(), text, ...(untouched() ? old.format && { format: old.format } : { format: 'md' }), ...references && { references }, ...t && { t } };
   $('commentSave').disabled = true;
   status('Se salvează…');
   try {
@@ -241,30 +240,17 @@ async function remove(i) {
 
 // ---------- "Alte referințe" ----------
 
-function drawRefs() {
-  $('commentRefs').innerHTML = refs.map((r, i) => `<li><button type="button" class="ref-verse" data-ref="${esc(r)}" data-source="Din „Alte referințe”" aria-haspopup="dialog" aria-expanded="false">${esc(refName(r))}</button>` +
-    `<button type="button" class="vref-x" data-refdel="${i}" aria-label="Scoate ${esc(refName(r))}">×</button></li>`).join('');
-  $('commentRefs').hidden = !refs.length;
-}
-
-function addRefs(list) {
-  const fresh = list.filter(r => !refs.includes(r) && r !== current.canon);
-  refs.push(...fresh);
-  drawRefs();
-  [...$('commentRefs').children].slice(refs.length - fresh.length).forEach(li => animate(li, [{ opacity: 0, scale: .8 }, { opacity: 1, scale: 1 }], { duration: 260 }));
+// A verse from the suggestions becomes a line of its own, waiting for the words about it.
+function addLine(ref) {
+  const page = $('commentMore'), last = page.lastElementChild, p = document.createElement('p');
+  if (last && !last.textContent.trim() && !last.querySelector('li')) last.remove();
+  if (!page.children.length) page.textContent = '';
+  p.textContent = `${refName(ref)} –\u00a0`;
+  page.append(p);
+  toEnd(page);
+  animate(p, [{ opacity: 0, translate: '0 -8px' }, { opacity: 1, translate: '0 0' }], { duration: 300 });
   suggest();
   changed();
-}
-
-// What was typed in the field. Returns false when something in it was not understood.
-function addTyped() {
-  const { refs: found, unknown } = parseReferences($('commentRefInput').value, parseKey(current.canon).b);
-  const real = found.filter(refText), missing = found.filter(r => !refText(r)).map(refName);
-  addRefs(real);
-  $('commentRefInput').value = unknown.join('; ');
-  const bad = [...unknown, ...missing];
-  $('commentRefNote').textContent = bad.length ? `Nu am găsit: ${bad.join('; ')}. Scrie, de exemplu, Rom 8:28; Isaia 29:14.` : '';
-  return !bad.length;
 }
 
 // Verses printed as references at this verse in a translation: [["JHN", 1, [1, 2]]] -> "JHN 1:1-2" (canonical numbering).
@@ -283,9 +269,10 @@ function printed(t) {
 
 const FEW = 8;
 function suggest() {
-  const named = refsIn($('commentRich').textContent, current.canon).filter(r => !refs.includes(r)), seen = new Set([...refs, ...named, current.canon]);
-  const groups = options.translations().map(m => get(m.id)).filter(t => t?.notes).map(t => [`Sugestii, din trimiterile ${t.meta.abbreviation}`, printed(t)]);
-  const own = named.length ? `<div class="vref-group" role="group" aria-label="Din text"><span>Numite în comentariu, apar singure</span>${named.map(r => `<button type="button" class="ref-verse" data-ref="${esc(r)}" data-source="Trimitere din comentariu" aria-haspopup="dialog" aria-expanded="false">${esc(refName(r))}</button>`).join('')}</div>` : '';
+  // The verses found in what is written; a click shows them, so a mistyped one is seen before saving.
+  const found = refsIn($('commentMore').innerText.replace(/\u00a0/g, ' '), current.canon), seen = new Set([...found, current.canon]);
+  const groups = options.translations().map(m => get(m.id)).filter(t => t?.notes).map(t => [`Adaugă din trimiterile ${t.meta.abbreviation}`, printed(t)]);
+  const own = found.length ? `<div class="vref-group" role="group" aria-label="Versete recunoscute"><span>Versete recunoscute (se deschid la apăsare)</span>${found.map(r => `<button type="button" class="ref-verse" data-ref="${esc(r)}" data-source="Din „Alte referințe”" aria-haspopup="dialog" aria-expanded="false">${esc(refName(r))}</button>`).join('')}</div>` : '';
   $('commentSuggest').innerHTML = own + groups.map(([name, list], g) => {
     const fresh = [...new Set(list)].filter(r => !seen.has(r) && refText(r));
     fresh.forEach(r => seen.add(r));
@@ -339,7 +326,7 @@ export function setupComments(container, opts) {
   // The bar of the study editor, without the headings of a whole study.
   $('commentBar').innerHTML = $('editBar').innerHTML;
   $('commentBar').querySelectorAll('[data-part="block"] option').forEach(o => { if (/^h[12]$/.test(o.value)) o.remove(); });
-  bar = richBar($('commentBar'), $('commentRich'), { on: () => $('commentDialog').open, typed: true });
+  bar = richBar($('commentBar'), [$('commentRich'), $('commentMore')], { on: () => $('commentDialog').open, typed: true });
   $('commentSave').addEventListener('click', save);
   $('commentCancel').addEventListener('click', () => { dropDraft(); setEditing(-1); changed(); status(''); });
   $('commentDialog').addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && (e.key === 'Enter' || e.key === 's')) { e.preventDefault(); save(); } });
@@ -358,12 +345,9 @@ export function setupComments(container, opts) {
     }
     if (del) remove(+del.dataset.cdel);
   });
-  $('commentRefAdd').addEventListener('click', () => { addTyped(); $('commentRefInput').focus(); });
-  $('commentRefInput').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.ctrlKey && !e.metaKey) { e.preventDefault(); addTyped(); } });
-  $('commentRefs').addEventListener('click', e => { const x = e.target.closest('[data-refdel]'); if (x) { refs.splice(+x.dataset.refdel, 1); drawRefs(); suggest(); changed(); } });
   $('commentSuggest').addEventListener('click', e => {
     const add = e.target.closest('[data-refadd]'), more = e.target.closest('[data-refmore]');
-    if (add) addRefs([add.dataset.refadd]);
+    if (add) addLine(add.dataset.refadd);
     if (more) { (current.more ||= new Set()).add(+more.dataset.refmore); suggest(); }
   });
   $('commentLock').addEventListener('click', () => openLock());
@@ -377,6 +361,7 @@ export function setupComments(container, opts) {
     keepDraft();
     if (dirty()) toast('Comentariul nesalvat te așteaptă la acest verset.');
     rich?.stop();
-    rich = null;
+    more?.stop();
+    rich = more = null;
   });
 }

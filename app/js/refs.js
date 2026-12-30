@@ -75,30 +75,6 @@ export function findReferences(text, defaultBook) {
   return found;
 }
 
-// References typed in a field: "Rom 8:28; Is 29:14, 15; 1 Cor 3:19-20", also "Rom. 8.28" as the VDCC prints them. A book holds
-// until the next one; without any, it is defaultBook. Returns { refs, unknown }, unknown being the pieces not understood.
-export function parseReferences(input, defaultBook) {
-  const refs = [], unknown = [];
-  let book = defaultBook;
-  for (const piece of input.split(/[;\n]/).map(s => s.trim().replace(/[.,]$/, '')).filter(Boolean)) {
-    const m = piece.match(/^((?:[1-3]\s?)?\p{L}[\p{L}\s.]*?)?\s*(\d[\d\s:.,–—-]*)$/u), named = m?.[1] && bookFor(m[1]);
-    if (!m || (m[1] && !named)) { unknown.push(piece); continue; }
-    if (named) book = named;
-    const found = [];
-    let c = chaptersOf(book) === 1 && !/[:.]/.test(m[2]) ? 1 : 0, bad = false;
-    for (const part of m[2].split(',')) {
-      const p = part.trim().match(/^(?:(\d+)\s?[:.]\s?)?(\d+)(?:\s?[–—-]\s?(\d+))?$/);
-      if (p?.[1]) c = +p[1];
-      if (!p || !c || c > chaptersOf(book) || (p[3] && +p[3] <= +p[2])) { bad = true; break; }
-      const last = found.at(-1);   // "5:12, 13" is one passage
-      if (!p[1] && last && +p[2] === +last.match(/\d+$/)[0] + 1) found[found.length - 1] = last.replace(/(:\d+)(-\d+)?$/, `$1-${p[3] || p[2]}`);
-      else found.push(`${book} ${c}:${p[2]}${p[3] ? '-' + p[3] : ''}`);
-    }
-    if (bad) unknown.push(piece); else refs.push(...found);
-  }
-  return { refs, unknown };
-}
-
 const VERSES = /\b(vv?\.\s?|v\s)(\d{1,3})(?:\s?[-–]\s?(\d{1,3}))?(?![\d:])/g;
 
 // "v. 4-5" in a chapter study: [{ start, end, ref: "ROM 2:4-5" }].

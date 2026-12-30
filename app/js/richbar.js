@@ -3,13 +3,19 @@
 import { esc, toast } from './util.js';
 import { cleanPaste, shiftItem, FONTS, SIZES, COLORS, MARKS } from './richtext.js';
 
-// bar works on root. on(): whether root is being edited now; island(el): a block that is edited only in the source was clicked;
+// bar works on root, or on the one of several that was last written in. on(): whether they are being edited now; island(el): a block that is edited only in the source was clicked;
 // typed: "- " and "1. " at the beginning of a line start a list.
-export function richBar(bar, root, { on = () => true, island = null, typed = false } = {}) {
+export function richBar(bar, roots, { on = () => true, island = null, typed = false } = {}) {
   const part = name => bar.querySelector(`[data-part="${name}"]`);
-  let range = null;   // the last selection in the text: a list or a colour picked from the bar applies to it
+  roots = [].concat(roots);
+  let range = null, root = roots[0];   // the last selection in the text: a list or a colour picked from the bar applies to it
+  const rootOf = n => roots.find(r => r.contains(n));
   const inRoot = () => { const s = getSelection(); return s.rangeCount && root.contains(s.getRangeAt(0).commonAncestorContainer); };
-  function remember() { if (inRoot()) { range = getSelection().getRangeAt(0).cloneRange(); showState(); } }
+  function remember() {
+    const s = getSelection();
+    root = (s.rangeCount && rootOf(s.getRangeAt(0).commonAncestorContainer)) || root;
+    if (inRoot()) { range = getSelection().getRangeAt(0).cloneRange(); showState(); }
+  }
   function restoreRange() {
     root.focus();
     if (range && !inRoot()) { getSelection().removeAllRanges(); getSelection().addRange(range); }
@@ -104,21 +110,21 @@ export function richBar(bar, root, { on = () => true, island = null, typed = fal
   part('font').addEventListener('change', e => run('fontName', e.target.value || 'inherit'));
   part('size').addEventListener('change', e => run('fontSize', e.target.value));
   document.addEventListener('selectionchange', () => { if (on()) remember(); });
-  root.addEventListener('paste', e => {
+  for (const el of roots) el.addEventListener('paste', e => {
     const html = e.clipboardData.getData('text/html'), plain = e.clipboardData.getData('text/plain');
     e.preventDefault();
     if (html) document.execCommand('insertHTML', false, cleanPaste(html));
     else document.execCommand('insertText', false, plain);
   });
-  root.addEventListener('keydown', e => {
+  for (const el of roots) el.addEventListener('keydown', e => {
     if (e.key === 'Tab') { if (around('li')) { e.preventDefault(); COMMANDS[e.shiftKey ? 'outdent' : 'indent'](); } }
     else if (e.key === ' ' && typed) startList(e);
     else if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); COMMANDS.link(); }
   });
-  root.addEventListener('click', e => {
+  for (const el of roots) el.addEventListener('click', e => {
     if (e.target.closest('a')) e.preventDefault();
-    const el = e.target.closest('.island');
-    if (el && island && !el.querySelector(':scope > hr')) island(el);
+    const block = e.target.closest('.island');
+    if (block && island && !block.querySelector(':scope > hr')) island(block);
   });
-  return { forget: () => { range = null; } };
+  return { forget: () => { range = null; root = roots[0]; } };
 }

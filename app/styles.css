@@ -1180,7 +1180,8 @@ svg .v-pf:not(.sel) { opacity: 0 !important; }
 .comment-text.formatted { white-space: normal; }
 .comment-text :is(p, ul, ol, blockquote, h3, h4) { margin: 0 0 .6em; font-size: 1em; line-height: inherit; }
 .comment-text > :last-child, .comment-text li > :last-child { margin-bottom: 0; }
-.comment-text :is(ul, ol) { padding-left: 1.35em; } .comment-text li { margin: .2em 0; } .comment-text li::marker { color: var(--gold); }
+.comment-text :is(ul, ol) { padding-left: 1.35em; } .comment-text :is(li, li > p, li > ul, li > ol) { margin: 0; }   /* the points of a list follow one another as lines, pasted ones too */
+ .comment-text li::marker { color: var(--gold); }
 .comment-text :is(h3, h4) { font: 660 1.06em/1.35 var(--display); }
 .comment-text blockquote { padding: .4em 1em; border-radius: 9px; background: var(--card-bg); }
 .comment-text mark:not(.match) { background: var(--marked); }
@@ -1194,15 +1195,14 @@ svg .v-pf:not(.sel) { opacity: 0 !important; }
 .cr-toggle .i:last-child { transition: rotate .36s var(--glide); } .cr.open .cr-toggle .i:last-child { rotate: 180deg; }
 .cr-fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .42s var(--glide); }
 .cr.open .cr-fold { grid-template-rows: 1fr; }
-.cr-list { min-height: 0; overflow: hidden; list-style: none; margin: 0; padding: 0; }
-.cr-list li:first-child { padding-top: 8px; }
+.cr-text { min-height: 0; overflow: hidden; }
+.cr-text .comment-text { margin-top: 10px; padding: 2px 0 2px 16px; border-left: 3px solid color-mix(in oklab, var(--gold) 45%, var(--paper)); }
+.cr-text .comment-text > p { margin-bottom: .45em; }
+.cr-text .ref-link { font-weight: 650; }
 .ref-verse { cursor: pointer; }
-.cr-list .ref-verse { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 4px 14px; align-items: baseline; width: 100%; padding: 8px 10px; border: 0; border-radius: 9px; background: none; text-align: left; font: 15px/1.5 var(--serif); color: var(--muted); }
-.cr-list .ref-verse:hover, .cr-list .ref-verse[aria-expanded="true"] { background: var(--soft); }
-.cr-list b { font: 650 14.5px/1.5 var(--sans); color: var(--green); }
 .note-popup.over { z-index: 52; box-shadow: var(--shadow), 0 0 0 1px var(--line); }
 .note-popup.over p { font-size: inherit; line-height: inherit; }   /* not the text of the dialog it may stand in */
-@media (max-width: 560px) { .cr-list .ref-verse { grid-template-columns: minmax(0, 1fr); gap: 1px; padding: 10px; } .cr-toggle { min-height: 44px; border-radius: 22px; } }
+@media (max-width: 560px) { .cr-toggle { min-height: 44px; border-radius: 22px; } }
 
 /* Comments dialog */
 dialog.comments { width: min(780px, calc(100vw - 24px)); max-height: 92dvh; padding-bottom: 14px; }
@@ -1227,16 +1227,14 @@ dialog h3.comment-label { margin: 0 0 7px; font: 650 15.5px/1.35 var(--display);
 .comment-page .ed-page { position: relative; min-height: 158px; padding: 15px 18px 20px; font-size: calc(var(--font) - 1px); line-height: 1.6; outline: none; cursor: text; }
 .comment-page .ed-page > div { max-width: none; margin-bottom: .6em; }
 .comment-page .ed-page > :is(p, ul, ol):first-child { margin-top: 0; }
+.comment-page .ed-page :is(li, li > p, li > ul, li > ol) { margin: 0; }
 .comment-page .ed-page[data-empty]::before { content: attr(data-hint); position: absolute; color: var(--muted); opacity: .8; pointer-events: none; }
-.vref { margin-top: 20px; }
-.vref-list { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; margin: 0 0 9px; padding: 0; }
-.vref-list li { display: inline-flex; align-items: center; border-radius: 19px; background: color-mix(in oklab, var(--gold) 15%, var(--paper)); }
-.vref-list button { min-height: 36px; border: 0; background: none; font: 600 14px var(--sans); }
-.vref-list .ref-verse { padding: 5px 2px 5px 14px; border-radius: 19px 0 0 19px; color: var(--ink); } .vref-list .ref-verse:hover { text-decoration: underline; text-underline-offset: 3px; }
-.vref-list .vref-x { min-width: 34px; padding: 0 10px 2px 6px; border-radius: 0 19px 19px 0; color: var(--muted); font-size: 18px; } .vref-list .vref-x:hover { color: var(--vnum); }
-.vref-add { display: flex; gap: 8px; } .vref-add input { flex: 1; min-width: 0; font-size: 16px; } .vref-add button { white-space: nowrap; }
-#commentRefNote { margin: 6px 0 0; font-size: 13.5px; } #commentRefNote:empty { display: none; }
-.vref-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 11px; }
+/* The second text of the page, on a ground of its own */
+.comment-page { overflow: clip; }
+.comment-page .comment-more { margin: 0; padding: 12px 18px 0; border-top: 1px solid var(--line); background: color-mix(in oklab, var(--gold) 6%, var(--paper)); font: 650 15px/1.35 var(--display); }
+.comment-page #commentMore { min-height: 74px; padding: 7px 18px 12px; background: color-mix(in oklab, var(--gold) 6%, var(--paper)); }
+.vref { padding: 0 18px 15px; border-radius: 0 0 13px 13px; background: color-mix(in oklab, var(--gold) 6%, var(--paper)); }
+.vref-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 9px; }
 .vref-group > span { flex-basis: 100%; font-size: 13px; color: var(--muted); }
 .vref-group button { min-height: 34px; padding: 4px 13px; border: 1px dashed color-mix(in oklab, var(--gold) 55%, var(--line)); border-radius: 17px; background: none; font-size: 13.5px; color: var(--ink); }
 .vref-group button::before { content: "+"; margin-right: 6px; color: var(--gold); font-weight: 650; }
@@ -1253,7 +1251,8 @@ dialog .comment-where { margin: 8px 0 0; font-size: 12.5px; color: var(--muted);
   dialog.comments .sheet-head { margin-left: -16px; margin-right: -16px; padding-left: 16px; }
   .comment-page .ed-bar { flex-wrap: nowrap; } .comment-page .ed-bar :is(button, summary) { min-width: 44px; height: 44px; } .comment-page .ed-bar select { height: 44px !important; font-size: 16px; }
   .comment-page .ed-page { padding: 13px 14px 18px; }
-  .vref-list button, .vref-group button, .vref-add :is(input, button), .comment-scope select { min-height: 44px; } .vref-list li, .vref-group button { border-radius: 22px; } .vref-list .vref-x { min-width: 44px; }
+  .vref-group button, .comment-scope select { min-height: 44px; } .vref-group button { border-radius: 22px; }
+  .comment-page .comment-more, .comment-page #commentMore, .vref { padding-left: 14px; padding-right: 14px; }
   .comment-foot { margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; } .comment-foot .primary { min-height: 46px; } .comment-actions button { min-height: 44px; }
 }
 
