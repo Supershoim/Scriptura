@@ -832,7 +832,7 @@ dialog.editor[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr
 .ed-dots { position: absolute; z-index: 3; top: 44px; left: 50%; translate: -50% 0; display: flex; gap: 4px; padding: 7px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); box-shadow: var(--shadow); }
 .ed-dots button { min-width: 36px; width: 36px; height: 36px; padding: 0; }
 .ed-dots button::before { content: ""; width: 24px; height: 24px; border: 1px solid var(--line); border-radius: 50%; background: var(--dot, linear-gradient(135deg, var(--paper) 46%, var(--vnum) 46% 54%, var(--paper) 54%)); }
-#editColors button:first-child::before { background: var(--ink); }
+.ed-dots[data-part="color"] button:first-child::before { background: var(--ink); }
 .ed-main { grid-row: 3; position: relative; overflow: hidden auto; padding: 18px max(22px, calc((100vw - 860px) / 2)) 60px; }
 .ed-main > #editText { display: block; width: 100%; height: calc(100dvh - 210px); padding: 14px 16px; font: 14px/1.6 ui-monospace, Consolas, monospace; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; resize: none; }
 .ed-main > #editText[hidden] { display: none; }
@@ -1167,7 +1167,6 @@ svg .v-pf:not(.sel) { opacity: 0 !important; }
 .fn-link strong { display: block; font: 650 15px/1.35 var(--display); color: var(--green); }
 .fn-link:hover strong, .fn-link:focus-visible strong { text-decoration: underline; }
 .fn-x { display: block; margin-top: 3px; font-size: 12.5px; color: var(--muted); }
-.comment-text { white-space: pre-wrap; overflow-wrap: anywhere; }
 .ref-link.flash { animation: ref-flash 2.4s ease-out; }
 @keyframes ref-flash { 0%, 45% { background: var(--highlight); box-shadow: 0 0 0 3px var(--highlight); } }
 
@@ -1176,22 +1175,87 @@ svg .v-pf:not(.sel) { opacity: 0 !important; }
 .toggles .check { align-items: flex-start; font-size: 13px; color: var(--ink); cursor: pointer; }
 .toggles input { width: 16px; height: 16px; margin: 1px 4px 0 0; flex-shrink: 0; }
 
+/* A comment as it is read: in the pop-up of a verse and in the dialog (commentview.js) */
+.comment-text { font: calc(var(--font) - 2px)/1.6 var(--serif); font-variant-numeric: lining-nums; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-text.formatted { white-space: normal; }
+.comment-text :is(p, ul, ol, blockquote, h3, h4) { margin: 0 0 .6em; font-size: 1em; line-height: inherit; }
+.comment-text > :last-child, .comment-text li > :last-child { margin-bottom: 0; }
+.comment-text :is(ul, ol) { padding-left: 1.35em; } .comment-text li { margin: .2em 0; } .comment-text li::marker { color: var(--gold); }
+.comment-text :is(h3, h4) { font: 660 1.06em/1.35 var(--display); }
+.comment-text blockquote { padding: .4em 1em; border-radius: 9px; background: var(--card-bg); }
+.comment-text mark:not(.match) { background: var(--marked); }
+.fn-said { padding: 14px 0; } .fn-said .fn-meta { margin-bottom: 5px; }
+
+/* "Alte referințe": folded under its button; the button opens it by growing the row of a grid */
+.cr { margin-top: 12px; }
+.cr-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 12px; border: 0; border-radius: 19px; background: color-mix(in oklab, var(--gold) 13%, var(--paper)); color: var(--ink); font: 600 14px var(--sans); transition: background .2s; }
+.cr-toggle:hover:not(:disabled) { background: color-mix(in oklab, var(--gold) 23%, var(--paper)); }
+.cr-toggle .i { width: 17px; height: 17px; color: var(--gold); } .cr-toggle b { font-weight: 600; color: var(--gold); }
+.cr-toggle .i:last-child { transition: rotate .36s var(--glide); } .cr.open .cr-toggle .i:last-child { rotate: 180deg; }
+.cr-fold { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .42s var(--glide); }
+.cr.open .cr-fold { grid-template-rows: 1fr; }
+.cr-list { min-height: 0; overflow: hidden; list-style: none; margin: 0; padding: 0; }
+.cr-list li:first-child { padding-top: 8px; }
+.ref-verse { cursor: pointer; }
+.cr-list .ref-verse { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 4px 14px; align-items: baseline; width: 100%; padding: 8px 10px; border: 0; border-radius: 9px; background: none; text-align: left; font: 15px/1.5 var(--serif); color: var(--muted); }
+.cr-list .ref-verse:hover, .cr-list .ref-verse[aria-expanded="true"] { background: var(--soft); }
+.cr-list b { font: 650 14.5px/1.5 var(--sans); color: var(--green); }
+.note-popup.over { z-index: 52; box-shadow: var(--shadow), 0 0 0 1px var(--line); }
+.note-popup.over p { font-size: inherit; line-height: inherit; }   /* not the text of the dialog it may stand in */
+@media (max-width: 560px) { .cr-list .ref-verse { grid-template-columns: minmax(0, 1fr); gap: 1px; padding: 10px; } .cr-toggle { min-height: 44px; border-radius: 22px; } }
+
 /* Comments dialog */
-.comment-verse { margin: 0 0 12px; padding: 8px 12px; border-radius: 10px; background: var(--card-bg); font: 15px/1.55 var(--serif); }
+dialog.comments { width: min(780px, calc(100vw - 24px)); max-height: 92dvh; padding-bottom: 14px; }
+.comment-verse { margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; background: var(--card-bg); font: 17px/1.55 var(--serif); }
 .comment-verse cite { margin-left: 4px; font: 600 12.5px var(--sans); font-style: normal; color: var(--muted); }
-.comment-list { list-style: none; margin: 0 0 12px; padding: 0; }
-.comment-list li { margin-bottom: 6px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 14px; line-height: 1.5; transition: background .2s, border-color .2s; }
-.comment-list li.editing { border-color: var(--gold); background: var(--selected); }
-.comment-date { font-size: 12.5px; color: var(--muted); }
-.comment-scope { flex-direction: row; align-items: center; gap: 8px; margin-top: 6px; }
-.comment-scope select { padding: 5px 7px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font-size: 14px; }
-.comment-actions { display: flex; justify-content: flex-end; gap: 4px; margin-top: 2px; }
-.comment-label { display: block; margin-bottom: 4px; font-size: 12.5px; font-weight: 600; }
-dialog.comments textarea { width: 100%; padding: 8px 10px; font: 16px/1.5 var(--serif); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
-.comment-sync { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); }
-.comment-sync summary { cursor: pointer; font-size: 12.5px; font-weight: 600; }
-.comment-sync .field { margin-top: 8px; }
-.comment-sync input { padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; background: var(--bg); font-size: 16px; font-weight: 400; }
+.comment-list { list-style: none; margin: 0 0 18px; padding: 0; }
+.comment-list > li { margin-bottom: 8px; padding: 8px 16px 14px; border: 1px solid var(--line); border-radius: 12px; transition: background .2s, border-color .2s; }
+.comment-list > li.editing { border-color: var(--gold); background: var(--selected); }
+.comment-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.comment-date { flex: 1; font-size: 13px; color: var(--muted); }
+.comment-actions { display: flex; gap: 2px; margin-right: -8px; }
+dialog h3.comment-label { margin: 0 0 7px; font: 650 15.5px/1.35 var(--display); scroll-margin-top: 60px; }
+/* The page: the bar and the text in one frame, which takes the focus */
+.comment-page { border: 1px solid var(--line); border-radius: 14px; background: var(--paper); transition: border-color .2s, box-shadow .2s; }
+.comment-page:has(.ed-page:focus) { border-color: var(--ring); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ring) 45%, transparent); }
+.comment-page .ed-bar { justify-content: flex-start; gap: 3px 9px; padding: 6px 9px; border-radius: 13px 13px 0 0; }
+.comment-page .ed-bar :is(button, summary) { min-width: 34px; height: 34px; padding: 0 6px; }
+/* What a comment needs most comes first: letters, lists, colours; then undo, and the style, font and size. */
+.comment-page .ed-set:nth-child(5) { order: 1; } .comment-page .ed-set:nth-child(4) { order: 2; } .comment-page .ed-set:nth-child(6) { order: 3; } .comment-page .ed-set:nth-child(1) { order: 4; } .comment-page .ed-set:nth-child(2) { order: 5; }
+.comment-page .ed-bar select { height: 34px !important; min-height: 34px !important; max-width: 126px; font-size: 13.5px; }
+.comment-page .ed-dots button { width: 36px; min-width: 36px; height: 36px; }
+.comment-page .ed-page { position: relative; min-height: 158px; padding: 15px 18px 20px; font-size: calc(var(--font) - 1px); line-height: 1.6; outline: none; cursor: text; }
+.comment-page .ed-page > div { max-width: none; margin-bottom: .6em; }
+.comment-page .ed-page > :is(p, ul, ol):first-child { margin-top: 0; }
+.comment-page .ed-page[data-empty]::before { content: attr(data-hint); position: absolute; color: var(--muted); opacity: .8; pointer-events: none; }
+.vref { margin-top: 20px; }
+.vref-list { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; margin: 0 0 9px; padding: 0; }
+.vref-list li { display: inline-flex; align-items: center; border-radius: 19px; background: color-mix(in oklab, var(--gold) 15%, var(--paper)); }
+.vref-list button { min-height: 36px; border: 0; background: none; font: 600 14px var(--sans); }
+.vref-list .ref-verse { padding: 5px 2px 5px 14px; border-radius: 19px 0 0 19px; color: var(--ink); } .vref-list .ref-verse:hover { text-decoration: underline; text-underline-offset: 3px; }
+.vref-list .vref-x { min-width: 34px; padding: 0 10px 2px 6px; border-radius: 0 19px 19px 0; color: var(--muted); font-size: 18px; } .vref-list .vref-x:hover { color: var(--vnum); }
+.vref-add { display: flex; gap: 8px; } .vref-add input { flex: 1; min-width: 0; font-size: 16px; } .vref-add button { white-space: nowrap; }
+#commentRefNote { margin: 6px 0 0; font-size: 13.5px; } #commentRefNote:empty { display: none; }
+.vref-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 11px; }
+.vref-group > span { flex-basis: 100%; font-size: 13px; color: var(--muted); }
+.vref-group button { min-height: 34px; padding: 4px 13px; border: 1px dashed color-mix(in oklab, var(--gold) 55%, var(--line)); border-radius: 17px; background: none; font-size: 13.5px; color: var(--ink); }
+.vref-group button::before { content: "+"; margin-right: 6px; color: var(--gold); font-weight: 650; }
+.vref-group button:hover:not(:disabled) { background: color-mix(in oklab, var(--gold) 12%, var(--paper)); }
+.vref-group button.ref-verse { border-style: solid; border-color: transparent; background: color-mix(in oklab, var(--gold) 9%, var(--paper)); } .vref-group button.ref-verse::before { content: none; }
+.vref-group button.ghost { border-color: transparent; color: var(--green); } .vref-group button.ghost::before { content: none; }
+.comment-foot { position: sticky; bottom: -14px; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 20px -24px 0; padding: 11px 24px 13px; border-top: 1px solid var(--line); background: var(--paper); }
+.comment-foot .edit-status { flex-basis: 100%; margin: 0; } .comment-foot .edit-status:empty { display: none; }
+.comment-scope { flex: 1; display: flex; align-items: center; gap: 8px; font-size: 14px; } .comment-scope select { font-size: 14px; }
+.comment-foot .primary { min-height: 42px; padding: 8px 24px; }
+dialog .comment-where { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); } .comment-where button { font-size: 12.5px; }
+@media (max-width: 760px) {
+  dialog.comments { width: 100vw; max-width: 100vw; height: 100dvh; max-height: 100dvh; margin: 0; border: 0; border-radius: 0; padding: 18px 16px 14px; }
+  dialog.comments .sheet-head { margin-left: -16px; margin-right: -16px; padding-left: 16px; }
+  .comment-page .ed-bar { flex-wrap: nowrap; } .comment-page .ed-bar :is(button, summary) { min-width: 44px; height: 44px; } .comment-page .ed-bar select { height: 44px !important; font-size: 16px; }
+  .comment-page .ed-page { padding: 13px 14px 18px; }
+  .vref-list button, .vref-group button, .vref-add :is(input, button), .comment-scope select { min-height: 44px; } .vref-list li, .vref-group button { border-radius: 22px; } .vref-list .vref-x { min-width: 44px; }
+  .comment-foot { margin-left: -16px; margin-right: -16px; padding-left: 16px; padding-right: 16px; } .comment-foot .primary { min-height: 46px; } .comment-actions button { min-height: 44px; }
+}
 
 /* Pop-ups and dialogs: a short fade and lift in, a quicker fade out. Browsers without @starting-style
    simply show and hide them; with reduced motion the rule above turns all of this off. */

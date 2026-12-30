@@ -485,6 +485,13 @@ function showCatalog() {
 // ---------- Routing and events ----------
 
 // path: what follows "#/studii" in the address.
+// The search of the section, which is not in the address (place.js keeps it over a reload).
+export const studySearch = () => ({ query: state.query, theme: state.theme, shown: state.shown, all: state.all });
+export function setStudySearch(s) {
+  Object.assign(state, s);
+  $('studyQuery').value = state.query;
+}
+
 export async function showStudies(path) {
   hideTip();
   await catalog.load();

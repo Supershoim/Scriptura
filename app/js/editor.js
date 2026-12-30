@@ -12,7 +12,8 @@
 // /regenerate-visuals.
 import { $, esc, store, toast, copyText } from './util.js';
 import { github, requireUnlock, openLock, hasServer, api } from './lock.js';
-import { mount, cleanPaste, shiftItem, FONTS, SIZES, COLORS, MARKS } from './richtext.js';
+import { mount, loadMarked } from './richtext.js';
+import { richBar } from './richbar.js';
 import { readFile, commitFiles, buildOf } from './github.js';
 
 // The bar above a visual: out-of-date notice, edit and regenerate.
@@ -74,112 +75,6 @@ function setView(next, at) {
     box.setSelectionRange(at, at);
     box.scrollTop = Math.max(0, box.scrollHeight * at / Math.max(1, box.value.length) - box.clientHeight / 3);
   }
-}
-
-// ---------- Formatting ----------
-
-let range = null;   // the last selection in the text: a list or a colour picked from the bar applies to it
-const inRich = () => { const s = getSelection(); return s.rangeCount && $('editRich').contains(s.getRangeAt(0).commonAncestorContainer); };
-function remember() { if (inRich()) { range = getSelection().getRangeAt(0).cloneRange(); showState(); } }
-function restoreRange() {
-  $('editRich').focus();
-  if (range && !inRich()) { getSelection().removeAllRanges(); getSelection().addRange(range); }
-}
-const run = (command, value) => { restoreRange(); document.execCommand(command, false, value); remember(); };
-const around = selector => { const s = getSelection(), n = s.rangeCount && s.getRangeAt(0).commonAncestorContainer; return (n && (n.nodeType === 1 ? n : n.parentElement))?.closest(selector); };
-
-function showState() {
-  for (const b of $('editBar').querySelectorAll('[data-cmd]')) if (/^(bold|italic|underline|strikeThrough|superscript|insert(Un)?[oO]rderedList)$/.test(b.dataset.cmd)) b.setAttribute('aria-pressed', String(document.queryCommandState(b.dataset.cmd)));
-  $('editBlock').value = (around('h1, h2, h3, h4, blockquote')?.tagName || 'P').toLowerCase();
-  const font = document.queryCommandValue('fontName').split(',')[0].replace(/["']/g, '').trim(), span = around('span[style*="font-family"]');
-  $('editFont').value = span && FONTS.some(f => f[0] === font) ? font : '';
-  const size = around('span[style*="font-size"]')?.style.fontSize;
-  $('editSize').value = SIZES.find(s => s[2] === size)?.[0] || '3';
-}
-
-function shift(down) {
-  restoreRange();
-  const li = around('li'), kept = getSelection().rangeCount && getSelection().getRangeAt(0).cloneRange();
-  if (!li || !shiftItem(li, down)) return;
-  getSelection().removeAllRanges();
-  getSelection().addRange(kept);
-  remember();
-}
-
-const COMMANDS = {
-  link() {
-    const a = around('a'), href = prompt('Adresa legăturii (gol: fără legătură)', a?.getAttribute('href') || 'https://');
-    if (href === null) return;
-    if (a) { const r = document.createRange(); r.selectNodeContents(a); range = r; getSelection().removeAllRanges(); getSelection().addRange(r); }
-    if (!href.trim() || href.trim() === 'https://') run('unlink');
-    else if (!/^(https?:|mailto:|#)/i.test(href.trim())) toast('Adresa trebuie să înceapă cu https://');
-    else if (getSelection().isCollapsed) run('insertHTML', `<a href="${esc(href.trim())}">${esc(href.trim())}</a>`);
-    else run('createLink', href.trim());
-  },
-  clear() {
-    run('removeFormat');
-    unmark();
-  },
-  indent: () => shift(true),
-  outdent: () => shift(false),
-  block(tag) {
-    if (around('li, table')) { toast('Titlurile și citatele nu intră în liste sau tabele.'); showState(); return; }
-    if (tag === 'blockquote') { if (!around('blockquote')) run('formatBlock', '<blockquote>'); return; }
-    if (around('blockquote')) run('outdent');
-    run('formatBlock', `<${tag}>`);
-  },
-  color: hex => run('foreColor', hex),
-  mark(hex) { unmark(); if (hex) run('hiliteColor', hex); }
-};
-
-// Takes the highlight off the selection (execCommand does not know <mark>).
-function unmark() {
-  restoreRange();
-  run('hiliteColor', 'transparent');
-  const r = getSelection().getRangeAt(0);
-  for (const m of [...$('editRich').querySelectorAll('mark')]) if (r.intersectsNode(m) && (!r.collapsed || m.contains(r.startContainer))) m.replaceWith(...m.childNodes);
-}
-
-function buildBar() {
-  const options = list => list.map(([v, name]) => `<option value="${esc(v)}">${esc(name)}</option>`).join('');
-  $('editFont').innerHTML = options(FONTS);
-  $('editSize').innerHTML = options([SIZES[1], SIZES[0], ...SIZES.slice(2)]);
-  $('editSize').value = '3';
-  const dots = (list, cmd) => list.map(([hex, name]) => `<button type="button" data-${cmd}="${hex}" title="${esc(name)}" aria-label="${esc(name)}"${hex ? ` style="--dot:${hex}"` : ''}></button>`).join('');
-  $('editColors').innerHTML = dots(COLORS, 'color');
-  $('editMarks').innerHTML = dots(MARKS, 'mark');
-  const bar = $('editBar');
-  bar.addEventListener('mousedown', e => { if (!e.target.closest('select, summary')) e.preventDefault(); });   // the selection stays in the text
-  bar.addEventListener('click', e => {
-    const b = e.target.closest('button');
-    if (!b) return;
-    const { cmd, color, mark } = b.dataset;
-    if (color !== undefined) COMMANDS.color(color);
-    else if (mark !== undefined) COMMANDS.mark(mark);
-    else if (COMMANDS[cmd]) COMMANDS[cmd]();
-    else run(cmd);
-    b.closest('details')?.removeAttribute('open');
-  });
-  $('editBlock').addEventListener('change', e => COMMANDS.block(e.target.value));
-  $('editFont').addEventListener('change', e => run('fontName', e.target.value || 'inherit'));
-  $('editSize').addEventListener('change', e => run('fontSize', e.target.value));
-  document.addEventListener('selectionchange', () => { if (view === 'rich' && $('editDialog').open) remember(); });
-  const text = $('editRich');
-  text.addEventListener('paste', e => {
-    const html = e.clipboardData.getData('text/html'), plain = e.clipboardData.getData('text/plain');
-    e.preventDefault();
-    if (html) document.execCommand('insertHTML', false, cleanPaste(html));
-    else document.execCommand('insertText', false, plain);
-  });
-  text.addEventListener('keydown', e => {
-    if (e.key === 'Tab') { if (around('li')) { e.preventDefault(); COMMANDS[e.shiftKey ? 'outdent' : 'indent'](); } }
-    else if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); COMMANDS.link(); }
-  });
-  text.addEventListener('click', e => {
-    if (e.target.closest('a')) e.preventDefault();
-    const island = e.target.closest('.island');
-    if (island && !island.querySelector(':scope > hr')) setView('source', rich.offsetOf(island));
-  });
 }
 
 // ---------- Drafts ----------
@@ -356,14 +251,6 @@ async function save() {
   }
 }
 
-let markedLoaded = null;
-const loadMarked = () => (markedLoaded ??= window.marked ? Promise.resolve() : new Promise((ok, fail) => {
-  const s = document.createElement('script');
-  s.src = 'js/marked.min.js';
-  s.onload = ok; s.onerror = fail;
-  document.head.append(s);
-}));
-
 async function regenerate(id) {
   const command = `node tools/visuals.mjs queue add ${id}`;
   if (await hasServer()) {
@@ -392,7 +279,7 @@ export function setupEditor() {
   addEventListener('beforeunload', e => { if ($('editDialog').open && $('editState').textContent && unsaved()) e.preventDefault(); });
   $('editStatus').addEventListener('click', e => { if (e.target.closest('[data-reload]')) location.reload(); });
   $('editTabs').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (b && b.dataset.view !== view) setView(b.dataset.view); });
-  buildBar();
+  richBar($('editBar'), $('editRich'), { on: () => view === 'rich' && $('editDialog').open, island: el => setView('source', rich.offsetOf(el)) });
   $('editDialog').addEventListener('keydown', e => { if ((e.ctrlKey || e.metaKey) && e.key === 's') { e.preventDefault(); save(); } });
   $('editText').addEventListener('keydown', e => {
     if (e.key === 'Tab' && !e.shiftKey && current?.src.endsWith('.json')) { e.preventDefault(); document.execCommand('insertText', false, '  '); }

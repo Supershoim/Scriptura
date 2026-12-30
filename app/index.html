@@ -279,10 +279,10 @@
   </header>
   <div id="editBar" class="ed-bar" role="toolbar" aria-label="Formatare" hidden>
     <span class="ed-set"><button type="button" data-cmd="undo" title="Anulează (Ctrl+Z)" aria-label="Anulează"><svg class="i" viewBox="0 0 24 24"><path d="M8 5 3.5 9.5 8 14M4 9.5h9.5a5.5 5.5 0 0 1 0 11H9"/></svg></button><button type="button" data-cmd="redo" title="Refă (Ctrl+Y)" aria-label="Refă"><svg class="i" viewBox="0 0 24 24"><path d="M16 5l4.5 4.5L16 14M20 9.5h-9.5a5.5 5.5 0 0 0 0 11H15"/></svg></button></span>
-    <span class="ed-set"><select id="editBlock" aria-label="Stilul paragrafului"><option value="p">Text</option><option value="h2">Titlu de secțiune</option><option value="h3">Subtitlu</option><option value="h4">Titlu mic</option><option value="blockquote">Citat</option><option value="h1" hidden>Titlul studiului</option></select>
-      <select id="editFont" aria-label="Fontul"></select><select id="editSize" aria-label="Mărimea"></select></span>
+    <span class="ed-set"><select data-part="block" aria-label="Stilul paragrafului"><option value="p">Text</option><option value="h2">Titlu de secțiune</option><option value="h3">Subtitlu</option><option value="h4">Titlu mic</option><option value="blockquote">Citat</option><option value="h1" hidden>Titlul studiului</option></select>
+      <select data-part="font" aria-label="Fontul"></select><select data-part="size" aria-label="Mărimea"></select></span>
     <span class="ed-set"><button type="button" data-cmd="bold" title="Aldin (Ctrl+B)" aria-label="Aldin"><b>B</b></button><button type="button" data-cmd="italic" title="Cursiv (Ctrl+I)" aria-label="Cursiv"><i>I</i></button><button type="button" data-cmd="underline" title="Subliniat (Ctrl+U)" aria-label="Subliniat"><u>U</u></button><button type="button" data-cmd="strikeThrough" title="Tăiat" aria-label="Tăiat"><s>S</s></button><button type="button" data-cmd="superscript" title="Exponent" aria-label="Exponent"><span>x<sup>2</sup></span></button></span>
-    <span class="ed-set"><details name="ed-pick"><summary title="Culoarea textului" aria-label="Culoarea textului"><span class="ed-ink">A</span></summary><div id="editColors" class="ed-dots" role="group" aria-label="Culoarea textului"></div></details><details name="ed-pick"><summary title="Evidențiere" aria-label="Evidențiere"><span class="ed-mark">ab</span></summary><div id="editMarks" class="ed-dots" role="group" aria-label="Evidențiere"></div></details></span>
+    <span class="ed-set"><details name="ed-pick"><summary title="Culoarea textului" aria-label="Culoarea textului"><span class="ed-ink">A</span></summary><div data-part="color" class="ed-dots" role="group" aria-label="Culoarea textului"></div></details><details name="ed-pick"><summary title="Evidențiere" aria-label="Evidențiere"><span class="ed-mark">ab</span></summary><div data-part="mark" class="ed-dots" role="group" aria-label="Evidențiere"></div></details></span>
     <span class="ed-set"><button type="button" data-cmd="insertUnorderedList" title="Listă cu puncte" aria-label="Listă cu puncte"><svg class="i" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></button><button type="button" data-cmd="insertOrderedList" title="Listă numerotată" aria-label="Listă numerotată"><svg class="i" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10M4 4.5 5.5 4v4M4 14.5c0-1.8 2.5-1.8 2.5-.3C6.5 15.5 4 17 4 18.5h2.7"/></svg></button><button type="button" data-cmd="outdent" title="Un nivel mai sus (Shift+Tab)" aria-label="Micșorează nivelul"><svg class="i" viewBox="0 0 24 24"><path d="M20 5H4M20 12h-8M20 19H4M7.5 9 4.5 12l3 3"/></svg></button><button type="button" data-cmd="indent" title="Un nivel mai jos (Tab)" aria-label="Mărește nivelul"><svg class="i" viewBox="0 0 24 24"><path d="M20 5H4M20 12h-8M20 19H4M4.5 9l3 3-3 3"/></svg></button></span>
     <span class="ed-set"><button type="button" data-cmd="link" title="Legătură (Ctrl+K)" aria-label="Legătură"><svg class="i"><use href="#i-link"/></svg></button><button type="button" data-cmd="clear" title="Scoate formatarea" aria-label="Scoate formatarea"><svg class="i" viewBox="0 0 24 24"><path d="M6 5h12M12 5l-2.5 14M7 19h5M15 14l5 5M20 14l-5 5"/></svg></button></span>
   </div>
@@ -307,13 +307,24 @@
   </div>
   <blockquote id="commentVerse" class="comment-verse"></blockquote>
   <ol id="commentList" class="comment-list" aria-label="Comentariile versetului"></ol>
-  <label for="commentText" id="commentLabel" class="comment-label">Comentariu nou</label>
-  <textarea id="commentText" rows="4" maxlength="4000"></textarea>
-  <label class="field comment-scope">Se aplică la<select id="commentScope"></select></label>
-  <div id="commentStatus" class="edit-status" role="status"></div>
-  <div class="panel-actions"><button type="button" id="commentSave" class="primary">Adaugă</button><button type="button" id="commentCancel" class="ghost" hidden>Renunță la editare</button></div>
-  <p id="commentWhere" class="hint"></p>
-  <div class="panel-actions"><button type="button" id="commentLock" class="ghost small">Deblochează salvarea pe GitHub</button></div>
+  <h3 id="commentLabel" class="comment-label">Comentariu nou</h3>
+  <div class="comment-page">
+    <div id="commentBar" class="ed-bar" role="toolbar" aria-label="Formatarea comentariului"></div>
+    <div id="commentRich" class="doc ed-page" role="textbox" aria-multiline="true" aria-labelledby="commentLabel" data-hint="Scrie aici. O liniuță și un spațiu încep o listă." spellcheck="false"></div>
+  </div>
+  <section class="vref" aria-labelledby="commentRefsTitle">
+    <h3 id="commentRefsTitle" class="comment-label">Alte referințe</h3>
+    <ul id="commentRefs" class="vref-list" aria-label="Versetele alese" hidden></ul>
+    <div class="vref-add"><input id="commentRefInput" type="text" autocomplete="off" spellcheck="false" placeholder="Rom 8:28; Isaia 29:14" aria-label="Adaugă versete"><button type="button" id="commentRefAdd">Adaugă versetele</button></div>
+    <p id="commentRefNote" class="edit-status error" role="status"></p>
+    <div id="commentSuggest" class="vref-suggest" aria-label="Sugestii"></div>
+  </section>
+  <div class="comment-foot">
+    <div id="commentStatus" class="edit-status" role="status"></div>
+    <label class="comment-scope">Se aplică la <select id="commentScope"></select></label>
+    <button type="button" id="commentCancel" class="ghost" hidden>Renunță la editare</button><button type="button" id="commentSave" class="primary" title="Ctrl+Enter">Adaugă</button>
+  </div>
+  <p class="comment-where"><span id="commentWhere"></span> <button type="button" id="commentLock" class="ghost small">Deblochează salvarea pe GitHub</button></p>
 </dialog>
 
 <dialog id="importDialog" class="sheet" aria-labelledby="importTitleH">
@@ -366,6 +377,15 @@
   <div id="noteTabs" class="popup-tabs" role="group" aria-label="Afișează în traducerea"></div>
   <div id="noteText" class="popup-text"></div>
   <button type="button" id="noteOpen" class="popup-open">Deschide în capitol</button>
+</div>
+
+<div id="refPopup" class="note-popup over" role="dialog" aria-modal="false" aria-labelledby="refTitle" hidden>
+  <button type="button" id="refClose" class="popup-close" aria-label="Închide">×</button>
+  <div id="refTitle" class="popup-title"></div>
+  <div id="refSource" class="popup-source"></div>
+  <div id="refTabs" class="popup-tabs" role="group" aria-label="Afișează în traducerea"></div>
+  <div id="refText" class="popup-text"></div>
+  <button type="button" id="refOpen" class="popup-open">Deschide în capitol</button>
 </div>
 
 <dialog id="pickerDialog" class="sheet" aria-labelledby="pickerTitle">

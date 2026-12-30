@@ -9,6 +9,16 @@
 // Formatting beyond Markdown (font, size, colour, underline) is kept as <span style>, <u> and <mark> inside the Markdown.
 
 const md = text => window.marked.parse(text);
+
+// The Markdown library, loaded when something is edited (or a comment newer than the build is shown).
+let markedLoaded = null;
+export const loadMarked = () => (markedLoaded ??= window.marked ? Promise.resolve() : new Promise((ok, fail) => {
+  const s = document.createElement('script');
+  s.src = 'js/marked.min.js';
+  s.onload = ok; s.onerror = () => { markedLoaded = null; fail(new Error('js/marked.min.js')); };
+  document.head.append(s);
+}));
+
 const INLINE = /^(a|abbr|b|br|cite|code|del|em|font|i|img|kbd|mark|q|s|small|span|strike|strong|sub|sup|u|input|label|svg|button)$/i;
 const isInline = n => n.nodeType === 3 || (n.nodeType === 1 && INLINE.test(n.tagName));
 const h = s => s.replace(/&(?=#?\w+;)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -363,6 +373,28 @@ export function shiftItem(li, down) {
   outer.after(li);
   if (!list.children.length) list.remove();
   return true;
+}
+
+// A text written without formatting, as Markdown: its lines stay lines, and those that begin with "-", "•" or "1." become lists.
+export function fromPlain(source) {
+  const out = [];
+  let lines = [], items = [], ordered = false;
+  const close = () => {
+    if (lines.length) out.push(lines.map(l => lineStart(escapeText(l))).join('<br>'));
+    if (items.length) out.push(items.map((t, i) => `${ordered ? i + 1 + '.' : '-'} ${lineStart(escapeText(t))}`).join('\n'));
+    lines = [];
+    items = [];
+  };
+  for (const raw of source.replace(/\r/g, '').split('\n')) {
+    const line = raw.trim(), m = line.match(/^(?:[-*•]|(\d+)[.)])\s+(\S.*)$/), number = +m?.[1] || 0;
+    if (!line) { close(); continue; }
+    // A number that does not follow the one before it is not a list: "2 Timotei", a date…
+    const item = m && (!number || number === (items.length && ordered ? items.length + 1 : 1));
+    if (item) { if (lines.length || (items.length && ordered !== !!number)) close(); ordered = !!number; items.push(m[2]); }
+    else { if (items.length) close(); lines.push(line); }
+  }
+  close();
+  return out.join('\n\n');
 }
 
 // What is pasted: only the text and its structure, without the look of the page it comes from.

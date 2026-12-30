@@ -5,13 +5,15 @@ import { parseReference, search, approximate, warmFuzzy } from './search.js';
 import { cellHtml } from './render.js';
 import { setupNotes, hideNote, repositionNote } from './notes.js';
 import { setupTips, hideTip } from './tips.js';
-import { setupStudies, showStudies, cardTip, studyHash } from './studies.js';
+import { setupStudies, showStudies, cardTip, studyHash, studySearch, setStudySearch } from './studies.js';
+import { watchPlace, leftPlace, returnTo } from './place.js';
 import { setGo, setupPanel, closePanel } from './vizcore.js';
 import { setupEditor } from './editor.js';
 import { setupLock, isAuthor, onAuthorChange } from './lock.js';
 import * as catalog from './catalog.js';
 import { linkStudy } from './refs.js';
 import { setupComments, openComments } from './comments.js';
+import { setupCommentView, setTranslations } from './commentview.js';
 import { setupImport, openImport } from './importer.js';
 import { setupFootnotes, markRows } from './footnotes.js';
 import { setupStudyNotes, bookExtras } from './studynotes.js';
@@ -684,6 +686,8 @@ function wire() {
   onAuthorChange(verseBar);
   setupEditor();
   setupFootnotes($('columns'));
+  setTranslations(() => shown().map(t => t.meta));
+  setupCommentView();
   setupStudyNotes();
   setupIntroduction($('columns'));
   setupInserts({
@@ -723,6 +727,7 @@ function wire() {
   });
   setupNotes([$('columns'), $('insertBody'), $('studyDoc'), $('studyLead'), $('studyVisual'), $('studyBookVisual'), $('vizPanel')], {
     visible: shown,
+    over: [$('commentDialog')],
     onOpen: canon => { const { b, c, v } = parseKey(canon); if (state.mode === 'bible') read(b, c, v); else go(`#/${b}/${c}/${v}`); }
   });
 }
@@ -755,6 +760,20 @@ function offlineSetup() {
 
 // ---------- Start ----------
 
+const SEARCH_FIELDS = ['searchIn', 'scope', 'mode'];
+// What the address does not say about the page: the searches.
+function searches() {
+  const r = state.mode === 'bible' && state.view === 'search' && state.results;
+  return { studies: studySearch(), ...r && { search: { query: r.query, approx: !!r.approx, page: r.page, whole: $('whole').checked, fields: SEARCH_FIELDS.map(id => $(id).value) } } };
+}
+async function searchAgain({ query, approx, page, whole, fields }) {
+  SEARCH_FIELDS.forEach((id, i) => { if ([...$(id).options].some(o => o.value === fields[i])) $(id).value = fields[i]; });
+  $('whole').checked = whole;
+  $('query').value = query;
+  await runSearch(approx);
+  if (page && state.results?.keys.length > page * PAGE) { state.results.page = page; render(); }
+}
+
 async function start() {
   setTheme(state.theme);
   setFont(state.font);
@@ -762,6 +781,9 @@ async function start() {
     await data.init();
     sources();
     wire();
+    const place = leftPlace();   // where this page was before a reload
+    if (place && !location.hash) history.replaceState(null, '', place.hash);
+    if (place?.studies) setStudySearch(place.studies);
     const initial = readHash() || store.get('last', null);
     if (initial && bookIndex.has(initial.b)) Object.assign(state, { b: initial.b, c: initial.c || 1, v: initial.v || 0, end: initial.end || initial.v || 0 });
     const saved = store.get('visible', null);
@@ -772,6 +794,9 @@ async function start() {
     if (!location.hash && store.get('mode', 'bible') === 'studies') history.replaceState(null, '', store.get('studiesHash', '#/studii'));
     if (location.hash.startsWith('#/studii') || initial?.page) { renderRead(false); await route(); }
     else read(state.b, state.c, state.v, state.end);
+    if (place?.search) await searchAgain(place.search);
+    watchPlace(searches);
+    returnTo(place);
     $('footInfo').textContent = `${books.length} cărți · ${data.available.length} traduceri disponibile · căutarea rămâne pe dispozitivul tău`;
     offlineSetup();
     window.scriptura = { state, data, read, runSearch, go };
