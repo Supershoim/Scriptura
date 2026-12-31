@@ -9,6 +9,9 @@
 //   GET  /api/file?path=data/...     the file's text
 //   PUT  /api/file?path=data/...     saves it, rebuilds; if the build fails the old file is put back
 //   POST /api/files {files: [{ path, text }]}   the same for several files at once: all are saved, or none
+//   GET  /api/summary/engine         is Claude Code there, and which models may write a summary (tools/summary.mjs)
+//   POST /api/summary {b, c, model, effort}   starts writing the summary of a study; GET ?b=&c= tells how far it is and
+//                                    gives the text (nothing is saved), DELETE ?b=&c= stops it
 //   POST /api/regenerate {id, note}  adds a study ("DAN-5") or book ("DAN") to data/studies/regenerate.json
 // The password is kept only as a scrypt hash, in .editor.json (outside git). Forgotten: delete that file and set another.
 // Editable: data/studies/<BOOK>/*.md and *.json, data/atlas/{people,places,events,images}.json, data/comments/<BOOK>.json.
@@ -18,6 +21,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { addToQueue } from './visuals.mjs';
+import { engine, startSummary, summaryJob, stopSummary } from './summary.mjs';
 
 const projectRoot = path.resolve(import.meta.dirname, '..');
 const root = path.join(projectRoot, 'dist');
@@ -104,6 +108,16 @@ async function api(req, res, url) {
     if (!file) return send(res, 400, { error: 'Fișierul nu poate fi editat: ' + rel });
     if (req.method === 'GET') return fs.existsSync(file) ? send(res, 200, fs.readFileSync(file, 'utf8'), 'text/plain; charset=utf-8') : send(res, 404, { error: 'Nu există: ' + rel });
     if (req.method === 'PUT') return saveAll([{ path: rel, text: await readBody(req) }], res);
+  }
+  if (url.pathname === '/api/summary/engine' && req.method === 'GET') return send(res, 200, engine());
+  if (url.pathname === '/api/summary') {
+    let ask = Object.fromEntries(url.searchParams);
+    if (req.method === 'POST') { try { ask = JSON.parse(await readBody(req)); } catch { return send(res, 400, { error: 'JSON invalid' }); } }
+    const { b, c, model, effort } = ask ?? {};
+    if (!/^[1-3A-Z]{3}$/.test(b || '') || !/^\d{1,3}$/.test(c ?? '')) return send(res, 400, { error: 'Studiu invalid' });
+    if (req.method === 'GET') return send(res, 200, summaryJob(`${b}:${+c}`));
+    if (req.method === 'DELETE') return send(res, 200, stopSummary(`${b}:${+c}`));
+    if (req.method === 'POST') { try { return send(res, 200, startSummary(b, +c, model, effort)); } catch (e) { return send(res, 400, { error: e.message }); } }
   }
   if (url.pathname === '/api/regenerate' && req.method === 'POST') {
     let body;

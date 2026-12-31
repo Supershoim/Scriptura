@@ -873,6 +873,13 @@ dialog.editor[open] { display: grid; grid-template-rows: auto auto minmax(0, 1fr
 .edit-status ul { margin: 4px 0; padding-left: 18px; }
 dialog.lock { width: min(560px, calc(100vw - 24px)); }
 dialog.lock .field, dialog.lock .check { margin-top: 10px; }
+.summary-engine { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 0 12px; margin-top: 6px; }
+.summary-foot { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 18px; }
+.summary-foot .meta { font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  .summary-engine { grid-template-columns: minmax(0, 1fr); }
+  dialog.summary button, dialog.summary .summary-engine select { min-height: 44px; }
+}
 .edit-status.error { color: var(--campaign); }
 .edit-status.ok { color: var(--sure); font-weight: 600; }
 .edit-status pre { white-space: pre-wrap; font-size: 12.5px; max-height: 160px; overflow: auto; background: var(--head); padding: 8px; border-radius: 6px; color: var(--ink); }

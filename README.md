@@ -120,6 +120,8 @@ Fiecare vizualizare reține amprenta textului din care a fost făcută. Când te
 
 Fiecare studiu are fila **Sumar** (`#/studii/ROM/15/sumar`). Textul ei este un fișier `<nume>-sumar.md`, lângă studiu, trecut în `studies.json`: `"sumar": "romani-15-sumar.md"`. Se poate scrie și din aplicație, cu „Scrie sumarul”. Cât timp lipsește, fila spune că sumarul e în lucru.
 
+**Generează sumar** (în aceeași filă, după deblocare) îl scrie cu Claude, din textul studiului. Alegi modelul (Opus 5.6, Sonnet 5.6, Haiku 5.5, Fable 5.2; implicit Sonnet) și efortul; alegerea se ține minte pe dispozitiv. Rulează numai pe calculator, prin `tools/serve.mjs` și Claude Code, cu abonamentul tău. Rezultatul se deschide în editor și se salvează abia când apeși „Salvează”; deasupra butonului scrie ce model a lucrat și ce merită verificat (citate care nu sunt în studiu, trimiteri inexistente). Textul versetelor cheie vine din VDCC, nu de la Claude. Regulile de conținut și de stil sunt în `tools/summary.mjs` (`RULES`, `STYLE`).
+
 ### Adăugarea unui studiu
 
 1. Pune fișierele `.md` și `.visual.json` în `data/studies/<COD>/`.

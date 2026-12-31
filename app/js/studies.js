@@ -369,11 +369,12 @@ function toggleContents(open) {
 }
 
 // The summary page of a study, before it is written: visitors are told so, the author gets the button that starts it.
+const summarySrc = s => s.sumar?.src ?? `data/studies/${s.b}/${s.parts[0].src.split('/').pop().replace(/\.md$/, '').replace(/-+(studiu-complet|r\d+-\d{4}).*$/, '')}-sumar.md`;
 function showMissingSummary(s) {
-  const doc = $('studyDoc'), file = s.parts[0].src.split('/').pop().replace(/\.md$/, '').replace(/-+(studiu-complet|r\d+-\d{4}).*$/, '');
+  const doc = $('studyDoc'), src = esc(summarySrc(s)), name = esc(`${bookOf(s.b).name} ${s.c || ''}`.trim()), key = `${s.b}:${s.c}`;
   $('studyEdit').hidden = true;
   doc.innerHTML = `<div class="empty"><strong>Sumarul este în lucru</strong>Pe scurt, capitolul este prezentat mai sus, pe copertă. Studiul întreg este în fila „${esc(s.parts[0].label)}”.` +
-    `<p class="author-only"><button type="button" class="primary" data-edit="data/studies/${s.b}/${esc(file)}-sumar.md" data-edit-title="Sumar nou: ${esc(bookOf(s.b).name)} ${s.c || ''}" data-study="${s.b}:${s.c}">Scrie sumarul</button></p></div>`;
+    `<p class="author-only"><button type="button" class="primary" data-summarize="${key}" data-src="${src}" data-title="${name}">Generează sumar</button> <button type="button" data-edit="${src}" data-edit-title="Sumar nou: ${name}" data-study="${key}">Scrie sumarul</button></p></div>`;
   doc.dataset.raw = doc.innerHTML;
   follow();
 }
@@ -407,6 +408,8 @@ async function openStudy(s, part, term) {
   $('studyParts').innerHTML = tabs.map(([i, label]) =>
     `<button type="button" role="tab" data-part="${i}" aria-selected="${i === state.part}"${i === SUMMARY && !s.sumar ? ' class="soon" title="Sumarul este în lucru"' : ''}>${esc(label)}</button>`).join('');
   $('studyEdit').hidden = visual;
+  $('studySummarize').hidden = state.part !== SUMMARY || !s.sumar;
+  Object.assign($('studySummarize').dataset, { summarize: `${s.b}:${s.c}`, src: summarySrc(s), title: ref });
   $('studyResume').hidden = true;
   if (!same) {
     $('studyLead').innerHTML = $('studyLead').dataset.raw = `<p>${esc(s.summary)}</p>`;

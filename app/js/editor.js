@@ -93,7 +93,8 @@ function changed() {
 function dropDraft() { clearTimeout(draftTimer); store.set('draft', null); $('editState').textContent = ''; }
 
 // study: "ROM:4" for a part of the study of Romans 4, empty for a visual. A summary page that does not exist yet opens empty.
-async function openEditor(src, title, study) {
+// given: { text, message } opens the file with a new text, not saved yet (a generated summary).
+export async function openEditor(src, title, study, given) {
   current = { src, original: '' };
   rich?.stop();
   rich = null;
@@ -131,7 +132,8 @@ async function openEditor(src, title, study) {
     }
     $('editText').value = current.original;
     const draft = store.get('draft', null);
-    if (draft?.src === src && draft.text !== current.original && draft.original === current.original.length
+    if (given) $('editText').value = given.text;
+    else if (draft?.src === src && draft.text !== current.original && draft.original === current.original.length
       && confirm(`Ai modificări nesalvate la acest text, din ${new Date(draft.at).toLocaleString('ro-RO')}. Le recuperezi?`)) $('editText').value = draft.text;
     if (src.endsWith('.md')) {
       await loadMarked();
@@ -141,7 +143,8 @@ async function openEditor(src, title, study) {
       if (rich && current.isNew && !$('editRich').childNodes.length) { $('editRich').innerHTML = '<p><br></p>'; $('editRich').focus(); }
     } else showStatus('JSON: verificat la salvare, împreună cu toate trimiterile și legăturile.');
     $('editSave').disabled = false;
-    $('editState').textContent = $('editText').value !== current.original ? 'Modificat, nesalvat' : '';
+    if (given) { showStatus(given.message, 'info'); changed(); }
+    else $('editState').textContent = $('editText').value !== current.original ? 'Modificat, nesalvat' : '';
   } catch (e) {
     showStatus('Fișierul nu s-a putut deschide: ' + esc(e.message), 'error');
   }

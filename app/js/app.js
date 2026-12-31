@@ -9,6 +9,7 @@ import { setupStudies, showStudies, cardTip, studyHash, studySearch, setStudySea
 import { watchPlace, leftPlace, returnTo } from './place.js';
 import { setGo, setupPanel, closePanel } from './vizcore.js';
 import { setupEditor } from './editor.js';
+import { setupSummary } from './summary.js';
 import { setupLock, isAuthor, onAuthorChange } from './lock.js';
 import * as catalog from './catalog.js';
 import { linkStudy } from './refs.js';
@@ -734,6 +735,7 @@ function wire() {
   setupLock();
   onAuthorChange(verseBar);
   setupEditor();
+  setupSummary();
   setupFootnotes($('columns'));
   setTranslations(() => shown().map(t => t.meta));
   setupCommentView();

@@ -227,6 +227,7 @@
                 <button type="button" id="studyResume" class="op-main-act" hidden></button>
                 <button type="button" id="studyBible"></button>
                 <button type="button" id="studyEdit" class="author-only" data-edit="">Editează</button>
+                <button type="button" id="studySummarize" class="author-only" data-summarize="" data-exists hidden>Generează sumar</button>
                 <span id="studyMeta"></span>
               </div>
             </div>
@@ -299,6 +300,25 @@
     <textarea id="editText" spellcheck="false"></textarea>
   </div>
   <footer class="ed-foot"><div id="editStatus" class="edit-status" role="status"></div><button type="button" id="editLock" class="ghost small">Parola</button></footer>
+</dialog>
+<dialog id="summaryDialog" class="sheet summary" aria-labelledby="summaryTitle">
+  <div class="sheet-head">
+    <h2 id="summaryTitle">Generează sumar</h2>
+    <button type="button" class="ghost close" data-close>Închide</button>
+  </div>
+  <p>Claude scrie sumarul pentru <strong id="summaryFor"></strong> numai din textul studiului. Rezultatul se deschide în editor și se salvează abia când apeși tu „Salvează”.</p>
+  <p id="summaryExists" class="hint" hidden>Studiul are deja un sumar: rămâne neschimbat până salvezi altul.</p>
+  <div class="summary-engine">
+    <label class="field">Modelul <select id="summaryModel" disabled></select></label>
+    <label class="field">Efortul <select id="summaryEffort" disabled></select></label>
+  </div>
+  <p id="summaryAccount" class="hint"></p>
+  <div id="summaryStatus" class="edit-status" role="status"></div>
+  <div class="summary-foot">
+    <span id="summaryTime" class="meta" aria-hidden="true" hidden></span>
+    <button type="button" id="summaryStop" hidden>Oprește</button>
+    <button type="button" id="summaryStart" class="primary">Generează</button>
+  </div>
 </dialog>
 <dialog id="commentDialog" class="sheet comments" aria-labelledby="commentTitle">
   <div class="sheet-head">
