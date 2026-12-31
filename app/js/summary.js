@@ -1,7 +1,7 @@
 // "Generează sumar": Claude writes the summary page of a study, with the model chosen here (tools/summary.mjs does the work,
 // on the local server). The result opens in the editor as unsaved text: the author reads it, changes it and saves it.
 import { $, esc, store, toast } from './util.js';
-import { api, hasServer, isLocalPage } from './lock.js';
+import { callLocal, hasServer, isLocalPage } from './lock.js';
 import { openEditor } from './editor.js';
 
 const HERE = 'http://localhost:8080/';   // the app on the author's computer (tools/autostart.ps1)
@@ -11,12 +11,6 @@ let engine = null;    // what the server can run: { found, logged, plan, models,
 let timer = 0, waiting = null;   // waiting: the study whose summary is being written
 
 const query = key => { const [b, c] = key.split(':'); return `summary?b=${b}&c=${c}`; };
-async function call(path, init) {
-  const r = await api(path, init), answer = await r.json().catch(() => ({}));
-  // A server started before this function existed answers 404.
-  if (!r.ok) throw new Error(r.status === 404 ? 'serverul local rulează o versiune mai veche; repornește-l' : answer.error || 'serverul local a răspuns ' + r.status);
-  return answer;
-}
 
 function status(html, kind = '') {
   $('summaryStatus').innerHTML = html;
@@ -78,8 +72,8 @@ async function openSummary(data) {
   const mine = study;
   try {
     if (!await hasServer()) { if (study === mine) showElsewhere(); return; }
-    engine = await call('summary/engine');
-    const job = await call(query(mine.key));
+    engine = await callLocal('summary/engine');
+    const job = await callLocal(query(mine.key));
     if (study !== mine) return;
     showEngine();
     setRunning(false);
@@ -93,7 +87,7 @@ async function start() {
   status('');
   setRunning(true);
   try {
-    await call('summary', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ b, c: +c, model: $('summaryModel').value, effort: $('summaryEffort').value }) });
+    await callLocal('summary', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ b, c: +c, model: $('summaryModel').value, effort: $('summaryEffort').value }) });
     follow(mine);
   } catch (e) { setRunning(false); status('Nu a pornit: ' + esc(e.message) + '.', 'error'); }
 }
@@ -107,7 +101,7 @@ function follow(s) {
   let missed = 0;
   const step = async () => {
     let job;
-    try { job = await call(query(s.key)); missed = 0; } catch (e) { if (++missed < 5) { timer = setTimeout(step, 3000); return; } job = { state: 'error', error: e.message }; }
+    try { job = await callLocal(query(s.key)); missed = 0; } catch (e) { if (++missed < 5) { timer = setTimeout(step, 3000); return; } job = { state: 'error', error: e.message }; }
     if (waiting !== s) return;
     if (job.state === 'running') {
       if (here(s)) {
@@ -140,9 +134,9 @@ export function setupSummary() {
   $('summaryModel').addEventListener('change', choose);
   $('summaryEffort').addEventListener('change', choose);
   $('summaryStart').addEventListener('click', start);
-  $('summaryStop').addEventListener('click', () => call(query(study.key), { method: 'DELETE' }).catch(e => status(esc(e.message), 'error')));
+  $('summaryStop').addEventListener('click', () => callLocal(query(study.key), { method: 'DELETE' }).catch(e => status(esc(e.message), 'error')));
   $('summaryStatus').addEventListener('click', async e => {
     if (!e.target.closest('[data-summary-open]')) return;
-    try { openResult(study, await call(query(study.key))); } catch (x) { status(esc(x.message), 'error'); }
+    try { openResult(study, await callLocal(query(study.key))); } catch (x) { status(esc(x.message), 'error'); }
   });
 }

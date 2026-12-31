@@ -37,6 +37,13 @@ const serverState = () => (server ??= askServer());
 
 // A request to the local editing server, with the author's session.
 export const api = (path, init = {}) => fetch('api/' + path, { cache: 'no-store', ...init, headers: { ...init.headers, 'X-Scriptura-Editor': session || '' } });
+// The same, for an answer in JSON; what goes wrong is an Error with a message for the author.
+export async function callLocal(path, init) {
+  const r = await api(path, init), answer = await r.json().catch(() => ({}));
+  // A server started before that function existed answers 404.
+  if (!r.ok) throw new Error(r.status === 404 ? 'serverul local rulează o versiune mai veche; repornește-l' : answer.error || 'serverul local a răspuns ' + r.status);
+  return answer;
+}
 // Is this page the one from the local server, not the published site?
 export const isLocalPage = () => LOCAL.test(location.hostname);
 // Is there a local server that saves for this author?

@@ -96,6 +96,7 @@
     <button type="button" id="searchOpen" class="ghost icon" aria-label="Caută"><svg class="i"><use href="#i-search"/></svg></button>
     <button type="button" id="translationsButton" class="ghost" data-dialog="translationsDialog" aria-haspopup="dialog">Traduceri <span class="pill" data-count></span></button>
     <button type="button" id="viewButton" class="ghost icon" title="Mărimea textului, tema, afișarea" aria-label="Afișare: mărimea textului, tema" aria-expanded="false" aria-controls="viewPanel"><span class="aa" aria-hidden="true"><small>A</small>A</span></button>
+    <button type="button" id="publishButton" class="ghost icon author-only" aria-haspopup="dialog" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5V4M7 8.5 12 3.5l5 5M4.5 15v3.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V15"/></svg><span id="publishCount" class="publish-count"></span></button>
     <button type="button" id="authorButton" class="ghost icon author-only" title="Editarea este deschisă" aria-label="Editarea este deschisă: parola și închiderea"><svg class="i"><use href="#i-pen"/></svg></button>
     <button type="button" id="help" class="ghost icon" data-dialog="helpDialog" title="Ajutor și surse" aria-label="Ajutor și surse">?</button>
   </div>
@@ -319,6 +320,16 @@
     <button type="button" id="summaryStop" hidden>Oprește</button>
     <button type="button" id="summaryStart" class="primary">Generează</button>
   </div>
+</dialog>
+<dialog id="publishDialog" class="sheet publish" aria-labelledby="publishTitle">
+  <div class="sheet-head">
+    <h2 id="publishTitle">Trimite pe site</h2>
+    <button type="button" class="ghost close" data-close>Închide</button>
+  </div>
+  <div id="publishWhat"></div>
+  <label id="publishMessageRow" class="field">Mesajul commitului <input id="publishMessage" type="text" autocomplete="off" maxlength="200"></label>
+  <div id="publishStatus" class="edit-status" role="status"></div>
+  <div class="summary-foot"><button type="button" id="publishGo" class="primary">Commit și push</button></div>
 </dialog>
 <dialog id="commentDialog" class="sheet comments" aria-labelledby="commentTitle">
   <div class="sheet-head">

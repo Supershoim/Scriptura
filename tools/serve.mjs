@@ -12,6 +12,8 @@
 //   GET  /api/summary/engine         is Claude Code there, and which models may write a summary (tools/summary.mjs)
 //   POST /api/summary {b, c, model, effort}   starts writing the summary of a study; GET ?b=&c= tells how far it is and
 //                                    gives the text (nothing is saved), DELETE ?b=&c= stops it
+//   GET  /api/publish                the content saved here and not yet on GitHub (tools/publish.mjs)
+//   POST /api/publish {message, token?}   commits and pushes it
 //   POST /api/regenerate {id, note}  adds a study ("DAN-5") or book ("DAN") to data/studies/regenerate.json
 // The password is kept only as a scrypt hash, in .editor.json (outside git). Forgotten: delete that file and set another.
 // Editable: data/studies/<BOOK>/*.md and *.json, data/atlas/{people,places,events,images}.json, data/comments/<BOOK>.json.
@@ -22,6 +24,7 @@ import crypto from 'node:crypto';
 import { spawnSync } from 'node:child_process';
 import { addToQueue } from './visuals.mjs';
 import { engine, startSummary, summaryJob, stopSummary } from './summary.mjs';
+import { pending, publish } from './publish.mjs';
 
 const projectRoot = path.resolve(import.meta.dirname, '..');
 const root = path.join(projectRoot, 'dist');
@@ -118,6 +121,13 @@ async function api(req, res, url) {
     if (req.method === 'GET') return send(res, 200, summaryJob(`${b}:${+c}`));
     if (req.method === 'DELETE') return send(res, 200, stopSummary(`${b}:${+c}`));
     if (req.method === 'POST') { try { return send(res, 200, startSummary(b, +c, model, effort)); } catch (e) { return send(res, 400, { error: e.message }); } }
+  }
+  if (url.pathname === '/api/publish' && req.method === 'GET') return send(res, 200, await pending(EDITABLE));
+  if (url.pathname === '/api/publish' && req.method === 'POST') {
+    let body;
+    try { body = JSON.parse(await readBody(req)); } catch { return send(res, 400, { error: 'JSON invalid' }); }
+    if (typeof body?.message !== 'string' || !['string', 'undefined'].includes(typeof body.token)) return send(res, 400, { error: 'Cerere invalidă' });
+    try { return send(res, 200, await publish(EDITABLE, body.message, body.token)); } catch (e) { return send(res, 200, { ok: false, error: e.message, ...e.more }); }
   }
   if (url.pathname === '/api/regenerate' && req.method === 'POST') {
     let body;

@@ -91,7 +91,7 @@ body[data-section="bible"] #studySearchForm, body[data-section="studies"] #searc
 .pill { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; margin-left: 4px; border-radius: 10px; background: var(--soft); color: var(--green); font-size: 12px; font-weight: 650; }
 
 /* Search, in the top bar; its options open under it */
-.search { position: relative; flex: 1 1 200px; max-width: 460px; margin-left: auto; }
+.search { position: relative; flex: 1 6 200px; min-width: 130px; max-width: 460px; margin-left: auto; }   /* gives way before the name of the chapter */
 .searchbox { display: flex; align-items: center; gap: 4px; height: 40px; padding: 0 4px 0 11px; border: 1px solid transparent; border-radius: 10px; background: var(--head); }
 .searchbox:hover { border-color: var(--line); }
 .searchbox:focus-within { background: var(--paper); border-color: var(--ring); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 22%, transparent); }
@@ -810,7 +810,13 @@ figure.hist figcaption strong { font: 650 14px var(--display); }
 body:not([data-author]) .author-only { display: none !important; }
 .author-door { margin: 22px 0 0; text-align: right; }
 .author-door button { color: var(--muted); font-size: 12.5px; }
-#authorButton { color: var(--green); }
+#authorButton, #publishButton { color: var(--green); }
+#publishButton { position: relative; }
+.publish-count { position: absolute; top: 1px; right: 0; min-width: 18px; padding: 0 5px; border-radius: 9px; background: var(--green); color: var(--on-green); font: 650 12.5px/18px var(--sans); text-align: center; }
+.publish-count:empty { display: none; }
+.publish-list { list-style: none; margin: 0; padding: 0; max-height: 34dvh; overflow: auto; }
+.publish-list li { display: flex; justify-content: space-between; gap: 12px; padding: 7px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+.publish-list small { flex-shrink: 0; color: var(--muted); font-size: 13px; }
 
 /* The editor: the whole window, the text as it looks in the study */
 dialog.editor { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; border-radius: 0; background: var(--paper); overflow: hidden; }
@@ -879,7 +885,7 @@ dialog.lock .field, dialog.lock .check { margin-top: 10px; }
 .summary-foot .meta { font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) {
   .summary-engine { grid-template-columns: minmax(0, 1fr); }
-  dialog.summary button, dialog.summary .summary-engine select { min-height: 44px; }
+  dialog:is(.summary, .publish) button, dialog.summary .summary-engine select { min-height: 44px; }
 }
 .edit-status.error { color: var(--campaign); }
 .edit-status.ok { color: var(--sure); font-weight: 600; }
@@ -1073,6 +1079,7 @@ body:has(#verseBar:not([hidden])) .toast { bottom: calc(var(--bottom) + 84px); }
 }
 @media (max-width: 480px) {
   #help, #authorButton { display: none; }   /* in "Aa" */
+  #publishButton { display: none; }   /* only for the app on the computer: a wider window shows it */
 }
 @media (max-width: 374px) {
   .logo { display: none; }

@@ -10,6 +10,7 @@ import { watchPlace, leftPlace, returnTo } from './place.js';
 import { setGo, setupPanel, closePanel } from './vizcore.js';
 import { setupEditor } from './editor.js';
 import { setupSummary } from './summary.js';
+import { setupPublish } from './publish.js';
 import { setupLock, isAuthor, onAuthorChange } from './lock.js';
 import * as catalog from './catalog.js';
 import { linkStudy } from './refs.js';
@@ -736,6 +737,7 @@ function wire() {
   onAuthorChange(verseBar);
   setupEditor();
   setupSummary();
+  setupPublish();
   setupFootnotes($('columns'));
   setTranslations(() => shown().map(t => t.meta));
   setupCommentView();
