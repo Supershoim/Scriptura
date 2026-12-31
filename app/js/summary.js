@@ -1,9 +1,10 @@
 // "Generează sumar": Claude writes the summary page of a study, with the model chosen here (tools/summary.mjs does the work,
 // on the local server). The result opens in the editor as unsaved text: the author reads it, changes it and saves it.
 import { $, esc, store, toast } from './util.js';
-import { api, hasServer } from './lock.js';
+import { api, hasServer, isLocalPage } from './lock.js';
 import { openEditor } from './editor.js';
 
+const HERE = 'http://localhost:8080/';   // the app on the author's computer (tools/autostart.ps1)
 const EFFORTS = { low: 'mic', medium: 'mediu', high: 'mare' };
 let study = null;     // { key: "ROM:4", src, title, exists } of the study the dialog is open for
 let engine = null;    // what the server can run: { found, logged, plan, models, efforts, implicit }
@@ -55,18 +56,28 @@ function choose() {
   store.set('summaryModel', { model: $('summaryModel').value, effort: $('summaryEffort').value });
 }
 
+// Claude runs only on the author's computer: the published site leads to the same study there.
+function showElsewhere() {
+  $('summaryEngine').hidden = $('summaryStart').hidden = true;
+  status(isLocalPage() ? 'Serverul local nu răspunde sau editarea s-a închis. Reîncarcă pagina și deschide din nou editarea.'
+    : `<p>Ești pe site-ul publicat, iar Claude rulează numai pe calculatorul tău. Deschide studiul în aplicația de acolo, intră cu parola și generează sumarul.</p>
+      <p><a class="summary-here" href="${HERE}${esc(location.hash)}" target="_blank" rel="noopener">Deschide pe calculator</a></p>
+      <p class="hint">Merge numai de pe calculatorul pe care e pornit serverul. Ce salvezi acolo ajunge pe site după commit și push.</p>`);
+}
+
 async function openSummary(data) {
   study = { key: data.summarize, src: data.src, title: data.title, exists: 'exists' in data };
   $('summaryFor').textContent = study.title;
   $('summaryExists').hidden = !study.exists;
   $('summaryAccount').textContent = '';
+  $('summaryEngine').hidden = false;
   status('');
   setRunning(false);
   $('summaryStart').disabled = true;
   $('summaryDialog').showModal();
   const mine = study;
   try {
-    if (!await hasServer()) throw new Error('generarea merge numai pe calculatorul pe care rulează serverul local (node tools/serve.mjs)');
+    if (!await hasServer()) { if (study === mine) showElsewhere(); return; }
     engine = await call('summary/engine');
     const job = await call(query(mine.key));
     if (study !== mine) return;

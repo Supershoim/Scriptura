@@ -875,6 +875,7 @@ dialog.lock { width: min(560px, calc(100vw - 24px)); }
 dialog.lock .field, dialog.lock .check { margin-top: 10px; }
 .summary-engine { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 0 12px; margin-top: 6px; }
 .summary-foot { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-top: 18px; }
+.summary-here { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border-radius: 9px; background: var(--green); color: var(--on-green); font-weight: 600; text-decoration: none; }
 .summary-foot .meta { font-variant-numeric: tabular-nums; }
 @media (max-width: 600px) {
   .summary-engine { grid-template-columns: minmax(0, 1fr); }

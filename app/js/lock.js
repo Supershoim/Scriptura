@@ -37,6 +37,8 @@ const serverState = () => (server ??= askServer());
 
 // A request to the local editing server, with the author's session.
 export const api = (path, init = {}) => fetch('api/' + path, { cache: 'no-store', ...init, headers: { ...init.headers, 'X-Scriptura-Editor': session || '' } });
+// Is this page the one from the local server, not the published site?
+export const isLocalPage = () => LOCAL.test(location.hostname);
 // Is there a local server that saves for this author?
 export const hasServer = async () => !!(await serverState())?.open;
 
