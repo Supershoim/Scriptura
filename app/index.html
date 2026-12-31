@@ -251,12 +251,12 @@
   </main>
 </div>
 
-<div id="verseBar" class="versebar" role="toolbar" aria-label="Versetul marcat" hidden>
+<div id="verseBar" class="versebar" role="toolbar" aria-label="Versetele marcate" hidden>
   <strong id="verseRef"></strong>
-  <button type="button" id="verseCopy" title="Copiază versetul în traducerile afișate"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg><span>Copiază</span></button>
-  <button type="button" id="verseLink" title="Copiază linkul către verset"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span>Link</span></button>
+  <span id="verseCopy" class="vb-copy" role="group" aria-label="Copiază versetele marcate"></span>
+  <button type="button" id="verseLink" title="Copiază linkul către versetele marcate"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg><span>Link</span></button>
   <button type="button" id="verseComment" title="Comentariile versetului"><svg class="i" aria-hidden="true"><use href="#i-comment"/></svg><span>Comentarii</span></button>
-  <button type="button" id="verseClear" class="icon" aria-label="Scoate marcajul">×</button>
+  <button type="button" id="verseClear" class="icon" title="Scoate marcajul" aria-label="Scoate marcajul">×</button>
 </div>
 
 <p id="buildInfo" class="buildinfo">Versiunea __BUILD__</p>
@@ -414,7 +414,7 @@
     <button type="button" class="ghost close" data-close>Închide</button>
   </div>
   <h3>Lectură</h3>
-  <p>Alege cartea și capitolul din listă sau apăsând pe numele capitolului: sus pe calculator, jos pe telefon. Săgețile de lângă el (și tastele ← →) trec la capitolul anterior sau următor. Atinge numărul unui verset pentru a-l marca; din bara care apare îl copiezi sau îi copiezi linkul. Cu Shift și clic pe alt număr marchezi un pasaj.</p>
+  <p>Alege cartea și capitolul din listă sau apăsând pe numele capitolului: sus pe calculator, jos pe telefon. Săgețile de lângă el (și tastele ← →) trec la capitolul anterior sau următor. Atinge numărul unui verset pentru a-l marca și numerele altora pentru a le adăuga; încă o atingere scoate marcajul. Cu Shift și clic marchezi tot pasajul până la acel număr. Din bara care apare copiezi versetele, cu trimiterea, în traducerea aleasă sau în toate, ori copiezi linkul către ele. Textul selectat cu mouse-ul rămâne în coloana traducerii în care ai început.</p>
   <p>Butonul „Aa” schimbă mărimea textului și tema, așază traducerile alăturat sau una sub alta și ascunde trimiterile din text.</p>
   <h3>Traduceri</h3>
   <p>Din „Traduceri” alegi ce versiuni apar alăturat și în ce ordine. Pe ecrane înguste versetele se așază una sub alta, cu numele traducerii lângă fiecare. Rândurile sunt aliniate pe conținut acolo unde traducerile numerotează diferit.</p>

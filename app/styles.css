@@ -189,7 +189,8 @@ main { min-width: 0; padding: 26px 36px 40px; overflow-x: clip; }   /* clip: a c
 .cell { position: relative; padding: 9px 18px 10px 46px; min-width: 0; }
 .colhead + .row .cell { padding-top: 14px; }
 .row:last-child .cell { padding-bottom: 16px; }
-.cell-label { display: none; }
+.cell-label { display: none; user-select: none; -webkit-user-select: none; }
+.cell.aside, .cell.aside * { user-select: none; -webkit-user-select: none; }   /* a selection begun in another translation */
 .vnum { position: absolute; left: 6px; width: 34px; padding: .32em 4px .5em 0; font: 600 calc(var(--font) * .68)/1.4 var(--sans); font-variant-numeric: tabular-nums; text-align: right; color: var(--vnum); cursor: pointer; user-select: none; -webkit-user-select: none; }
 .vnum:hover { text-decoration: underline; text-underline-offset: 3px; }
 .vtext { min-width: 0; font: var(--font)/1.6 var(--serif); overflow-wrap: anywhere; }
@@ -228,6 +229,10 @@ svg .ref-link:is(:hover, :focus-visible, [aria-expanded="true"]) { text-decorati
 .versebar button { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 7px 11px; border-color: transparent; background: transparent; font-size: 14px; }
 .versebar #verseClear, #viewClose { font-size: 22px; line-height: 1; color: var(--muted); }
 .versebar .i { width: 18px; height: 18px; color: var(--muted); }
+.vb-copy { display: inline-flex; align-items: center; gap: 2px; }
+.versebar.many .vb-copy { padding: 0 2px 0 10px; border-radius: 10px; background: var(--soft); }
+.versebar.many .vb-copy button { padding: 7px 9px; font-weight: 600; color: var(--green); }
+.versebar.many .vb-copy button:hover:not(:disabled) { background: var(--paper); }
 
 .chapterend { display: flex; justify-content: space-between; gap: 12px; margin: 20px 0; }
 .chapterend button { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 18px; border-radius: 12px; font-weight: 600; }
@@ -983,6 +988,12 @@ body:has(#verseBar:not([hidden])) .toast { bottom: calc(var(--bottom) + 84px); }
   .versebar button { min-width: 44px; min-height: 44px; justify-content: center; }
   .versebar button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .versebar .i { width: 21px; height: 21px; }
+  /* Several translations: the reference and × above, the actions below */
+  .versebar.many { flex-wrap: wrap; width: max-content; padding-left: 6px; }
+  .versebar.many strong { flex: 1 1 calc(100% - 60px); min-width: 0; margin: 0; padding-left: 10px; white-space: normal; }
+  .versebar.many #verseClear { order: 1; } .versebar.many :is(.vb-copy, #verseLink, #verseComment) { order: 2; }
+  .versebar.many .vb-copy { flex: 1; padding-left: 8px; } .versebar.many .vb-copy button { padding: 7px 6px; }
+  body:has(#verseBar.many:not([hidden])) .toast { bottom: calc(var(--bottom) + 128px); }
   .bars-hidden .versebar { bottom: calc(env(safe-area-inset-bottom) + 14px); }
   .viewpanel { top: auto; left: 0; right: 0; bottom: 0; width: 100%; max-height: 82dvh; border-width: 1px 0 0; border-radius: 18px 18px 0 0; padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
   .viewpanel .seg button { min-height: 40px; }
@@ -1151,7 +1162,7 @@ svg .v-pf:not(.sel) { opacity: 0 !important; }
 .columns:not(.no-comments) .row { -webkit-touch-callout: none; }   /* a long press opens the comments, not the system menu */
 /* Footnotes: floated right after the last word, in the empty end of the last line; when that line is full the
    float drops to its own line, still right-aligned. Quiet until the row is hovered, selected or focused. */
-.fns { float: right; display: inline-flex; gap: 1px; margin: .45em -5px 0 10px; line-height: 1; opacity: .72; transition: opacity .15s; }
+.fns { user-select: none; -webkit-user-select: none; float: right; display: inline-flex; gap: 1px; margin: .45em -5px 0 10px; line-height: 1; opacity: .72; transition: opacity .15s; }
 .row:hover .fns, .row.selected .fns, .fns:focus-within, .fns:has([aria-expanded="true"]) { opacity: 1; }
 @media (pointer: coarse) { .fns { opacity: .85; } }
 @media (prefers-reduced-motion: reduce) { .fns { transition: none; } }

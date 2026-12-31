@@ -23,7 +23,7 @@ Build-ul verifică datele și se oprește la orice problemă. Rulează-l după o
 - `data/atlas/`: registrul comun (personaje, locuri, evenimente, imagini, harta). Formatul vizualizărilor: începutul lui `tools/visual-spec.mjs`.
 - Importurile între module se scriu pe un singur rând (`import { a } from './x.js';`): `tools/build.mjs` le transformă în `Scriptura.html`. Un modul nou se adaugă în `MODULES`, în ordinea dependențelor.
 - `data/studies/<COD>/`: `studies.json`, textele `.md`, vizualizările `.visual.json` și fișierele folosite de ele (de ex. `harta-med.json`).
-- Rute: `#/JHN/3/16` (Biblia), `#/DAN/sumar/schita` (introducerea cărții, la o fișă), `#/ROM/1/info/2` (capitolul cu a doua inserție deschisă), `#/studii`, `#/studii/ROM` (o carte), `#/studii/ROM/2` (un studiu), `#/studii/ROM/2/2` (a doua parte), `#/studii/ROM/2/vizual`, `#/studii/ROM/2/sumar` (sumarul).
+- Rute: `#/JHN/3/16` (Biblia), `#/JHN/3/16-18,20` (mai multe versete marcate), `#/DAN/sumar/schita` (introducerea cărții, la o fișă), `#/ROM/1/info/2` (capitolul cu a doua inserție deschisă), `#/studii`, `#/studii/ROM` (o carte), `#/studii/ROM/2` (un studiu), `#/studii/ROM/2/2` (a doua parte), `#/studii/ROM/2/vizual`, `#/studii/ROM/2/sumar` (sumarul).
 
 ## Reguli de conținut (nenegociabile)
 

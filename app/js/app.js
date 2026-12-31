@@ -22,7 +22,10 @@ import { setupIntroduction, showIntroduction } from './introduction.js';
 
 const PAGE = 50, FONT_DEFAULT = 19;
 const state = {
-  b: 'JHN', c: 3, v: 0, end: 0,
+  b: 'JHN', c: 3,
+  picked: [],                 // the marked verses, in order; v and end are the first and the last of them
+  get v() { return this.picked[0] || 0; },
+  get end() { return this.picked.at(-1) || 0; },
   view: 'read',               // 'read' | 'search' | 'sumar' (the introduction of the book)
   sheet: '',                  // the open sheet of the introduction
   results: null,              // { keys, terms, whole, query, page }
@@ -146,7 +149,7 @@ function headHtml() {
 
 function rowHtml(canon, searchInfo) {
   const { b, c, v } = parseKey(canon);
-  const selected = state.view === 'read' && state.v && v >= state.v && v <= (state.end || state.v);
+  const selected = state.view === 'read' && state.picked.includes(v);
   const score = searchInfo?.approx?.get(canon);
   const ref = searchInfo ? `<div class="resultref"><button type="button" data-open="${canon}">${esc(book(b).name)} ${c}:${v}</button>${score ? `<span class="match" title="Cât de aproape e versetul de căutare">potrivire ${Math.round(score * 100)}%</span>` : ''}</div>` : '';
   return `<article class="row${selected ? ' selected' : ''}" id="v-${b}-${c}-${v}" data-k="${canon}">${ref}${shown().map(t => cellHtml(t, canon, searchInfo)).join('')}</article>`;
@@ -331,17 +334,17 @@ async function showRoute() {
     return;
   }
   const r = readHash();
-  if (state.mode !== 'bible') { setMode('bible'); if (!r) { read(state.b, state.c, state.v, state.end); return; } }
+  if (state.mode !== 'bible') { setMode('bible'); if (!r) { readPicked(state.b, state.c, state.picked); return; } }
   if (r?.page === 'info') await showInsert(r.b, r.c, r.i);
   else if (r?.page) showIntro(r.b, r.sheet);
   // Back from an open insert: the chapter is still there.
-  else if (r && insertOpen(r.b, r.c) && reading(r.b, r.c) && r.v === state.v && r.end === state.end) closeInsert();
-  else if (r) read(r.b, r.c, r.v, r.end);
+  else if (r && insertOpen(r.b, r.c) && reading(r.b, r.c) && String(r.picked) === String(state.picked)) closeInsert();
+  else if (r) readPicked(r.b, r.c, r.picked);
 }
 
 function showIntro(b, sheet) {
   if (state.b !== b) Object.assign(state, { b, c: 1 });
-  Object.assign(state, { openBook: b, v: 0, end: 0, view: 'sumar', sheet });
+  Object.assign(state, { openBook: b, picked: [], view: 'sumar', sheet });
   store.set('last', { b, c: state.c, v: 0 });
   render(true);
 }
@@ -350,39 +353,50 @@ function showIntro(b, sheet) {
 async function showInsert(b, c, i, from = null) {
   c = Math.max(1, Math.min(book(b).chapters, c));
   const page = reading(b, c) ? null : () => {
-    Object.assign(state, { b, c, openBook: b, v: 0, end: 0, view: 'read' });
+    Object.assign(state, { b, c, openBook: b, picked: [], view: 'read' });
     store.set('last', { b, c, v: 0 });
     render(true);
   };
   await openInsert(b, c, i, { from, before: page });
 }
 
+// Verse numbers as a list and as text: 16, 18 -> [16, 17, 18]; [16, 17, 18, 20] -> "16-18, 20".
+const span = (v, end = v) => v ? Array.from({ length: Math.min(Math.max(end - v, 0), 200) + 1 }, (_, i) => v + i) : [];
+function ranges(list, separator = ', ') {
+  const runs = [];
+  for (const n of list) if (runs.at(-1)?.[1] === n - 1) runs.at(-1)[1] = n; else runs.push([n, n]);
+  return runs.map(([from, to]) => from === to ? from : `${from}-${to}`).join(separator);
+}
+
 function writeHash() {
-  const hash = `#/${state.b}/${state.c}${state.v ? '/' + state.v + (state.end > state.v ? '-' + state.end : '') : ''}`;
+  const hash = `#/${state.b}/${state.c}${state.v ? '/' + ranges(state.picked, ',') : ''}`;
   if (location.hash !== hash) history.replaceState(null, '', hash);
   shownHash = hash;
   store.set('last', { b: state.b, c: state.c, v: state.v });
 }
 
 function readHash() {
-  let m = location.hash.match(/^#\/([1-3A-Z]{3})\/(\d+)(?:\/(\d+)(?:-(\d+))?)?$/);
-  if (m && bookIndex.has(m[1])) return { b: m[1], c: +m[2], v: +m[3] || 0, end: +m[4] || +m[3] || 0 };
+  let m = location.hash.match(/^#\/([1-3A-Z]{3})\/(\d+)(?:\/(\d+(?:-\d+)?(?:,\d+(?:-\d+)?)*))?$/);   // #/JHN/3/16-18,20
+  if (m && bookIndex.has(m[1])) {
+    const picked = (m[3] || '').split(',').flatMap(part => span(...part.split('-').map(Number)));
+    return { b: m[1], c: +m[2], picked: [...new Set(picked)].sort((x, y) => x - y) };
+  }
   m = location.hash.match(/^#\/([1-3A-Z]{3})\/sumar(?:\/([a-z-]+))?$/);   // the introduction of the book, at a sheet
   if (m && bookIndex.has(m[1])) return { b: m[1], c: 0, page: 'sumar', sheet: m[2] || '' };
   m = location.hash.match(/^#\/([1-3A-Z]{3})\/(\d+)\/info(?:\/(\d+))?$/);   // the chapter with an insert open
   if (m && bookIndex.has(m[1])) return { b: m[1], c: +m[2], page: 'info', i: Math.max(1, +m[3] || 1) - 1 };
   m = location.hash.match(/^#(\d+)\/(\d+)(?:\/(\d+))?$/); // links from the previous app: #43/3/16
-  if (m && books[+m[1] - 1]) return { b: books[+m[1] - 1].id, c: +m[2], v: +m[3] || 0, end: +m[3] || 0 };
+  if (m && books[+m[1] - 1]) return { b: books[+m[1] - 1].id, c: +m[2], picked: span(+m[3]) };
   return null;
 }
 
-function read(b, c, v = 0, end = v) {
+const read = (b, c, v = 0, end = v) => readPicked(b, c, span(v, end));
+function readPicked(b, c, picked) {
   const target = book(b);
   if (!target) return;
   state.b = state.openBook = b;
   state.c = Math.max(1, Math.min(target.chapters, c));
-  state.v = v;
-  state.end = end;
+  state.picked = picked;
   state.view = 'read';
   $('query').value = '';
   writeHash();
@@ -394,33 +408,64 @@ function move(delta) {
   if (n) read(n.b.id, n.c);
 }
 
-// ---------- The marked verse ----------
-
-const verseRef = () => `${book(state.b).name} ${state.c}:${state.v}${state.end > state.v ? '-' + state.end : ''}`;
+// ---------- The marked verses ----------
 
 function verseBar() {
   const on = state.mode === 'bible' && state.view === 'read' && state.v > 0;
   $('verseBar').hidden = !on;
   if (!on) return;
-  $('verseRef').textContent = verseRef();
+  $('verseRef').textContent = `${book(state.b).name} ${state.c}:${ranges(state.picked)}`;
+  // One button for each translation shown, so that a passage is copied from the one it is quoted from.
+  const list = shown(), many = list.length > 1;
+  $('verseBar').classList.toggle('many', many);
+  $('verseCopy').innerHTML = many
+    ? icon('copy') + list.map(t => `<button type="button" data-copy-verses="${t.id}" title="Copiază în ${esc(t.meta.abbreviation)}" aria-label="Copiază în ${esc(t.meta.abbreviation)}"${passage(t) ? '' : ' disabled'}>${esc(t.meta.abbreviation)}</button>`).join('') +
+      '<button type="button" data-copy-verses="" title="Copiază în toate traducerile afișate" aria-label="Copiază în toate traducerile afișate">Toate</button>'
+    : `<button type="button" data-copy-verses="" title="Copiază versetele marcate">${icon('copy')}<span>Copiază</span></button>`;
   $('verseComment').hidden = !isAuthor() || !state.footnotes.comments;
 }
 
-// Marks a verse, or with `extend` (Shift + click) the passage from the marked verse to this one. The same verse again unmarks it.
+// Marks a verse next to those already marked, or unmarks it. With `extend` (Shift + click) it marks the whole passage
+// from the verse touched last to this one.
+let touched = 0;
 function markVerse(v, extend = false) {
-  if (extend && state.v) { const from = state.v; state.v = Math.min(from, v); state.end = Math.max(from, v); }
-  else state.v = state.end = state.v === v && state.end === v ? 0 : v;
-  document.querySelectorAll('#columns .row').forEach(r => { const n = parseKey(r.dataset.k).v; r.classList.toggle('selected', !!state.v && n >= state.v && n <= state.end); });
+  const has = state.picked.includes(v), from = state.picked.includes(touched) ? touched : state.v;
+  const add = extend && from ? span(Math.min(from, v), Math.max(from, v)) : [v];
+  touched = v;
+  setPicked(has && !extend ? state.picked.filter(n => n !== v) : [...new Set([...state.picked, ...add])].sort((x, y) => x - y));
+}
+function setPicked(picked) {
+  state.picked = picked;
+  document.querySelectorAll('#columns .row').forEach(r => r.classList.toggle('selected', picked.includes(parseKey(r.dataset.k).v)));
   writeHash();
   verseBar();
 }
 
-// The marked verses in every displayed translation, with the reference: "Căci… (Ioan 3:16, VDCC)".
-function verseText() {
-  return shown().map(t => {
-    const own = [...new Set(data.chapterRows([t], state.b, state.c).filter(v => v >= state.v && v <= state.end).flatMap(v => t.versesAt(key(state.b, state.c, v))))];
-    return own.length ? `${own.map(k => t.verse(k)).join(' ')} (${verseRef()}, ${t.meta.abbreviation})` : '';
-  }).filter(Boolean).join('\n\n');
+// The marked verses in one translation, ready to be pasted into a text; '' where it has none of them. The verses and
+// the reference follow the numbering of that edition, which may differ from the rows (NTR at 2 Corinteni 13).
+function passage(t) {
+  const own = state.picked.flatMap(v => { const canon = key(state.b, state.c, v), at = t.versesAt(canon); return at.length ? at : t.resolve(canon) || []; });
+  const verses = [...new Set(own)].map(k => ({ ...parseKey(k), text: t.verse(k).trim() }));
+  if (!verses.length) return '';
+  const chapters = [...new Set(verses.map(x => x.c))].map(c => `${c}:${ranges(verses.filter(x => x.c === c).map(x => x.v))}`);
+  return formatPassage(verses, `${book(state.b).name} ${chapters.join('; ')}`, t.meta.abbreviation);
+}
+
+// How a copied passage looks: "16 … 17 … […] 20 … (Ioan 3:16-17, 20, VDCC)", with "[…]" where verses were skipped.
+// A single verse has no number before it: the reference already says it. verses: [{ c, v, text }], in order.
+function formatPassage(verses, reference, abbr) {
+  const follows = (x, before) => x.c !== before.c || x.v === before.v + 1;
+  const text = verses.map((x, i) => (i && !follows(x, verses[i - 1]) ? '[…] ' : '') + (verses.length > 1 ? x.v + ' ' : '') + x.text).join(' ');
+  return `${text} (${reference}, ${abbr})`;
+}
+
+// Text selected by dragging stays in the translation it began in: the cells of the others cannot be selected meanwhile.
+function selectInColumn() {
+  const only = id => document.querySelectorAll('#columns .cell').forEach(el => el.classList.toggle('aside', !!id && el.dataset.t !== id));
+  document.addEventListener('pointerdown', e => only(e.target.closest?.('#columns .cell')?.dataset.t));
+  document.addEventListener('pointerup', () => { if (getSelection().isCollapsed) only(null); });
+  // A click on a number marks verses: a text selected before goes away, and Shift does not stretch it up to there.
+  $('columns').addEventListener('mousedown', e => { if (e.button === 0 && e.target.closest('.vnum')) { e.preventDefault(); getSelection().removeAllRanges(); } });
 }
 
 // ---------- Panels and bars ----------
@@ -623,10 +668,14 @@ function wire() {
     if (!e.target.closest('.search, #searchOpen')) closeSearch();
     if (!e.target.closest('#viewPanel, #viewButton')) toggleView(false);
   });
-  $('verseCopy').addEventListener('click', () => copyText(verseText()));
+  $('verseCopy').addEventListener('click', e => {
+    const id = e.target.closest('[data-copy-verses]')?.dataset.copyVerses;
+    if (id !== undefined) copyText((id ? [data.get(id)] : shown()).map(passage).filter(Boolean).join('\n\n'));
+  });
+  selectInColumn();
   $('verseLink').addEventListener('click', () => copyText(location.href));
   $('verseComment').addEventListener('click', () => openComments(key(state.b, state.c, state.v)));
-  $('verseClear').addEventListener('click', () => markVerse(state.v === state.end ? state.v : (state.end = state.v)));
+  $('verseClear').addEventListener('click', () => setPicked([]));
   watchScroll();
   $('translationList').addEventListener('change', e => {
     const id = e.target.dataset.toggle;
@@ -785,7 +834,7 @@ async function start() {
     if (place && !location.hash) history.replaceState(null, '', place.hash);
     if (place?.studies) setStudySearch(place.studies);
     const initial = readHash() || store.get('last', null);
-    if (initial && bookIndex.has(initial.b)) Object.assign(state, { b: initial.b, c: initial.c || 1, v: initial.v || 0, end: initial.end || initial.v || 0 });
+    if (initial && bookIndex.has(initial.b)) Object.assign(state, { b: initial.b, c: initial.c || 1, picked: initial.picked || span(initial.v) });
     const saved = store.get('visible', null);
     await Promise.all([
       setVisible(Array.isArray(saved) && saved.length ? saved : data.available.map(t => t.id), false),
@@ -793,7 +842,7 @@ async function start() {
     ]);
     if (!location.hash && store.get('mode', 'bible') === 'studies') history.replaceState(null, '', store.get('studiesHash', '#/studii'));
     if (location.hash.startsWith('#/studii') || initial?.page) { renderRead(false); await route(); }
-    else read(state.b, state.c, state.v, state.end);
+    else readPicked(state.b, state.c, state.picked);
     if (place?.search) await searchAgain(place.search);
     watchPlace(searches);
     returnTo(place);
